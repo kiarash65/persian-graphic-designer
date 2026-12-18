@@ -7,6 +7,7 @@ event handlers/external refs), validate (well-formed + dimensions), optimize
   python3 svg_tools.py validate in.svg            # prints JSON report, exit 1 on problems
   python3 svg_tools.py optimize in.svg out.svg [--precision 1]
 """
+import argparse
 import json
 import math
 import re

@@ -97,14 +97,20 @@ def main() -> int:
         if (h / n_lines) / side * 100 < args.min_text:
             problems.append(f"too small: «{t['text']}» line height {(h / n_lines):.1f}px "
                             f"({(h / n_lines) / side * 100:.2f}% < {args.min_text}%)")
-        # contrast: sample background just above/below the box, foreground inside
+        # contrast: background sampled with generous clearance around the box,
+        # foreground = extreme pixel inside the box (worst-case legibility)
         pts_bg, pts_fg = [], []
-        for sx in range(int(x + w * 0.2), int(x + w * 0.8), max(1, int(w // 10)) or 1):
-            if 0 <= int(y - h * 0.4) < H2:
-                pts_bg.append(img.getpixel((min(W2 - 1, int(sx)), max(0, int(y - h * 0.4)))))
+        clears = max(10, int(h * 0.9))
+        cand = [(x - 12, y + h * 0.5), (x + w + 12, y + h * 0.5),
+                (x + w * 0.5, y - clears), (x + w * 0.5, y + h + clears),
+                (x - 12, y - clears), (x + w + 12, y + h + clears)]
+        for sx, sy in cand:
+            if 0 <= int(sx) < W2 and 0 <= int(sy) < H2:
+                pts_bg.append(img.getpixel((int(sx), int(sy))))
+        for sx in range(int(x + w * 0.15), int(x + w * 0.85), max(1, int(w // 12)) or 1):
             yy = int(y + h * 0.5)
-            if 0 <= yy < H2:
-                pts_fg.append(img.getpixel((min(W2 - 1, int(sx)), yy)))
+            if 0 <= yy < H2 and 0 <= int(sx) < W2:
+                pts_fg.append(img.getpixel((int(sx), yy)))
         if pts_bg and pts_fg:
             l_bg = sorted(lum(c) for c in pts_bg)[len(pts_bg) // 2]
             l_fg = max(lum(c) for c in pts_fg) if l_bg < 0.5 else min(lum(c) for c in pts_fg)

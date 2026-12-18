@@ -45,7 +45,7 @@ def main() -> int:
             continue
         fam_css = (e.get("family_name") or e["id"]).replace('"', "")
         for f in e.get("files", []):
-            rel = "../../fonts/open/" + f["file"]  # from engine/rendering/ to repo root
+            rel = "../../../resources/fonts/open/" + f["file"]  # from agent/engine/rendering/ to repo root
             key = (fam_css, weight_of(Path(f["file"]).name, f.get("weight_class")))
             if key in seen:
                 continue

@@ -15,6 +15,7 @@ CLI: python3 generate_pattern.py --type mandala --seed 7 --size 1000 --out p.svg
 """
 import argparse
 import json
+from pathlib import Path
 import math
 import random
 import sys
