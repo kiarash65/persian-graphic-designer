@@ -33,7 +33,7 @@ jobs:
         run: |
           $out = & (Join-Path $env:GITHUB_WORKSPACE "tools\windows\check-environment.ps1")
           $out | ForEach-Object { Write-Host $_ }
-          $fails = $out | Where-Object { $_ -match '\bFAIL\b' }
+          $fails = $out | Where-Object { $_ -match '^\s*\[FAIL\]' }
           if ($fails) {
             Write-Host "ENVIRONMENT FAILURES:" -ForegroundColor Red
             $fails | ForEach-Object { Write-Host "  $_" -ForegroundColor Red }

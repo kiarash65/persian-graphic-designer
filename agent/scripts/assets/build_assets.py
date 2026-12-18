@@ -11,7 +11,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-ROOT = Path("/home/z/my-project/persian-graphic-designer")
+ROOT = Path(__file__).resolve().parents[3]
 ASSETS = ROOT / "resources/assets"
 META = ROOT / "resources/metadata"
 UA = {"User-Agent": "persian-graphic-designer/0.1"}

@@ -10,7 +10,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-ROOT = Path("/home/z/my-project/persian-graphic-designer")
+ROOT = Path(__file__).resolve().parents[3]
 ASSETS = ROOT / "resources/assets"
 META = ROOT / "resources/metadata/assets.json"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) persian-graphic-designer/0.1"}

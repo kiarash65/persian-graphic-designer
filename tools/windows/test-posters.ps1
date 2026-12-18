@@ -5,7 +5,7 @@ $ErrorActionPreference = "Continue"
 $root = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
 Set-Location $root
 function Get-Py {
-    foreach ($c in @("py -3", "python", "python3")) {
+    foreach ($c in @("python", "py -3")) {
         try {
             Invoke-Expression "$c --version" 2>$null | Out-Null
             if ($LASTEXITCODE -eq 0) { return $c }

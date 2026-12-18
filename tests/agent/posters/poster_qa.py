@@ -7,7 +7,7 @@ from pathlib import Path
 
 from PIL import Image
 
-ROOT = Path("/home/z/my-project/persian-graphic-designer")
+ROOT = Path(__file__).resolve().parents[3]
 GAL = ROOT / "examples/gallery"
 
 

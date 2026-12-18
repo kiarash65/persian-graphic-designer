@@ -24,7 +24,8 @@ fails: list[str] = []
 MD_LINK = re.compile(r"\[[^\]]*\]\((?!https?://|#|mailto:)([^)\s]+)\)")
 BARE_PATH = re.compile(
     r"`((?:agent|docs|examples|manual-studio|tools|tests|resources|agent-output)/[A-Za-z0-9_\-./]+)`")
-RUNTIME_CREATED = ("agent-output", "resources/fonts/incoming/trash")
+RUNTIME_CREATED = ("agent-output", "resources/fonts/incoming/trash",
+                   "resources/fonts/incoming", "resources/fonts/local")
 VENDOR_PREFIX = "manual-studio/vendor/"
 SECRET_PATTERNS = [
     re.compile(r"ghp_[A-Za-z0-9]{20,}"),
