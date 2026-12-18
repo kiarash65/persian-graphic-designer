@@ -1,0 +1,4891 @@
+{
+ "count": 281,
+ "assets": [
+  {
+   "id": "tabler:heart",
+   "name_en": "heart",
+   "name_fa": "قلب",
+   "category": "icons",
+   "file": "icons/tabler/heart.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "heart",
+    "icon",
+    "آیکن",
+    "قلب"
+   ]
+  },
+  {
+   "id": "tabler:star",
+   "name_en": "star",
+   "name_fa": "ستاره",
+   "category": "icons",
+   "file": "icons/tabler/star.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "star",
+    "آیکن",
+    "ستاره"
+   ]
+  },
+  {
+   "id": "tabler:calendar",
+   "name_en": "calendar",
+   "name_fa": "تقویم",
+   "category": "icons",
+   "file": "icons/tabler/calendar.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "calendar",
+    "icon",
+    "آیکن",
+    "تقویم"
+   ]
+  },
+  {
+   "id": "tabler:camera",
+   "name_en": "camera",
+   "name_fa": "دوربین",
+   "category": "icons",
+   "file": "icons/tabler/camera.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "camera",
+    "icon",
+    "آیکن",
+    "دوربین"
+   ]
+  },
+  {
+   "id": "tabler:clock",
+   "name_en": "clock",
+   "name_fa": "ساعت",
+   "category": "icons",
+   "file": "icons/tabler/clock.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "clock",
+    "icon",
+    "lock",
+    "آیکن",
+    "ساعت",
+    "قفل"
+   ]
+  },
+  {
+   "id": "tabler:mail",
+   "name_en": "mail",
+   "name_fa": "نامه",
+   "category": "icons",
+   "file": "icons/tabler/mail.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "mail",
+    "آیکن",
+    "نامه"
+   ]
+  },
+  {
+   "id": "tabler:map-pin",
+   "name_en": "map pin",
+   "name_fa": "سنجاق نقشه",
+   "category": "icons",
+   "file": "icons/tabler/map-pin.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "map",
+    "pin",
+    "آیکن",
+    "سنجاق",
+    "نقشه"
+   ]
+  },
+  {
+   "id": "tabler:phone",
+   "name_en": "phone",
+   "name_fa": "تلفن",
+   "category": "icons",
+   "file": "icons/tabler/phone.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:search",
+   "name_en": "search",
+   "name_fa": "جستجو",
+   "category": "icons",
+   "file": "icons/tabler/search.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "search",
+    "آیکن",
+    "جستجو"
+   ]
+  },
+  {
+   "id": "tabler:settings",
+   "name_en": "settings",
+   "name_fa": "تنظیمات",
+   "category": "icons",
+   "file": "icons/tabler/settings.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "settings",
+    "آیکن",
+    "تنظیمات"
+   ]
+  },
+  {
+   "id": "tabler:sun",
+   "name_en": "sun",
+   "name_fa": "خورشید",
+   "category": "icons",
+   "file": "icons/tabler/sun.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "sun",
+    "آیکن",
+    "خورشید"
+   ]
+  },
+  {
+   "id": "tabler:moon",
+   "name_en": "moon",
+   "name_fa": "ماه",
+   "category": "icons",
+   "file": "icons/tabler/moon.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "moon",
+    "آیکن",
+    "ماه"
+   ]
+  },
+  {
+   "id": "tabler:home",
+   "name_en": "home",
+   "name_fa": "خانه",
+   "category": "icons",
+   "file": "icons/tabler/home.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "home",
+    "icon",
+    "آیکن",
+    "خانه"
+   ]
+  },
+  {
+   "id": "tabler:lock",
+   "name_en": "lock",
+   "name_fa": "قفل",
+   "category": "icons",
+   "file": "icons/tabler/lock.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "lock",
+    "آیکن",
+    "قفل"
+   ]
+  },
+  {
+   "id": "tabler:eye",
+   "name_en": "eye",
+   "name_fa": "چشم",
+   "category": "icons",
+   "file": "icons/tabler/eye.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "eye",
+    "icon",
+    "آیکن",
+    "چشم"
+   ]
+  },
+  {
+   "id": "tabler:pencil",
+   "name_en": "pencil",
+   "name_fa": "مداد",
+   "category": "icons",
+   "file": "icons/tabler/pencil.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:photo",
+   "name_en": "photo",
+   "name_fa": "عکس",
+   "category": "icons",
+   "file": "icons/tabler/photo.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "photo",
+    "آیکن",
+    "عکس"
+   ]
+  },
+  {
+   "id": "tabler:palette",
+   "name_en": "palette",
+   "name_fa": "پالت",
+   "category": "icons",
+   "file": "icons/tabler/palette.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:trash",
+   "name_en": "trash",
+   "name_fa": "سطل",
+   "category": "icons",
+   "file": "icons/tabler/trash.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:download",
+   "name_en": "download",
+   "name_fa": "دانلود",
+   "category": "icons",
+   "file": "icons/tabler/download.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "download",
+    "icon",
+    "آیکن",
+    "دانلود"
+   ]
+  },
+  {
+   "id": "tabler:share",
+   "name_en": "share",
+   "name_fa": "هم‌رسانی",
+   "category": "icons",
+   "file": "icons/tabler/share.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:layers-linked",
+   "name_en": "layers linked",
+   "name_fa": "لایه‌ها",
+   "category": "icons",
+   "file": "icons/tabler/layers-linked.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:layout-grid",
+   "name_en": "layout grid",
+   "name_fa": "شبکه‌بندی",
+   "category": "icons",
+   "file": "icons/tabler/layout-grid.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "grid",
+    "icon",
+    "آیکن",
+    "شبکه"
+   ]
+  },
+  {
+   "id": "tabler:chart-bar",
+   "name_en": "chart bar",
+   "name_fa": "نمودار",
+   "category": "icons",
+   "file": "icons/tabler/chart-bar.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "chart",
+    "icon",
+    "آیکن",
+    "نمودار"
+   ]
+  },
+  {
+   "id": "tabler:check",
+   "name_en": "check",
+   "name_fa": "تیک",
+   "category": "icons",
+   "file": "icons/tabler/check.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "check",
+    "icon",
+    "آیکن",
+    "تیک"
+   ]
+  },
+  {
+   "id": "tabler:plus",
+   "name_en": "plus",
+   "name_fa": "به‌علاوه",
+   "category": "icons",
+   "file": "icons/tabler/plus.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "plus",
+    "آیکن",
+    "به‌علاوه"
+   ]
+  },
+  {
+   "id": "tabler:minus",
+   "name_en": "minus",
+   "name_fa": "منها",
+   "category": "icons",
+   "file": "icons/tabler/minus.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:x",
+   "name_en": "x",
+   "name_fa": "ضربدر",
+   "category": "icons",
+   "file": "icons/tabler/x.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:arrow-right",
+   "name_en": "arrow right",
+   "name_fa": "فلش راست",
+   "category": "icons",
+   "file": "icons/tabler/arrow-right.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "arrow",
+    "icon",
+    "آیکن",
+    "فلش"
+   ]
+  },
+  {
+   "id": "tabler:arrow-left",
+   "name_en": "arrow left",
+   "name_fa": "فلش چپ",
+   "category": "icons",
+   "file": "icons/tabler/arrow-left.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "arrow",
+    "icon",
+    "آیکن",
+    "فلش"
+   ]
+  },
+  {
+   "id": "tabler:arrow-up-right",
+   "name_en": "arrow up right",
+   "name_fa": "فلش بالا-راست",
+   "category": "icons",
+   "file": "icons/tabler/arrow-up-right.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "arrow",
+    "icon",
+    "آیکن",
+    "فلش"
+   ]
+  },
+  {
+   "id": "tabler:chevron-down",
+   "name_en": "chevron down",
+   "name_fa": "چرون پایین",
+   "category": "icons",
+   "file": "icons/tabler/chevron-down.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:sparkles",
+   "name_en": "sparkles",
+   "name_fa": "درخشش",
+   "category": "icons",
+   "file": "icons/tabler/sparkles.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "sparkles",
+    "آیکن",
+    "درخشش"
+   ]
+  },
+  {
+   "id": "tabler:wand",
+   "name_en": "wand",
+   "name_fa": "چوب‌جادو",
+   "category": "icons",
+   "file": "icons/tabler/wand.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:gift",
+   "name_en": "gift",
+   "name_fa": "هدیه",
+   "category": "icons",
+   "file": "icons/tabler/gift.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "gift",
+    "icon",
+    "آیکن",
+    "هدیه"
+   ]
+  },
+  {
+   "id": "tabler:bell",
+   "name_en": "bell",
+   "name_fa": "زنگ",
+   "category": "icons",
+   "file": "icons/tabler/bell.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "bell",
+    "icon",
+    "آیکن",
+    "زنگ"
+   ]
+  },
+  {
+   "id": "tabler:bolt",
+   "name_en": "bolt",
+   "name_fa": "برق",
+   "category": "icons",
+   "file": "icons/tabler/bolt.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "bolt",
+    "icon",
+    "آیکن",
+    "برق"
+   ]
+  },
+  {
+   "id": "tabler:cloud",
+   "name_en": "cloud",
+   "name_fa": "ابر",
+   "category": "icons",
+   "file": "icons/tabler/cloud.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "cloud",
+    "icon",
+    "آیکن",
+    "ابر"
+   ]
+  },
+  {
+   "id": "tabler:feather",
+   "name_en": "feather",
+   "name_fa": "پَر",
+   "category": "icons",
+   "file": "icons/tabler/feather.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "feather",
+    "icon",
+    "آیکن",
+    "پَر"
+   ]
+  },
+  {
+   "id": "tabler:flag",
+   "name_en": "flag",
+   "name_fa": "پرچم",
+   "category": "icons",
+   "file": "icons/tabler/flag.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "flag",
+    "icon",
+    "آیکن",
+    "پرچم"
+   ]
+  },
+  {
+   "id": "tabler:music",
+   "name_en": "music",
+   "name_fa": "موسیقی",
+   "category": "icons",
+   "file": "icons/tabler/music.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "music",
+    "آیکن",
+    "موسیقی"
+   ]
+  },
+  {
+   "id": "tabler:book",
+   "name_en": "book",
+   "name_fa": "کتاب",
+   "category": "icons",
+   "file": "icons/tabler/book.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "book",
+    "icon",
+    "آیکن",
+    "کتاب"
+   ]
+  },
+  {
+   "id": "tabler:info-circle",
+   "name_en": "info circle",
+   "name_fa": "اطلاعات",
+   "category": "icons",
+   "file": "icons/tabler/info-circle.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "circle",
+    "icon",
+    "آیکن",
+    "دایره"
+   ]
+  },
+  {
+   "id": "tabler:users-group",
+   "name_en": "users group",
+   "name_fa": "کاربران",
+   "category": "icons",
+   "file": "icons/tabler/users-group.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "user",
+    "آیکن",
+    "کاربر"
+   ]
+  },
+  {
+   "id": "tabler:world",
+   "name_en": "world",
+   "name_fa": "جهان",
+   "category": "icons",
+   "file": "icons/tabler/world.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:target-arrow",
+   "name_en": "target arrow",
+   "name_fa": "هدف",
+   "category": "icons",
+   "file": "icons/tabler/target-arrow.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "arrow",
+    "icon",
+    "آیکن",
+    "فلش"
+   ]
+  },
+  {
+   "id": "tabler:quote",
+   "name_en": "quote",
+   "name_fa": "گیومه",
+   "category": "icons",
+   "file": "icons/tabler/quote.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:brush",
+   "name_en": "brush",
+   "name_fa": "قلم‌مو",
+   "category": "icons",
+   "file": "icons/tabler/brush.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:crop",
+   "name_en": "crop",
+   "name_fa": "برش",
+   "category": "icons",
+   "file": "icons/tabler/crop.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "tabler:rotate",
+   "name_en": "rotate",
+   "name_fa": "چرخش",
+   "category": "icons",
+   "file": "icons/tabler/rotate.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/tabler/tabler-icons",
+   "license": "MIT",
+   "attribution": "Tabler Icons © Paweł Kuna",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:flower-2",
+   "name_en": "flower 2",
+   "name_fa": "گل",
+   "category": "icons",
+   "file": "icons/lucide/flower-2.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "flower",
+    "icon",
+    "آیکن",
+    "گل"
+   ]
+  },
+  {
+   "id": "lucide:leaf",
+   "name_en": "leaf",
+   "name_fa": "برگ",
+   "category": "icons",
+   "file": "icons/lucide/leaf.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "leaf",
+    "آیکن",
+    "برگ"
+   ]
+  },
+  {
+   "id": "lucide:compass",
+   "name_en": "compass",
+   "name_fa": "قطب‌نما",
+   "category": "icons",
+   "file": "icons/lucide/compass.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "compass",
+    "icon",
+    "آیکن",
+    "قطب‌نما"
+   ]
+  },
+  {
+   "id": "lucide:gem",
+   "name_en": "gem",
+   "name_fa": "gem",
+   "category": "icons",
+   "file": "icons/lucide/gem.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:hexagon",
+   "name_en": "hexagon",
+   "name_fa": "hexagon",
+   "category": "icons",
+   "file": "icons/lucide/hexagon.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:shapes",
+   "name_en": "shapes",
+   "name_fa": "shapes",
+   "category": "icons",
+   "file": "icons/lucide/shapes.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:badge-check",
+   "name_en": "badge check",
+   "name_fa": "نشان",
+   "category": "icons",
+   "file": "icons/lucide/badge-check.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "badge",
+    "check",
+    "icon",
+    "آیکن",
+    "تیک",
+    "نشان"
+   ]
+  },
+  {
+   "id": "lucide:crown",
+   "name_en": "crown",
+   "name_fa": "تاج",
+   "category": "icons",
+   "file": "icons/lucide/crown.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "crown",
+    "icon",
+    "آیکن",
+    "تاج"
+   ]
+  },
+  {
+   "id": "lucide:diamond",
+   "name_en": "diamond",
+   "name_fa": "الماس",
+   "category": "icons",
+   "file": "icons/lucide/diamond.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "diamond",
+    "icon",
+    "آیکن",
+    "الماس"
+   ]
+  },
+  {
+   "id": "lucide:flame",
+   "name_en": "flame",
+   "name_fa": "flame",
+   "category": "icons",
+   "file": "icons/lucide/flame.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:sparkle",
+   "name_en": "sparkle",
+   "name_fa": "sparkle",
+   "category": "icons",
+   "file": "icons/lucide/sparkle.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:cloud-sun",
+   "name_en": "cloud sun",
+   "name_fa": "خورشید",
+   "category": "icons",
+   "file": "icons/lucide/cloud-sun.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "cloud",
+    "icon",
+    "sun",
+    "آیکن",
+    "ابر",
+    "خورشید"
+   ]
+  },
+  {
+   "id": "lucide:bird",
+   "name_en": "bird",
+   "name_fa": "bird",
+   "category": "icons",
+   "file": "icons/lucide/bird.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:rabbit",
+   "name_en": "rabbit",
+   "name_fa": "rabbit",
+   "category": "icons",
+   "file": "icons/lucide/rabbit.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:fish",
+   "name_en": "fish",
+   "name_fa": "fish",
+   "category": "icons",
+   "file": "icons/lucide/fish.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:snail",
+   "name_en": "snail",
+   "name_fa": "snail",
+   "category": "icons",
+   "file": "icons/lucide/snail.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:mountain",
+   "name_en": "mountain",
+   "name_fa": "mountain",
+   "category": "icons",
+   "file": "icons/lucide/mountain.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:tree-pine",
+   "name_en": "tree pine",
+   "name_fa": "سنجاق",
+   "category": "icons",
+   "file": "icons/lucide/tree-pine.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "pin",
+    "tree",
+    "آیکن",
+    "درخت",
+    "سنجاق"
+   ]
+  },
+  {
+   "id": "lucide:cherry",
+   "name_en": "cherry",
+   "name_fa": "cherry",
+   "category": "icons",
+   "file": "icons/lucide/cherry.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:rocket",
+   "name_en": "rocket",
+   "name_fa": "rocket",
+   "category": "icons",
+   "file": "icons/lucide/rocket.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:umbrella",
+   "name_en": "umbrella",
+   "name_fa": "umbrella",
+   "category": "icons",
+   "file": "icons/lucide/umbrella.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:coffee",
+   "name_en": "coffee",
+   "name_fa": "coffee",
+   "category": "icons",
+   "file": "icons/lucide/coffee.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:pizza",
+   "name_en": "pizza",
+   "name_fa": "pizza",
+   "category": "icons",
+   "file": "icons/lucide/pizza.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:cake",
+   "name_en": "cake",
+   "name_fa": "cake",
+   "category": "icons",
+   "file": "icons/lucide/cake.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:guitar",
+   "name_en": "guitar",
+   "name_fa": "guitar",
+   "category": "icons",
+   "file": "icons/lucide/guitar.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:palette",
+   "name_en": "palette",
+   "name_fa": "palette",
+   "category": "icons",
+   "file": "icons/lucide/palette.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:pen-tool",
+   "name_en": "pen tool",
+   "name_fa": "pen tool",
+   "category": "icons",
+   "file": "icons/lucide/pen-tool.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:ruler",
+   "name_en": "ruler",
+   "name_fa": "ruler",
+   "category": "icons",
+   "file": "icons/lucide/ruler.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:scissors",
+   "name_en": "scissors",
+   "name_fa": "scissors",
+   "category": "icons",
+   "file": "icons/lucide/scissors.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:stamp",
+   "name_en": "stamp",
+   "name_fa": "stamp",
+   "category": "icons",
+   "file": "icons/lucide/stamp.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:shapes",
+   "name_en": "shapes",
+   "name_fa": "shapes",
+   "category": "icons",
+   "file": "icons/lucide/shapes.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "lucide:trending-up",
+   "name_en": "trending up",
+   "name_fa": "trending up",
+   "category": "icons",
+   "file": "icons/lucide/trending-up.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/lucide-icons/lucide",
+   "license": "ISC",
+   "attribution": "Lucide Icons — ISC License",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:activity",
+   "name_en": "activity",
+   "name_fa": "activity",
+   "category": "icons",
+   "file": "icons/feather/activity.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:airplay",
+   "name_en": "airplay",
+   "name_fa": "airplay",
+   "category": "icons",
+   "file": "icons/feather/airplay.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:anchor",
+   "name_en": "anchor",
+   "name_fa": "لنگر",
+   "category": "icons",
+   "file": "icons/feather/anchor.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "anchor",
+    "icon",
+    "آیکن",
+    "لنگر"
+   ]
+  },
+  {
+   "id": "feather:aperture",
+   "name_en": "aperture",
+   "name_fa": "aperture",
+   "category": "icons",
+   "file": "icons/feather/aperture.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:award",
+   "name_en": "award",
+   "name_fa": "award",
+   "category": "icons",
+   "file": "icons/feather/award.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:bookmark",
+   "name_en": "bookmark",
+   "name_fa": "کتاب",
+   "category": "icons",
+   "file": "icons/feather/bookmark.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "book",
+    "icon",
+    "آیکن",
+    "کتاب"
+   ]
+  },
+  {
+   "id": "feather:box",
+   "name_en": "box",
+   "name_fa": "box",
+   "category": "icons",
+   "file": "icons/feather/box.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:briefcase",
+   "name_en": "briefcase",
+   "name_fa": "briefcase",
+   "category": "icons",
+   "file": "icons/feather/briefcase.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:camera",
+   "name_en": "camera",
+   "name_fa": "دوربین",
+   "category": "icons",
+   "file": "icons/feather/camera.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "camera",
+    "icon",
+    "آیکن",
+    "دوربین"
+   ]
+  },
+  {
+   "id": "feather:cast",
+   "name_en": "cast",
+   "name_fa": "cast",
+   "category": "icons",
+   "file": "icons/feather/cast.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:circle",
+   "name_en": "circle",
+   "name_fa": "دایره",
+   "category": "icons",
+   "file": "icons/feather/circle.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "circle",
+    "icon",
+    "آیکن",
+    "دایره"
+   ]
+  },
+  {
+   "id": "feather:clipboard",
+   "name_en": "clipboard",
+   "name_fa": "clipboard",
+   "category": "icons",
+   "file": "icons/feather/clipboard.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:cloud-drizzle",
+   "name_en": "cloud drizzle",
+   "name_fa": "ابر",
+   "category": "icons",
+   "file": "icons/feather/cloud-drizzle.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "cloud",
+    "icon",
+    "آیکن",
+    "ابر"
+   ]
+  },
+  {
+   "id": "feather:code",
+   "name_en": "code",
+   "name_fa": "code",
+   "category": "icons",
+   "file": "icons/feather/code.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:columns",
+   "name_en": "columns",
+   "name_fa": "columns",
+   "category": "icons",
+   "file": "icons/feather/columns.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:credit-card",
+   "name_en": "credit card",
+   "name_fa": "ویرایش",
+   "category": "icons",
+   "file": "icons/feather/credit-card.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "edit",
+    "icon",
+    "آیکن",
+    "ویرایش"
+   ]
+  },
+  {
+   "id": "feather:crop",
+   "name_en": "crop",
+   "name_fa": "crop",
+   "category": "icons",
+   "file": "icons/feather/crop.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:dollar-sign",
+   "name_en": "dollar sign",
+   "name_fa": "dollar sign",
+   "category": "icons",
+   "file": "icons/feather/dollar-sign.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:droplet",
+   "name_en": "droplet",
+   "name_fa": "droplet",
+   "category": "icons",
+   "file": "icons/feather/droplet.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:edit-2",
+   "name_en": "edit 2",
+   "name_fa": "ویرایش",
+   "category": "icons",
+   "file": "icons/feather/edit-2.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "edit",
+    "icon",
+    "آیکن",
+    "ویرایش"
+   ]
+  },
+  {
+   "id": "feather:external-link",
+   "name_en": "external link",
+   "name_fa": "external link",
+   "category": "icons",
+   "file": "icons/feather/external-link.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:film",
+   "name_en": "film",
+   "name_fa": "film",
+   "category": "icons",
+   "file": "icons/feather/film.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:filter",
+   "name_en": "filter",
+   "name_fa": "filter",
+   "category": "icons",
+   "file": "icons/feather/filter.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:folder",
+   "name_en": "folder",
+   "name_fa": "folder",
+   "category": "icons",
+   "file": "icons/feather/folder.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:gift",
+   "name_en": "gift",
+   "name_fa": "هدیه",
+   "category": "icons",
+   "file": "icons/feather/gift.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "gift",
+    "icon",
+    "آیکن",
+    "هدیه"
+   ]
+  },
+  {
+   "id": "feather:globe",
+   "name_en": "globe",
+   "name_fa": "globe",
+   "category": "icons",
+   "file": "icons/feather/globe.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:grid",
+   "name_en": "grid",
+   "name_fa": "شبکه",
+   "category": "icons",
+   "file": "icons/feather/grid.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "grid",
+    "icon",
+    "آیکن",
+    "شبکه"
+   ]
+  },
+  {
+   "id": "feather:hash",
+   "name_en": "hash",
+   "name_fa": "hash",
+   "category": "icons",
+   "file": "icons/feather/hash.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:headphones",
+   "name_en": "headphones",
+   "name_fa": "headphones",
+   "category": "icons",
+   "file": "icons/feather/headphones.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:inbox",
+   "name_en": "inbox",
+   "name_fa": "inbox",
+   "category": "icons",
+   "file": "icons/feather/inbox.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:key",
+   "name_en": "key",
+   "name_fa": "کلید",
+   "category": "icons",
+   "file": "icons/feather/key.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "key",
+    "آیکن",
+    "کلید"
+   ]
+  },
+  {
+   "id": "feather:layers",
+   "name_en": "layers",
+   "name_fa": "layers",
+   "category": "icons",
+   "file": "icons/feather/layers.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:life-buoy",
+   "name_en": "life buoy",
+   "name_fa": "life buoy",
+   "category": "icons",
+   "file": "icons/feather/life-buoy.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:link",
+   "name_en": "link",
+   "name_fa": "link",
+   "category": "icons",
+   "file": "icons/feather/link.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:list",
+   "name_en": "list",
+   "name_fa": "list",
+   "category": "icons",
+   "file": "icons/feather/list.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:lock",
+   "name_en": "lock",
+   "name_fa": "قفل",
+   "category": "icons",
+   "file": "icons/feather/lock.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "lock",
+    "آیکن",
+    "قفل"
+   ]
+  },
+  {
+   "id": "feather:map",
+   "name_en": "map",
+   "name_fa": "نقشه",
+   "category": "icons",
+   "file": "icons/feather/map.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "map",
+    "آیکن",
+    "نقشه"
+   ]
+  },
+  {
+   "id": "feather:maximize",
+   "name_en": "maximize",
+   "name_fa": "maximize",
+   "category": "icons",
+   "file": "icons/feather/maximize.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:mic",
+   "name_en": "mic",
+   "name_fa": "mic",
+   "category": "icons",
+   "file": "icons/feather/mic.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:monitor",
+   "name_en": "monitor",
+   "name_fa": "monitor",
+   "category": "icons",
+   "file": "icons/feather/monitor.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:moon",
+   "name_en": "moon",
+   "name_fa": "ماه",
+   "category": "icons",
+   "file": "icons/feather/moon.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "moon",
+    "آیکن",
+    "ماه"
+   ]
+  },
+  {
+   "id": "feather:move",
+   "name_en": "move",
+   "name_fa": "move",
+   "category": "icons",
+   "file": "icons/feather/move.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:navigation",
+   "name_en": "navigation",
+   "name_fa": "navigation",
+   "category": "icons",
+   "file": "icons/feather/navigation.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:paperclip",
+   "name_en": "paperclip",
+   "name_fa": "paperclip",
+   "category": "icons",
+   "file": "icons/feather/paperclip.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:pen-tool",
+   "name_en": "pen tool",
+   "name_fa": "pen tool",
+   "category": "icons",
+   "file": "icons/feather/pen-tool.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:phone",
+   "name_en": "phone",
+   "name_fa": "phone",
+   "category": "icons",
+   "file": "icons/feather/phone.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:pie-chart",
+   "name_en": "pie chart",
+   "name_fa": "نمودار",
+   "category": "icons",
+   "file": "icons/feather/pie-chart.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "chart",
+    "icon",
+    "آیکن",
+    "نمودار"
+   ]
+  },
+  {
+   "id": "feather:play",
+   "name_en": "play",
+   "name_fa": "play",
+   "category": "icons",
+   "file": "icons/feather/play.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:plus-square",
+   "name_en": "plus square",
+   "name_fa": "به‌علاوه",
+   "category": "icons",
+   "file": "icons/feather/plus-square.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "plus",
+    "square",
+    "آیکن",
+    "به‌علاوه",
+    "مربع"
+   ]
+  },
+  {
+   "id": "feather:printer",
+   "name_en": "printer",
+   "name_fa": "printer",
+   "category": "icons",
+   "file": "icons/feather/printer.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:radio",
+   "name_en": "radio",
+   "name_fa": "radio",
+   "category": "icons",
+   "file": "icons/feather/radio.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:repeat",
+   "name_en": "repeat",
+   "name_fa": "repeat",
+   "category": "icons",
+   "file": "icons/feather/repeat.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:rotate-ccw",
+   "name_en": "rotate ccw",
+   "name_fa": "rotate ccw",
+   "category": "icons",
+   "file": "icons/feather/rotate-ccw.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:save",
+   "name_en": "save",
+   "name_fa": "save",
+   "category": "icons",
+   "file": "icons/feather/save.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:scissors",
+   "name_en": "scissors",
+   "name_fa": "scissors",
+   "category": "icons",
+   "file": "icons/feather/scissors.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:send",
+   "name_en": "send",
+   "name_fa": "send",
+   "category": "icons",
+   "file": "icons/feather/send.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:settings",
+   "name_en": "settings",
+   "name_fa": "تنظیمات",
+   "category": "icons",
+   "file": "icons/feather/settings.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "settings",
+    "آیکن",
+    "تنظیمات"
+   ]
+  },
+  {
+   "id": "feather:sliders",
+   "name_en": "sliders",
+   "name_fa": "sliders",
+   "category": "icons",
+   "file": "icons/feather/sliders.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:speaker",
+   "name_en": "speaker",
+   "name_fa": "بلندگو",
+   "category": "icons",
+   "file": "icons/feather/speaker.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "speaker",
+    "آیکن",
+    "بلندگو"
+   ]
+  },
+  {
+   "id": "feather:square",
+   "name_en": "square",
+   "name_fa": "مربع",
+   "category": "icons",
+   "file": "icons/feather/square.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "square",
+    "آیکن",
+    "مربع"
+   ]
+  },
+  {
+   "id": "feather:sun",
+   "name_en": "sun",
+   "name_fa": "خورشید",
+   "category": "icons",
+   "file": "icons/feather/sun.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "sun",
+    "آیکن",
+    "خورشید"
+   ]
+  },
+  {
+   "id": "feather:tag",
+   "name_en": "tag",
+   "name_fa": "tag",
+   "category": "icons",
+   "file": "icons/feather/tag.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:target",
+   "name_en": "target",
+   "name_fa": "target",
+   "category": "icons",
+   "file": "icons/feather/target.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:thermometer",
+   "name_en": "thermometer",
+   "name_fa": "thermometer",
+   "category": "icons",
+   "file": "icons/feather/thermometer.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:thumbs-up",
+   "name_en": "thumbs up",
+   "name_fa": "thumbs up",
+   "category": "icons",
+   "file": "icons/feather/thumbs-up.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:trash-2",
+   "name_en": "trash 2",
+   "name_fa": "trash 2",
+   "category": "icons",
+   "file": "icons/feather/trash-2.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:trending-up",
+   "name_en": "trending up",
+   "name_fa": "trending up",
+   "category": "icons",
+   "file": "icons/feather/trending-up.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:truck",
+   "name_en": "truck",
+   "name_fa": "truck",
+   "category": "icons",
+   "file": "icons/feather/truck.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:tv",
+   "name_en": "tv",
+   "name_fa": "tv",
+   "category": "icons",
+   "file": "icons/feather/tv.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:umbrella",
+   "name_en": "umbrella",
+   "name_fa": "umbrella",
+   "category": "icons",
+   "file": "icons/feather/umbrella.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:video",
+   "name_en": "video",
+   "name_fa": "video",
+   "category": "icons",
+   "file": "icons/feather/video.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:voicemail",
+   "name_en": "voicemail",
+   "name_fa": "نامه",
+   "category": "icons",
+   "file": "icons/feather/voicemail.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "mail",
+    "آیکن",
+    "نامه"
+   ]
+  },
+  {
+   "id": "feather:wifi",
+   "name_en": "wifi",
+   "name_fa": "wifi",
+   "category": "icons",
+   "file": "icons/feather/wifi.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:wind",
+   "name_en": "wind",
+   "name_fa": "wind",
+   "category": "icons",
+   "file": "icons/feather/wind.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "feather:zoom-in",
+   "name_en": "zoom in",
+   "name_fa": "zoom in",
+   "category": "icons",
+   "file": "icons/feather/zoom-in.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/feathericons/feather",
+   "license": "MIT",
+   "attribution": "Feather Icons © Cole Bemis",
+   "tags": [
+    "icon",
+    "آیکن"
+   ]
+  },
+  {
+   "id": "openmoji:2764",
+   "name_en": "قلب سرخ",
+   "name_fa": "قلب سرخ",
+   "category": "icons",
+   "file": "icons/openmoji/2764.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:2B50",
+   "name_en": "ستاره",
+   "name_fa": "ستاره",
+   "category": "icons",
+   "file": "icons/openmoji/2B50.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F338",
+   "name_en": "گل شکوفه",
+   "name_fa": "گل شکوفه",
+   "category": "icons",
+   "file": "icons/openmoji/1F338.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F33F",
+   "name_en": "سبزی خوردن",
+   "name_fa": "سبزی خوردن",
+   "category": "icons",
+   "file": "icons/openmoji/1F33F.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F342",
+   "name_en": "برگ‌های باد",
+   "name_fa": "برگ‌های باد",
+   "category": "icons",
+   "file": "icons/openmoji/1F342.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F30A",
+   "name_en": "موج دریا",
+   "name_fa": "موج دریا",
+   "category": "icons",
+   "file": "icons/openmoji/1F30A.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F3A8",
+   "name_en": "پالت نقاشی",
+   "name_fa": "پالت نقاشی",
+   "category": "icons",
+   "file": "icons/openmoji/1F3A8.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F3B5",
+   "name_en": "نت موسیقی",
+   "name_fa": "نت موسیقی",
+   "category": "icons",
+   "file": "icons/openmoji/1F3B5.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F431",
+   "name_en": "گربه",
+   "name_fa": "گربه",
+   "category": "icons",
+   "file": "icons/openmoji/1F431.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F415",
+   "name_en": "سگ",
+   "name_fa": "سگ",
+   "category": "icons",
+   "file": "icons/openmoji/1F415.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F426",
+   "name_en": "پرنده",
+   "name_fa": "پرنده",
+   "category": "icons",
+   "file": "icons/openmoji/1F426.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F41A",
+   "name_en": "حلزون",
+   "name_fa": "حلزون",
+   "category": "icons",
+   "file": "icons/openmoji/1F41A.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F334",
+   "name_en": "نخل",
+   "name_fa": "نخل",
+   "category": "icons",
+   "file": "icons/openmoji/1F334.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F384",
+   "name_en": "درخت کریسمس",
+   "name_fa": "درخت کریسمس",
+   "category": "icons",
+   "file": "icons/openmoji/1F384.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:2600",
+   "name_en": "خورشید",
+   "name_fa": "خورشید",
+   "category": "icons",
+   "file": "icons/openmoji/2600.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F319",
+   "name_en": "هلال ماه",
+   "name_fa": "هلال ماه",
+   "category": "icons",
+   "file": "icons/openmoji/1F319.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:26C4",
+   "name_en": "آدم برفی",
+   "name_fa": "آدم برفی",
+   "category": "icons",
+   "file": "icons/openmoji/26C4.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F525",
+   "name_en": "آتش",
+   "name_fa": "آتش",
+   "category": "icons",
+   "file": "icons/openmoji/1F525.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F4A7",
+   "name_en": "قطره",
+   "name_fa": "قطره",
+   "category": "icons",
+   "file": "icons/openmoji/1F4A7.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F308",
+   "name_en": "رنگین‌کمان",
+   "name_fa": "رنگین‌کمان",
+   "category": "icons",
+   "file": "icons/openmoji/1F308.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F3C6",
+   "name_en": "جام قهرمانی",
+   "name_fa": "جام قهرمانی",
+   "category": "icons",
+   "file": "icons/openmoji/1F3C6.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F381",
+   "name_en": "هدیه",
+   "name_fa": "هدیه",
+   "category": "icons",
+   "file": "icons/openmoji/1F381.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:270B",
+   "name_en": "دست",
+   "name_fa": "دست",
+   "category": "icons",
+   "file": "icons/openmoji/270B.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F44D",
+   "name_en": "پسند",
+   "name_fa": "پسند",
+   "category": "icons",
+   "file": "icons/openmoji/1F44D.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F4AC",
+   "name_en": "حباب گفتگو",
+   "name_fa": "حباب گفتگو",
+   "category": "icons",
+   "file": "icons/openmoji/1F4AC.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F4C5",
+   "name_en": "تقویم",
+   "name_fa": "تقویم",
+   "category": "icons",
+   "file": "icons/openmoji/1F4C5.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:23F0",
+   "name_en": "راس ساعت",
+   "name_fa": "راس ساعت",
+   "category": "icons",
+   "file": "icons/openmoji/23F0.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F4F7",
+   "name_en": "دوربین",
+   "name_fa": "دوربین",
+   "category": "icons",
+   "file": "icons/openmoji/1F4F7.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F3B7",
+   "name_en": "ساکسوفون",
+   "name_fa": "ساکسوفون",
+   "category": "icons",
+   "file": "icons/openmoji/1F3B7.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "openmoji:1F9F8",
+   "name_en": "عروسک",
+   "name_fa": "عروسک",
+   "category": "icons",
+   "file": "icons/openmoji/1F9F8.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/hfg-gmuend/openmoji",
+   "license": "CC BY-SA 4.0",
+   "attribution": "OpenMoji — CC BY-SA 4.0",
+   "tags": [
+    "color",
+    "emoji",
+    "شکلک"
+   ]
+  },
+  {
+   "id": "open-doodles:levitate",
+   "name_en": "levitate",
+   "name_fa": "levitate",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/levitate.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:sitting-reading",
+   "name_en": "sitting reading",
+   "name_fa": "sitting reading",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/sitting-reading.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:loving",
+   "name_en": "loving",
+   "name_fa": "loving",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/loving.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:plant",
+   "name_en": "plant",
+   "name_fa": "گیاه",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/plant.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "plant",
+    "آدم",
+    "تصویرسازی",
+    "گیاه"
+   ]
+  },
+  {
+   "id": "open-doodles:swinging",
+   "name_en": "swinging",
+   "name_fa": "swinging",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/swinging.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:ballet",
+   "name_en": "ballet",
+   "name_fa": "ballet",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/ballet.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:coffee",
+   "name_en": "coffee",
+   "name_fa": "coffee",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/coffee.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:laying",
+   "name_en": "laying",
+   "name_fa": "laying",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/laying.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:meditating",
+   "name_en": "meditating",
+   "name_fa": "ویرایش",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/meditating.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "edit",
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی",
+    "ویرایش"
+   ]
+  },
+  {
+   "id": "open-doodles:running",
+   "name_en": "running",
+   "name_fa": "running",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/running.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:selfie",
+   "name_en": "selfie",
+   "name_fa": "selfie",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/selfie.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:strolling",
+   "name_en": "strolling",
+   "name_fa": "strolling",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/strolling.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:unboxing",
+   "name_en": "unboxing",
+   "name_fa": "unboxing",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/unboxing.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:zombieing",
+   "name_en": "zombieing",
+   "name_fa": "zombieing",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/zombieing.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:chilling",
+   "name_en": "chilling",
+   "name_fa": "chilling",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/chilling.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:dancing",
+   "name_en": "dancing",
+   "name_fa": "dancing",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/dancing.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:jumping",
+   "name_en": "jumping",
+   "name_fa": "سنجاق",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/jumping.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "pin",
+    "آدم",
+    "تصویرسازی",
+    "سنجاق"
+   ]
+  },
+  {
+   "id": "open-doodles:reading",
+   "name_en": "reading",
+   "name_fa": "reading",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/reading.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:sleek",
+   "name_en": "sleek",
+   "name_fa": "sleek",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/sleek.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:sprinting",
+   "name_en": "sprinting",
+   "name_fa": "sprinting",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/sprinting.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:rolling",
+   "name_en": "rolling",
+   "name_fa": "rolling",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/rolling.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "open-doodles:petting",
+   "name_en": "petting",
+   "name_fa": "petting",
+   "category": "illustrations",
+   "file": "illustrations/open-doodles/petting.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://www.opendoodles.com",
+   "license": "CC0 1.0",
+   "attribution": "Open Doodles by Pablo Stanley — CC0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:sitting-1",
+   "name_en": "sitting-1",
+   "name_fa": "sitting-1",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/sitting-1.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:sitting-2",
+   "name_en": "sitting-2",
+   "name_fa": "sitting-2",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/sitting-2.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:sitting-3",
+   "name_en": "sitting-3",
+   "name_fa": "sitting-3",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/sitting-3.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:sitting-4",
+   "name_en": "sitting-4",
+   "name_fa": "sitting-4",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/sitting-4.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:sitting-5",
+   "name_en": "sitting-5",
+   "name_fa": "sitting-5",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/sitting-5.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:sitting-6",
+   "name_en": "sitting-6",
+   "name_fa": "sitting-6",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/sitting-6.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:sitting-7",
+   "name_en": "sitting-7",
+   "name_fa": "sitting-7",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/sitting-7.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:sitting-8",
+   "name_en": "sitting-8",
+   "name_fa": "sitting-8",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/sitting-8.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-1",
+   "name_en": "standing-1",
+   "name_fa": "standing-1",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-1.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-10",
+   "name_en": "standing-10",
+   "name_fa": "standing-10",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-10.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-11",
+   "name_en": "standing-11",
+   "name_fa": "standing-11",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-11.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-12",
+   "name_en": "standing-12",
+   "name_fa": "standing-12",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-12.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-13",
+   "name_en": "standing-13",
+   "name_fa": "standing-13",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-13.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-14",
+   "name_en": "standing-14",
+   "name_fa": "standing-14",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-14.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-15",
+   "name_en": "standing-15",
+   "name_fa": "standing-15",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-15.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-16",
+   "name_en": "standing-16",
+   "name_fa": "standing-16",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-16.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-17",
+   "name_en": "standing-17",
+   "name_fa": "standing-17",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-17.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-18",
+   "name_en": "standing-18",
+   "name_fa": "standing-18",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-18.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-19",
+   "name_en": "standing-19",
+   "name_fa": "standing-19",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-19.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "humaaans:standing-2",
+   "name_en": "standing-2",
+   "name_fa": "standing-2",
+   "category": "illustrations",
+   "file": "illustrations/humaaans/standing-2.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/Calinou/humaaans",
+   "license": "CC BY 4.0",
+   "attribution": "Humaaans © Pablo Stanley — CC BY 4.0",
+   "tags": [
+    "illustration",
+    "people",
+    "آدم",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:404-not-found-shopping",
+   "name_en": "404 not found shopping",
+   "name_fa": "404 not found shopping",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/404-not-found-shopping.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:404-not-found-smiley",
+   "name_en": "404 not found smiley",
+   "name_fa": "404 not found smiley",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/404-not-found-smiley.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:authentication-form-fields",
+   "name_en": "authentication form fields",
+   "name_fa": "authentication form fields",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/authentication-form-fields.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:balloon-package-flying",
+   "name_en": "balloon package flying",
+   "name_fa": "balloon package flying",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/balloon-package-flying.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:couple-dancing-music",
+   "name_en": "couple dancing music",
+   "name_fa": "couple dancing music",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/couple-dancing-music.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:credit-card-payment-receipt",
+   "name_en": "credit card payment receipt",
+   "name_fa": "credit card payment receipt",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/credit-card-payment-receipt.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:document-folders",
+   "name_en": "document folders",
+   "name_fa": "document folders",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/document-folders.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:employees-working-charts",
+   "name_en": "employees working charts",
+   "name_fa": "employees working charts",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/employees-working-charts.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:employees-working-office",
+   "name_en": "employees working office",
+   "name_fa": "employees working office",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/employees-working-office.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:gaming-controller-ghosts",
+   "name_en": "gaming controller ghosts",
+   "name_fa": "gaming controller ghosts",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/gaming-controller-ghosts.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:group-brainstorming",
+   "name_en": "group brainstorming",
+   "name_fa": "باران",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/group-brainstorming.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "rain",
+    "باران",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:laptop-404-not-found-error",
+   "name_en": "laptop 404 not found error",
+   "name_fa": "laptop 404 not found error",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/laptop-404-not-found-error.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:laptop-server-error",
+   "name_en": "laptop server error",
+   "name_fa": "laptop server error",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/laptop-server-error.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:man-adjusting-settings",
+   "name_en": "man adjusting settings",
+   "name_fa": "man adjusting settings",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/man-adjusting-settings.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:man-car-service-repairing",
+   "name_en": "man car service repairing",
+   "name_fa": "man car service repairing",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/man-car-service-repairing.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "flowbite:man-clock-shopping-charts",
+   "name_en": "man clock shopping charts",
+   "name_fa": "man clock shopping charts",
+   "category": "illustrations",
+   "file": "illustrations/flowbite/man-clock-shopping-charts.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/themesberg/flowbite-illustrations",
+   "license": "MIT",
+   "attribution": "Flowbite Illustrations © Themesberg — MIT",
+   "tags": [
+    "3d",
+    "illustration",
+    "تصویرسازی"
+   ]
+  },
+  {
+   "id": "patternfills:circles-1",
+   "name_en": "circles 1",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-1.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:circles-2",
+   "name_en": "circles 2",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-2.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:circles-3",
+   "name_en": "circles 3",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-3.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:circles-4",
+   "name_en": "circles 4",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-4.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:circles-5",
+   "name_en": "circles 5",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-5.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:circles-6",
+   "name_en": "circles 6",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-6.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:circles-7",
+   "name_en": "circles 7",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-7.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:circles-8",
+   "name_en": "circles 8",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-8.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:circles-9",
+   "name_en": "circles 9",
+   "name_fa": "دایره",
+   "category": "patterns",
+   "file": "patterns/patternfills/circles-9.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "circle",
+    "circles",
+    "fill",
+    "pattern",
+    "الگو",
+    "دایره",
+    "دایره‌ها"
+   ]
+  },
+  {
+   "id": "patternfills:diagonal-stripe-1",
+   "name_en": "diagonal stripe 1",
+   "name_fa": "مورب",
+   "category": "patterns",
+   "file": "patterns/patternfills/diagonal-stripe-1.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "diagonal",
+    "fill",
+    "pattern",
+    "الگو",
+    "مورب"
+   ]
+  },
+  {
+   "id": "patternfills:diagonal-stripe-2",
+   "name_en": "diagonal stripe 2",
+   "name_fa": "مورب",
+   "category": "patterns",
+   "file": "patterns/patternfills/diagonal-stripe-2.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "diagonal",
+    "fill",
+    "pattern",
+    "الگو",
+    "مورب"
+   ]
+  },
+  {
+   "id": "patternfills:diagonal-stripe-3",
+   "name_en": "diagonal stripe 3",
+   "name_fa": "مورب",
+   "category": "patterns",
+   "file": "patterns/patternfills/diagonal-stripe-3.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "diagonal",
+    "fill",
+    "pattern",
+    "الگو",
+    "مورب"
+   ]
+  },
+  {
+   "id": "patternfills:diagonal-stripe-4",
+   "name_en": "diagonal stripe 4",
+   "name_fa": "مورب",
+   "category": "patterns",
+   "file": "patterns/patternfills/diagonal-stripe-4.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "diagonal",
+    "fill",
+    "pattern",
+    "الگو",
+    "مورب"
+   ]
+  },
+  {
+   "id": "patternfills:diagonal-stripe-5",
+   "name_en": "diagonal stripe 5",
+   "name_fa": "مورب",
+   "category": "patterns",
+   "file": "patterns/patternfills/diagonal-stripe-5.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "diagonal",
+    "fill",
+    "pattern",
+    "الگو",
+    "مورب"
+   ]
+  },
+  {
+   "id": "patternfills:diagonal-stripe-6",
+   "name_en": "diagonal stripe 6",
+   "name_fa": "مورب",
+   "category": "patterns",
+   "file": "patterns/patternfills/diagonal-stripe-6.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "diagonal",
+    "fill",
+    "pattern",
+    "الگو",
+    "مورب"
+   ]
+  },
+  {
+   "id": "patternfills:dots-1",
+   "name_en": "dots 1",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-1.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "patternfills:dots-2",
+   "name_en": "dots 2",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-2.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "patternfills:dots-3",
+   "name_en": "dots 3",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-3.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "patternfills:dots-4",
+   "name_en": "dots 4",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-4.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "patternfills:dots-5",
+   "name_en": "dots 5",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-5.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "patternfills:dots-6",
+   "name_en": "dots 6",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-6.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "patternfills:dots-7",
+   "name_en": "dots 7",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-7.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "patternfills:dots-8",
+   "name_en": "dots 8",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-8.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "patternfills:dots-9",
+   "name_en": "dots 9",
+   "name_fa": "نقطه",
+   "category": "patterns",
+   "file": "patterns/patternfills/dots-9.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://github.com/iros/patternfills",
+   "license": "MIT",
+   "attribution": "PatternFills © Irene Ros — MIT",
+   "tags": [
+    "dots",
+    "fill",
+    "pattern",
+    "الگو",
+    "نقطه"
+   ]
+  },
+  {
+   "id": "hero-patterns:anchors-away",
+   "name_en": "anchors away",
+   "name_fa": "لنگر",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/anchors-away.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "anchor",
+    "background",
+    "pattern",
+    "الگو",
+    "لنگر"
+   ]
+  },
+  {
+   "id": "hero-patterns:circuit-board",
+   "name_en": "circuit board",
+   "name_fa": "مدار",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/circuit-board.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "circuit",
+    "pattern",
+    "الگو",
+    "مدار"
+   ]
+  },
+  {
+   "id": "hero-patterns:cutout",
+   "name_en": "cutout",
+   "name_fa": "cutout",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/cutout.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "pattern",
+    "الگو"
+   ]
+  },
+  {
+   "id": "hero-patterns:endless-clouds",
+   "name_en": "endless clouds",
+   "name_fa": "endless clouds",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/endless-clouds.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "pattern",
+    "الگو"
+   ]
+  },
+  {
+   "id": "hero-patterns:floating-cogs",
+   "name_en": "floating cogs",
+   "name_fa": "floating cogs",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/floating-cogs.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "pattern",
+    "الگو"
+   ]
+  },
+  {
+   "id": "hero-patterns:formal-invitation",
+   "name_en": "formal invitation",
+   "name_fa": "formal invitation",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/formal-invitation.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "pattern",
+    "الگو"
+   ]
+  },
+  {
+   "id": "hero-patterns:jigsaw",
+   "name_en": "jigsaw",
+   "name_fa": "jigsaw",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/jigsaw.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "pattern",
+    "الگو"
+   ]
+  },
+  {
+   "id": "hero-patterns:jupiter",
+   "name_en": "jupiter",
+   "name_fa": "مشتری",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/jupiter.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "jupiter",
+    "pattern",
+    "الگو",
+    "مشتری"
+   ]
+  },
+  {
+   "id": "hero-patterns:leaf",
+   "name_en": "leaf",
+   "name_fa": "برگ",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/leaf.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "leaf",
+    "pattern",
+    "الگو",
+    "برگ"
+   ]
+  },
+  {
+   "id": "hero-patterns:overcast",
+   "name_en": "overcast",
+   "name_fa": "overcast",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/overcast.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "pattern",
+    "الگو"
+   ]
+  },
+  {
+   "id": "hero-patterns:texture",
+   "name_en": "texture",
+   "name_fa": "ایکس",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/texture.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "pattern",
+    "x",
+    "الگو",
+    "ایکس"
+   ]
+  },
+  {
+   "id": "hero-patterns:topography",
+   "name_en": "topography",
+   "name_fa": "توپوگرافی",
+   "category": "patterns",
+   "file": "patterns/hero-patterns/topography.svg",
+   "format": "svg",
+   "vector": true,
+   "source": "https://heropatterns.com",
+   "license": "CC BY 4.0 (per heropatterns.com)",
+   "attribution": "Hero Patterns © Steve Schoger — CC BY 4.0",
+   "tags": [
+    "background",
+    "pattern",
+    "topography",
+    "الگو",
+    "توپوگرافی"
+   ]
+  }
+ ]
+}
