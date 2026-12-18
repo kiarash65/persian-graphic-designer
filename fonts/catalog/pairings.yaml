@@ -1,0 +1,24 @@
+# Seed pairing evaluations — evaluated by scripts/fonts/pairing.py, refined by hand.
+# These are STARTING recommendations; the brief always wins.
+pairings:
+  - use: headlines+body
+    pair: [lalezar, vazirmatn]
+    verdict: "کلاسیک پوستر فارسی؛ لاله‌زار صدای پوستری دارد، وزیرمتن خنثی و خوانا."
+  - use: headlines+body
+    pair: [estedad, parastoo]
+    verdict: "مدرن-ادیتوریال: استعداد سنگین برای تیتر، پرستو سریفی برای متن بلند."
+  - use: headlines+body
+    pair: [reem-kufi, amiri]
+    verdict: "هندسی-کلاسیک؛ مناسب میراث فرهنگی با لحن معاصر."
+  - use: display+editorial
+    pair: [jomhuria, gandom]
+    verdict: "تیتر خیلی پر و مطمئن + متن گرم؛ برای کارناوال/جشن."
+  - use: scientific+technical
+    pair: [vazirmatn, zira-code]
+    verdict: "اینفوگرافیک داده‌محور؛ اعداد تک‌فاصله Zira کنار متن وزیرمتن."
+  - use: traditional+modern
+    pair: [gulzar, estedad]
+    verdict: "نستعلیق فقط برای یک خط قهرمان؛ بدنه‌ی مدرن استعداد. سکوت را حفظ کن."
+  - use: persian+latin
+    pair: [estedad, inter]
+    verdict: "وزن‌های ۷۰۰ دو طرف هم‌خوان؛ برای محصول/دوزبانه."

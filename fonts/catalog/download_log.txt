@@ -1,0 +1,367 @@
+dataset: 83 fonts
+
+== vazirmatn [OFL] ==
+  + zip ok (148 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== aradvf [OFL] ==
+  + zip ok (93 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== aq-normal-sans [OFL] ==
+  + zip ok (10 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== samim [OFL] ==
+  + zip ok (12 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== shabnam [OFL] ==
+  + zip ok (20 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== estedad [OFL] ==
+  + zip ok (10 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== kuhmard [OFL] ==
+  + zip ok (1 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== dastkhat [OFL] ==
+  + zip ok (90 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== sepehr [OFL] ==
+  + zip ok (10 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== sahel [OFL] ==
+  + zip ok (21 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== nahid [BVL] ==
+
+== xm-yekan [GPL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== elham [GPL] ==
+  ! zip failed: File is not a zip file
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== ganjnamehsans [OFL] ==
+  + zip ok (2 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== behdad [OFL] ==
+  + zip ok (2 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== koodak [BVL] ==
+
+== shahab [OFL] ==
+  + zip ok (2 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== iranian-sans [BVL] ==
+
+== lemonada [OFL] ==
+  + zip ok (6 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== alan-sans [OFL] ==
+  + zip ok (8 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== almarai [OFL] ==
+  + zip ok (4 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== changa [OFL] ==
+  + zip ok (8 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== el-messiri [OFL] ==
+  + zip ok (5 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== harmattan [OFL] ==
+  + zip ok (4 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== alexandria [OFL] ==
+  + zip ok (10 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== cairo [OFL] ==
+  + zip ok (9 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== reem-kufi [OFL] ==
+  + zip ok (5 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== vazir-code [BVL] ==
+
+== vira [OFL] ==
+  + zip ok (1 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== zira-code [OFL] ==
+  + zip ok (1 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== amiri [OFL] ==
+  + zip ok (6 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== parastoo [OFL] ==
+  + zip ok (16 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== gandom [OFL] ==
+  + zip ok (4 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== mirza [OFL] ==
+  + zip ok (4 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== katibeh [OFL] ==
+  ! zip failed: File is not a zip file
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== nika [OFL] ==
+  + zip ok (2 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== farbod [OFL] ==
+  + zip ok (2 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== freefarsi [Apache] ==
+  + zip ok (5 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== homa [GPL] ==
+  ! zip failed: File is not a zip file
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== pfont [OFL] ==
+  + zip ok (24 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== nazli [GPL] ==
+  + zip ok (2 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== roya [BVL] ==
+
+== lateef [OFL] ==
+  + zip ok (7 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== aref-ruqaa [OFL] ==
+  + zip ok (2 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== scheherazade-new [OFL] ==
+  + zip ok (4 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== markazi-text [OFL] ==
+  + zip ok (5 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== xb-yas [GPL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== xb-riyaz [GPL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== xb-zar [OFL] ==
+  + zip ok (6 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== xb-shafigh [GPL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== xb-shafigh-kurd [GPL] ==
+  ! zip failed: URL can't contain control characters. '/alr-rashidi/Awesome-Persian-Fonts/refs/heads/main/data/font-files/Shafigh Kurd.zip' (found at least ' ')
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== xb-shafigh-uzbek [GPL] ==
+  ! zip failed: URL can't contain control characters. '/alr-rashidi/Awesome-Persian-Fonts/refs/heads/main/data/font-files/Shafigh Uzbek.zip' (found at least ' ')
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== xm-traffic [OFL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== xb-kayhan [OFL] ==
+  + zip ok (7 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== xb-niloofar [OFL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== xb-sols [GPL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== xb-yagut [GPL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== noon [OFL] ==
+  + zip ok (1 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== iranian-serif [BVL] ==
+
+== mikhak [OFL] ==
+  + zip ok (56 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== tanha [BVL] ==
+
+== xp-paatch [OFL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== rooyinfree [OFL] ==
+  + zip ok (12 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== sorena [OFL] ==
+  + zip ok (4 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== noqte [OFL] ==
+  ! zip failed: File is not a zip file
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== handjet [OFL] ==
+  + zip ok (10 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== ario [OFL] ==
+  + zip ok (12 fonts, 0 license files)
+  -> bundled, fa=Y
+
+== lalezar [OFL] ==
+  ! zip failed: File is not a zip file
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== mim-bold [OFL] ==
+  ! zip failed: URL can't contain control characters. '/alr-rashidi/Awesome-Persian-Fonts/refs/heads/main/data/font-files/Ghadim Font.zip' (found at least ' ')
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== jomhuria [OFL] ==
+  ! zip failed: File is not a zip file
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== xb-titre [GPL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== badeen-display [OFL] ==
+  + zip ok (1 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== blaka [OFL] ==
+  + zip ok (1 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== marhey [OFL] ==
+  + zip ok (6 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== oi [OFL] ==
+  + zip ok (1 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== rakkas [OFL] ==
+  + zip ok (1 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== irannastaliq [OFL] ==
+  + zip ok (2 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== gulzar [OFL] ==
+  + zip ok (1 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== noto-nastaliq-urdu [OFL] ==
+  + zip ok (5 fonts, 1 license files)
+  -> bundled, fa=Y
+
+== awami-nastaliq [OFL] ==
+  + zip ok (5 fonts, 3 license files)
+  -> bundled, fa=Y
+
+== xp-vosta [GPL] ==
+  + zip ok (4 fonts, 2 license files)
+  -> bundled, fa=Y
+
+== fandogh [OFL] ==
+  ! zip failed: File is not a zip file
+  ! woff2 fallback failed: HTTP Error 404: Not Found
+  ! FAILED to acquire
+
+== vibes [OFL] ==
+  + zip ok (1 fonts, 1 license files)
+  -> bundled, fa=PARTIAL
+
+== direct vazirmatn ==
+  + Vazirmatn-Thin.ttf
+  + Vazirmatn-ExtraLight.ttf
+  + Vazirmatn-Light.ttf
+  + Vazirmatn-Regular.ttf
+  + Vazirmatn-Medium.ttf
+  + Vazirmatn-SemiBold.ttf
+  + Vazirmatn-Bold.ttf
+  + Vazirmatn-ExtraBold.ttf
+  + Vazirmatn-Black.ttf
+  -> 9 static weights + license=OFL.txt
+
+== direct estedad ==
+  + Estedad-Thin.ttf
+  + Estedad-ExtraLight.ttf
+  + Estedad-Light.ttf
+  + Estedad-Regular.ttf
+  + Estedad-Medium.ttf
+  + Estedad-SemiBold.ttf
+  + Estedad-Bold.ttf
+  + Estedad-ExtraBold.ttf
+  + Estedad-Black.ttf
+  -> 9 static weights + license=OFL.txt
+
+== direct mikhak ==
+  + Mikhak-Thin.ttf
+  + Mikhak-ExtraLight.ttf
+  + Mikhak-Light.ttf
+  + Mikhak-Regular.ttf
+  + Mikhak-Medium.ttf
+  + Mikhak-SemiBold.ttf
+  + Mikhak-Bold.ttf
+  + Mikhak-ExtraBold.ttf
+  + Mikhak-Black.ttf
+  -> 9 static weights + license=OFL.txt
+
+DONE: 66 families bundled, 554 font files, 7 unbundled (license), 10 failed

@@ -1,0 +1,380 @@
+{
+  "bundled": [
+    {
+      "id": "vazirmatn",
+      "ok": true
+    },
+    {
+      "id": "aradvf",
+      "ok": true
+    },
+    {
+      "id": "aq-normal-sans",
+      "ok": true
+    },
+    {
+      "id": "samim",
+      "ok": true
+    },
+    {
+      "id": "shabnam",
+      "ok": true
+    },
+    {
+      "id": "estedad",
+      "ok": true
+    },
+    {
+      "id": "kuhmard",
+      "ok": true
+    },
+    {
+      "id": "dastkhat",
+      "ok": true
+    },
+    {
+      "id": "sepehr",
+      "ok": true
+    },
+    {
+      "id": "sahel",
+      "ok": true
+    },
+    {
+      "id": "xm-yekan",
+      "ok": true
+    },
+    {
+      "id": "elham",
+      "ok": false
+    },
+    {
+      "id": "ganjnamehsans",
+      "ok": true
+    },
+    {
+      "id": "behdad",
+      "ok": true
+    },
+    {
+      "id": "shahab",
+      "ok": true
+    },
+    {
+      "id": "lemonada",
+      "ok": true
+    },
+    {
+      "id": "alan-sans",
+      "ok": true
+    },
+    {
+      "id": "almarai",
+      "ok": true
+    },
+    {
+      "id": "changa",
+      "ok": true
+    },
+    {
+      "id": "el-messiri",
+      "ok": true
+    },
+    {
+      "id": "harmattan",
+      "ok": true
+    },
+    {
+      "id": "alexandria",
+      "ok": true
+    },
+    {
+      "id": "cairo",
+      "ok": true
+    },
+    {
+      "id": "reem-kufi",
+      "ok": true
+    },
+    {
+      "id": "vira",
+      "ok": true
+    },
+    {
+      "id": "zira-code",
+      "ok": true
+    },
+    {
+      "id": "amiri",
+      "ok": true
+    },
+    {
+      "id": "parastoo",
+      "ok": true
+    },
+    {
+      "id": "gandom",
+      "ok": true
+    },
+    {
+      "id": "mirza",
+      "ok": true
+    },
+    {
+      "id": "katibeh",
+      "ok": false
+    },
+    {
+      "id": "nika",
+      "ok": true
+    },
+    {
+      "id": "farbod",
+      "ok": true
+    },
+    {
+      "id": "freefarsi",
+      "ok": true
+    },
+    {
+      "id": "homa",
+      "ok": false
+    },
+    {
+      "id": "pfont",
+      "ok": true
+    },
+    {
+      "id": "nazli",
+      "ok": true
+    },
+    {
+      "id": "lateef",
+      "ok": true
+    },
+    {
+      "id": "aref-ruqaa",
+      "ok": true
+    },
+    {
+      "id": "scheherazade-new",
+      "ok": true
+    },
+    {
+      "id": "markazi-text",
+      "ok": true
+    },
+    {
+      "id": "xb-yas",
+      "ok": true
+    },
+    {
+      "id": "xb-riyaz",
+      "ok": true
+    },
+    {
+      "id": "xb-zar",
+      "ok": true
+    },
+    {
+      "id": "xb-shafigh",
+      "ok": true
+    },
+    {
+      "id": "xb-shafigh-kurd",
+      "ok": false
+    },
+    {
+      "id": "xb-shafigh-uzbek",
+      "ok": false
+    },
+    {
+      "id": "xm-traffic",
+      "ok": true
+    },
+    {
+      "id": "xb-kayhan",
+      "ok": true
+    },
+    {
+      "id": "xb-niloofar",
+      "ok": true
+    },
+    {
+      "id": "xb-sols",
+      "ok": true
+    },
+    {
+      "id": "xb-yagut",
+      "ok": true
+    },
+    {
+      "id": "noon",
+      "ok": true
+    },
+    {
+      "id": "mikhak",
+      "ok": true
+    },
+    {
+      "id": "xp-paatch",
+      "ok": true
+    },
+    {
+      "id": "rooyinfree",
+      "ok": true
+    },
+    {
+      "id": "sorena",
+      "ok": true
+    },
+    {
+      "id": "noqte",
+      "ok": false
+    },
+    {
+      "id": "handjet",
+      "ok": true
+    },
+    {
+      "id": "ario",
+      "ok": true
+    },
+    {
+      "id": "lalezar",
+      "ok": false
+    },
+    {
+      "id": "mim-bold",
+      "ok": false
+    },
+    {
+      "id": "jomhuria",
+      "ok": false
+    },
+    {
+      "id": "xb-titre",
+      "ok": true
+    },
+    {
+      "id": "badeen-display",
+      "ok": true
+    },
+    {
+      "id": "blaka",
+      "ok": true
+    },
+    {
+      "id": "marhey",
+      "ok": true
+    },
+    {
+      "id": "oi",
+      "ok": true
+    },
+    {
+      "id": "rakkas",
+      "ok": true
+    },
+    {
+      "id": "irannastaliq",
+      "ok": true
+    },
+    {
+      "id": "gulzar",
+      "ok": true
+    },
+    {
+      "id": "noto-nastaliq-urdu",
+      "ok": true
+    },
+    {
+      "id": "awami-nastaliq",
+      "ok": true
+    },
+    {
+      "id": "xp-vosta",
+      "ok": true
+    },
+    {
+      "id": "fandogh",
+      "ok": false
+    },
+    {
+      "id": "vibes",
+      "ok": true
+    }
+  ],
+  "unbundled": [
+    {
+      "id": "nahid",
+      "reason": "license: BVL"
+    },
+    {
+      "id": "koodak",
+      "reason": "license: BVL"
+    },
+    {
+      "id": "iranian-sans",
+      "reason": "license: BVL"
+    },
+    {
+      "id": "vazir-code",
+      "reason": "license: BVL"
+    },
+    {
+      "id": "roya",
+      "reason": "license: BVL"
+    },
+    {
+      "id": "iranian-serif",
+      "reason": "license: BVL"
+    },
+    {
+      "id": "tanha",
+      "reason": "license: BVL"
+    }
+  ],
+  "failed": [
+    {
+      "id": "elham",
+      "error": "no files acquired"
+    },
+    {
+      "id": "katibeh",
+      "error": "no files acquired"
+    },
+    {
+      "id": "homa",
+      "error": "no files acquired"
+    },
+    {
+      "id": "xb-shafigh-kurd",
+      "error": "no files acquired"
+    },
+    {
+      "id": "xb-shafigh-uzbek",
+      "error": "no files acquired"
+    },
+    {
+      "id": "noqte",
+      "error": "no files acquired"
+    },
+    {
+      "id": "lalezar",
+      "error": "no files acquired"
+    },
+    {
+      "id": "mim-bold",
+      "error": "no files acquired"
+    },
+    {
+      "id": "jomhuria",
+      "error": "no files acquired"
+    },
+    {
+      "id": "fandogh",
+      "error": "no files acquired"
+    }
+  ]
+}
