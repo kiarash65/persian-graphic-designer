@@ -1,0 +1,254 @@
+[
+  {
+    "file": "examples/agent-generated/01-typography-poster/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/01-typography-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/01-typography-poster/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/01-typography-poster/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/02-cultural-poster/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/02-cultural-poster/design.html [3699x5201]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/02-cultural-poster/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/02-cultural-poster/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/03-reel-cover/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/03-reel-cover/design.html [1080x1920]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/03-reel-cover/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/03-reel-cover/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/04-product-ad/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/04-product-ad/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/04-product-ad/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/04-product-ad/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/05-infographic/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/05-infographic/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/05-infographic/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/05-infographic/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/06-event-poster-a3/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/06-event-poster-a3/design.html [3699x5201]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/06-event-poster-a3/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/06-event-poster-a3/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/07-bilingual-poster/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/07-bilingual-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/07-bilingual-poster/design.html\n  ⚠ CSS letter-spacing 1px — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing -0.5px — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/07-bilingual-poster/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/08-risograph-poster/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/08-risograph-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/08-risograph-poster/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/08-risograph-poster/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/09-luxury-calligraphy/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/09-luxury-calligraphy/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/09-luxury-calligraphy/design.html\n  ⚠ CSS letter-spacing 2px — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/09-luxury-calligraphy/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/10-carousel/slide-01.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-01.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-01.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-01.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/10-carousel/slide-02.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-02.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-02.html\n  ⚠ Latin digits after Persian text ('د 2') → consider د ۲\n  ⚠ Latin digits after Persian text ('د 2') → consider د ۲"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-02.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/10-carousel/slide-03.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-03.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-03.html\n  ⚠ Latin digits after Persian text ('د 3') → consider د ۳\n  ⚠ Latin digits after Persian text ('د 3') → consider د ۳\n  ⚠ possible missing ZWNJ: 'می شود' → 'می‌شود'"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-03.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/10-carousel/slide-04.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-04.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-04.html\n  ⚠ Latin digits after Persian text ('د 4') → consider د ۴\n  ⚠ Latin digits after Persian text ('د 4') → consider د ۴"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-04.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/10-carousel/slide-05.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-05.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-05.html\n  ⚠ Latin digits after Persian text ('د 5') → consider د ۵\n  ⚠ Latin digits after Persian text ('د 5') → consider د ۵"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-05.html"
+      }
+    },
+    "pass": true
+  }
+]

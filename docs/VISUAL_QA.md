@@ -6,10 +6,10 @@ scorecards (see `skills/design-critique/SKILL.md` for the scoring sheet).
 ## 1. Scripted checks (deterministic)
 
 ```bash
-python3 scripts/validate/check_design.py design.html --expect 1080x1350
-python3 scripts/validate/check_design.py design.html --expect 3699x5201 --print A3
-python3 scripts/validate/check_orthography.py design.html
-python3 scripts/validate/validate_rtl.py design.html
+python3 agent/scripts/validate/check_design.py design.html --expect 1080x1350
+python3 agent/scripts/validate/check_design.py design.html --expect 3699x5201 --print A3
+python3 agent/scripts/validate/check_orthography.py design.html
+python3 agent/scripts/validate/validate_rtl.py design.html
 ```
 
 `check_design` renders the file in real Chromium and checks:
@@ -29,19 +29,19 @@ python3 scripts/validate/validate_rtl.py design.html
 
 Render, then **read the PNG**:
 ```bash
-python3 scripts/render/render_design.py design.html --out screenshot.png --scale 2
+python3 agent/scripts/render/render_design.py design.html --out screenshot.png --scale 2
 ```
 Check at 100% and ~33%: hierarchy in one glance, crowding, dead zones,
 tofu/broken shaping, bidi breakage, contrast feel, alignment discipline,
 brand consistency. Fix the source, rerender, re-inspect. Screenshots for
-revisions: `tests/screenshots/<design>-{before,after}.png`.
+revisions: `tests/agent/screenshots/<design>-{before,after}.png`.
 
 ## 3. Batch gates
 
 ```bash
 python3 tests/visual/run_visual_checks.py     # all examples → tests/reports/visual-checks.json
 python3 tests/rtl/render_rtl_cases.py         # 12 bidi stress cases + contact sheet
-python3 scripts/qa/make_contact_sheet.py examples/10-carousel/ --out sheet.jpg
+python3 agent/scripts/qa/make_contact_sheet.py examples/10-carousel/ --out sheet.jpg
 ```
 
 ## 4. Report format

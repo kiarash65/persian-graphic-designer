@@ -1,0 +1,98 @@
+<!doctype html>
+<!-- SAMPLE 01 — Modern Persian Typography Poster (1080x1350)
+     Style: typography-first / modern-iranian-graphic-design
+     Fictional event — نمونه. Brief: examples/01-typography-poster/brief.md -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>هفته‌ی گرافیک ایران — پوستر تایپوگرافیک</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  :root {
+    --bg: #14120F;
+    --ink: #F2EDE4;
+    --accent: #B3402A;      /* آجری */
+    --accent2: #2AA79B;     /* فیروزه‌ای */
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.9; text-align: start;
+  }
+  .canvas {
+    position: relative; width: 100%; height: 100%;
+    padding: 64px 72px; display: flex; flex-direction: column;
+  }
+
+  .kicker { font-weight: 600; font-size: 27px; color: var(--accent2); }
+  .kicker::after { content: ""; display: block; width: 72px; height: 4px;
+    background: var(--accent2); margin-top: 8px; margin-bottom: 22px; }
+
+  /* the word IS the poster — full-width, ink-stamped */
+  .giant {
+    font-family: "Estedad"; font-weight: 900;
+    font-size: 224px; line-height: 1.02; color: var(--accent);
+    white-space: nowrap; margin-inline-start: -10px;
+  }
+  .outline {
+    font-family: "Estedad"; font-weight: 900;
+    font-size: 224px; line-height: 1.02; color: transparent;
+    -webkit-text-stroke: 2px rgba(242, 237, 228, .22);
+    white-space: nowrap; margin-inline-start: -10px;
+  }
+
+  .titleblock { margin-top: 32px; max-width: 700px; }
+  .titleblock h1 { font-family: "Estedad"; font-weight: 700; font-size: 56px; line-height: 1.35; }
+  .titleblock h1 em { font-style: normal; color: var(--accent); }
+  .lede { margin-top: 16px; font-size: 26px; color: #C9C1B4; max-width: 560px; line-height: 1.9; }
+
+  .spacer { flex: 1; }
+
+  .facts { display: grid; grid-template-columns: 104px 1fr; row-gap: 4px; margin-bottom: 28px; }
+  .facts .k { font-size: 22px; color: #8F887C; font-weight: 500; padding-top: 5px; }
+  .facts .v { font-size: 29px; font-weight: 600; }
+  .facts .v b { color: var(--accent); font-weight: 700; }
+
+  .cta-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+  .cta {
+    background: var(--accent); color: #F7F2E9;
+    padding: 16px 30px; font-size: 26px; font-weight: 700; white-space: nowrap;
+  }
+  .cta .ltr { font-family: Inter, sans-serif; font-weight: 700; }
+  .foot { font-size: 19px; color: #8F8778; text-align: end; line-height: 1.75; max-width: 330px; }
+  .foot b { color: #948D80; }
+</style>
+</head>
+<body>
+<!-- ORIGINAL COPY (user-supplied):
+     «هفته‌ی گرافیک ایران؛ رویدادی برای طراحان، دانشجویان و علاقه‌مندان به تایپوگرافی فارسی.
+      کارگاه، نمایشگاه پوستر و نشست‌های نقد. ثبت‌نام از ۱ اردیبهشت در دانشگاه هنر.» -->
+<main class="canvas">
+  <div class="kicker">هفته‌ی رویدادهای طراحی</div>
+
+  <div class="giant">گرافیک</div>
+  <div class="outline">گرافیک</div>
+
+  <div class="titleblock">
+    <h1>هفته‌ی <em>گرافیک ایران</em>؛ از تایپوگرافی تا پوستر</h1>
+    <p class="lede">کارگاه، نمایشگاه پوستر و نشست‌های نقد — رویدادی برای طراحان،
+       دانشجویان و علاقه‌مندان به تایپوگرافی فارسی.</p>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="facts">
+    <span class="k">زمان</span><span class="v">۲۳ تا ۲۹ اردیبهشت <b>۱۴۰۵</b></span>
+    <span class="k">مکان</span><span class="v">خانه‌ی هنرمندان ایران، تالار اصلی</span>
+    <span class="k">ورود</span><span class="v">کارگاه‌ها محدود — ثبت‌نام از ۱ اردیبهشت</span>
+  </div>
+
+  <div class="cta-row">
+    <div class="cta">ثبت‌نام در <span class="ltr">graphicweek.example</span></div>
+    <div class="foot"><b>برگزارکننده:</b> گروه طراحی دانشگاه هنر (نمونه) —
+       پوستر نمونه؛ مشخصات رویداد خیالی است</div>
+  </div>
+</main>
+</body>
+</html>

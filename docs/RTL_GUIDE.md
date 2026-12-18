@@ -48,16 +48,16 @@ Classic failures (all covered by `tests/rtl/render_rtl_cases.py`, 12 cases):
 | Persian letters join wrongly | `letter-spacing` on Persian text | remove it (Latin islands may keep tracking) |
 | Text spills beyond canvas on the left | abs element with `width: 100%` | use `inset-inline: 0` |
 | LTR badge lands on the wrong side | logical inset on a `direction:ltr` element | move `direction` into a `<bdi>` child |
-| «می شود» instead of «می‌شود» | space instead of ZWNJ (U+200C) | run `scripts/validate/check_orthography.py` |
+| «می شود» instead of «می‌شود» | space instead of ZWNJ (U+200C) | run `agent/scripts/validate/check_orthography.py` |
 | Persian shows as boxes (tofu) | font lacks Persian glyphs | use families flagged `فارسی ✓` in the catalog |
 | Reversed-looking sentences in exports | manual string reversal somewhere | NEVER reverse strings; report as a bug if seen |
 
 ## Verification
 
 ```bash
-python3 scripts/validate/validate_rtl.py design.html   # structural checks
+python3 agent/scripts/validate/validate_rtl.py design.html   # structural checks
 python3 tests/rtl/render_rtl_cases.py                  # 12 rendered cases + contact sheet
 ```
 
-Then read `tests/screenshots/rtl-cases-sheet.jpg` — DOM checks prove structure,
+Then read `tests/agent/screenshots/rtl-cases-sheet.jpg` — DOM checks prove structure,
 only the rendered image proves the visual truth.

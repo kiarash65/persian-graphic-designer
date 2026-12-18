@@ -14,11 +14,11 @@ validator run fully offline.
 ```bash
 git clone https://github.com/kiarash65/persian-graphic-designer.git
 cd persian-graphic-designer
-bash scripts/setup.sh
+bash agent/scripts/setup.sh
 ```
 
 The script: installs Python deps → installs Chromium → regenerates
-`engine/rendering/fonts.css` → validates the font catalog → builds the
+`agent/engine/rendering/fonts.css` → validates the font catalog → builds the
 specimen gallery → smoke-renders one sample.
 
 ## Claude Code
@@ -45,14 +45,14 @@ Same skill files, same layout — no source changes:
 
 > Honest compatibility note: the skill format follows the Agent Skills
 > convention and every script here was executed and tested in this build
-> (see `tests/reports/`, CHANGELOG). Which LLM your runtime pairs with the
+> (see `tests/agent/reports/`, CHANGELOG). Which LLM your runtime pairs with the
 > skills is outside the engine by design.
 
 ## Verify
 
 ```bash
-python3 scripts/fonts/font_list.py --cat display        # 30+ display families
-python3 scripts/render/render_design.py examples/01-typography-poster/design.html --out /tmp/poster.png
+python3 agent/scripts/fonts/font_list.py --cat display        # 30+ display families
+python3 agent/scripts/render/render_design.py examples/01-typography-poster/design.html --out /tmp/poster.png
 python3 -m pytest tests/unit tests/fonts -q             # 21 tests
 python3 tests/visual/run_visual_checks.py               # 14/14
 ```
@@ -63,5 +63,5 @@ python3 tests/visual/run_visual_checks.py               # 14/14
 | --- | --- |
 | `playwright` not installed | `pip install playwright && python -m playwright install chromium` |
 | Chromium system deps missing (Linux) | `python -m playwright install-deps chromium` |
-| Fonts render as tofu | run `gen_fonts_css.py`; check the design's `<link>` to `engine/rendering/fonts.css` |
+| Fonts render as tofu | run `gen_fonts_css.py`; check the design's `<link>` to `agent/engine/rendering/fonts.css` |
 | Network blocked during font re-download | fonts are already bundled; discovery is only needed for NEW families |

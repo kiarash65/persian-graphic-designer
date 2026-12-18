@@ -1,6 +1,6 @@
 # Font Catalog
 
-Generated from `fonts/catalog/fonts.yaml` — **71 bundled families**, 563 font files, all open-licensed (OFL-1.1 / GPL / Apache-2.0) with license files shipped under `fonts/licenses/`.
+Generated from `resources/resources/fonts/catalog/fonts.yaml` — **71 bundled families**, 563 font files, all open-licensed (OFL-1.1 / GPL / Apache-2.0) with license files shipped under `resources/resources/fonts/licenses/`.
 
 Every family passed the Persian coverage check (پ چ ژ گ ک ی آ ء ،).
 Fonts missing U+200C in cmap (e.g. Lalezar, Blaka) still shape ZWNJ correctly
@@ -132,4 +132,4 @@ These stay out of the repo; users may install them locally at their own responsi
 | tanha | تنها | LOCAL_USE_ONLY | github.com/rastikerdar/tanha-font | License 'BVL' redistribution terms not established; not bundled. Downl |
 | vazir-code | وزیرکد | LOCAL_USE_ONLY | github.com/rastikerdar/vazir-code-font | License 'BVL' redistribution terms not established; not bundled. Downl |
 
-Commercial faces (IRANSans, IranYekan, Yekan Bakh, Dana) are marked NOT_PERMITTED and must never enter the repository — users add them locally via `fonts/incoming/` with their own license.
+Commercial faces (IRANSans, IranYekan, Yekan Bakh, Dana) are marked NOT_PERMITTED and must never enter the repository — users add them locally via `resources/resources/fonts/incoming/` with their own license.

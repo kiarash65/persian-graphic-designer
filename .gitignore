@@ -1,6 +1,6 @@
 # — user font space (never commit) —
-fonts/local/
-fonts/incoming/
+resources/fonts/local/
+resources/fonts/incoming/
 !.gitkeep
 
 # — secrets & local tooling —
@@ -16,6 +16,9 @@ __pycache__/
 node_modules/
 /tmp/
 tests/rtl/_cases.html
+
+agent-output/
+!agent-output/.gitkeep
 
 # — exports kept out of git except documented ones —
 exports/

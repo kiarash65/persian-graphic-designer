@@ -1,0 +1,74 @@
+[
+  {
+    "case": "url-in-persian",
+    "file": "rtl-case-01-url-in-persian.png",
+    "pass": true,
+    "note": "dom-order-check ok"
+  },
+  {
+    "case": "latin-product-name",
+    "file": "rtl-case-02-latin-product-name.png",
+    "pass": true,
+    "note": "rendered — inspect visually"
+  },
+  {
+    "case": "phone-number",
+    "file": "rtl-case-03-phone-number.png",
+    "pass": true,
+    "note": "dom-order-check ok"
+  },
+  {
+    "case": "jalali-date",
+    "file": "rtl-case-04-jalali-date.png",
+    "pass": true,
+    "note": "rendered — inspect visually"
+  },
+  {
+    "case": "parentheses-latin",
+    "file": "rtl-case-05-parentheses-latin.png",
+    "pass": true,
+    "note": "dom-order-check ok"
+  },
+  {
+    "case": "percent",
+    "file": "rtl-case-06-percent.png",
+    "pass": true,
+    "note": "rendered — inspect visually"
+  },
+  {
+    "case": "version-number",
+    "file": "rtl-case-07-version-number.png",
+    "pass": true,
+    "note": "dom-order-check ok"
+  },
+  {
+    "case": "scientific-notation",
+    "file": "rtl-case-08-scientific-notation.png",
+    "pass": true,
+    "note": "rendered — inspect visually"
+  },
+  {
+    "case": "long-mixed-headline",
+    "file": "rtl-case-09-long-mixed-headline.png",
+    "pass": true,
+    "note": "rendered — inspect visually"
+  },
+  {
+    "case": "nested-quotes",
+    "file": "rtl-case-10-nested-quotes.png",
+    "pass": true,
+    "note": "rendered — inspect visually"
+  },
+  {
+    "case": "email-in-footer",
+    "file": "rtl-case-11-email-in-footer.png",
+    "pass": true,
+    "note": "rendered — inspect visually"
+  },
+  {
+    "case": "hashtag-island",
+    "file": "rtl-case-12-hashtag-island.png",
+    "pass": true,
+    "note": "rendered — inspect visually"
+  }
+]
