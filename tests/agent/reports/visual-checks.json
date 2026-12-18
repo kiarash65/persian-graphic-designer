@@ -162,6 +162,24 @@
     "pass": true
   },
   {
+    "file": "examples/agent-generated/11-pattern-poster/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/11-pattern-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/11-pattern-poster/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/11-pattern-poster/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
     "file": "examples/agent-generated/10-carousel/slide-01.html",
     "checks": {
       "design": {

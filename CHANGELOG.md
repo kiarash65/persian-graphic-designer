@@ -1,26 +1,30 @@
 # Changelog
 
-## v0.1.0 — 2026-12-18
+## v0.1.0 — two-product baseline
 
-Initial public release.
+Rebuilt per the two-product brief. Supersedes the earlier agent-only draft tag.
 
-- **Agent Skill system**: router `SKILL.md` + 13 specialist skills (graphic
-  design, poster, social media, infographic, typography, persian-writing,
-  rtl-design, brand-identity, art-direction, image-generation, print-design,
-  font-management, design-critique) with AGENTS.md/CLAUDE.md integration guides.
-- **Persian font library**: 71 bundled families (OFL/GPL/Apache-verified, 548
-  files) discovered automatically from the Awesome-Persian-Fonts dataset,
-  google/fonts and official repos; per-family license files + provenance;
-  catalog `fonts/catalog/fonts.yaml`; specimen gallery; pairing engine; user
-  font importer (font:add / scan / validate / remove).
-- **Design engine**: RTL-first HTML template, fonts.css (218 @font-face rules),
-  render/export pipeline (PNG 1x/2x/4x, transparent, PDF, exact-size print
-  PDFs with bleed), 42-style reference library, brief system, brand profiles.
-- **QA tooling**: check_design (real-pixel contrast, overflow, clipping,
-  overlap, fonts), check_orthography (ZWNJ, ی/ک, digits, punctuation),
-  validate_rtl, rendered 12-case bidi stress suite, visual gate over all
-  examples; CI via GitHub Actions.
-- **10 finished sample designs** (13 files incl. a 5-slide carousel and an A3
-  print PDF) — every one rendered, inspected, fixed and re-verified.
-- **Docs**: English + Persian READMEs, RTL guide, visual QA guide, font
-  installation & custom font guides, reference analysis, feature origin map.
+### Product A — AI Graphic Design Agent (agent/)
+- 19 specialist skills (13 core + antialgorithm, svg-design, illustration,
+  pattern-design, raster-editing, vector-editing), router SKILL.md,
+  AGENTS.md/CLAUDE.md, five-question consultation, /anti-algorithm command.
+- AntiAlgorithm engine adapted from mankidev/antialgorithm (MIT, credited):
+  seed/moves/history JSONL, SVG roughening, Chromium-based SVG checking.
+- 83-family font catalog (71 Persian-capable + 12 Latin companions), 281
+  licensed assets with fa/en metadata, 42 style grammars, render/export/QA
+  tooling, 12 sample designs (incl. pattern + AA posters) with raw-output QA.
+
+### Product B — Manual Studio (manual-studio/)
+- Offline non-AI editor: fabric@5.5.2 canvas, Persian text (direction rtl),
+  83-font manager, shapes/arrow/star/polygon/freehand, images+drag-drop,
+  layers panel, properties, align, undo/redo, .pgd.json project format,
+  exports (PNG/JPG/WebP/SVG/PDF), fa/en asset library, 13 pattern generators,
+  rulers/guides/bleed/snap, vendored miniPaint + SVG-Edit (same-origin APIs).
+
+### Shared
+- resources/: fonts + assets + metadata; tools/: serve.py, build_fonts_json.py.
+
+### Verification
+- pytest 21/21 · RTL bidi suite 12/12 · visual gate 14/14 · Studio GUI 15/15
+  (0 console errors) · font catalog validation PASS.
+- Honest baseline: docs/LIMITATIONS.md + docs/QUALITY_AND_GAPS.md.

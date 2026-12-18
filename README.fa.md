@@ -1,130 +1,57 @@
 # persian-graphic-designer
 
-**سیستم طراحی گرافیک حرفه‌ای فارسی‌محور برای ایجنت‌های کدنویس.**
-یک جمله‌ی فارسی ساده بدهید و یک طراحی واقعاً حرفه‌ای، جالبِ بصری و
-**قابل‌ویرایش** بگیرید — با تایپوگرافی فارسی درست و RTL بی‌نقص.
-(English: [README.md](README.md))
+**دو محصول مستقل در یک مخزن متن‌باز** (English: [README.md](README.md)):
 
-این پروژه فقط یک مجموعه‌ی پرامپت تولید-تصویر نیست؛ یک سیستم کامل طراحی است:
-یک اسکیل روتر + ۱۳ اسکیل تخصصی، کتابخانه‌ی ۴۲ سبک طراحی، فهرست فونت فارسی با
-مجوز تأییدشده (۷۱ خانواده / ۵۴۸ فایل)، موتور رندر HTML/SVG با خط لوله‌ی خروجی،
-و حلقه‌ی QA اسکرین‌شات‌محور که واقعاً به پیکسل‌ها نگاه می‌کند.
+- **محصول A — ایجنت طراحی گرافیک AI**: سیستم اسکیل فارسی‌محور (۱۹ اسکیل، ۴۲ گرامر سبک، موتور AntiAlgorithm، فهرست فونت فارسی با مجوز تأییدشده، QA اسکرین‌شات‌محور) برای Claude Code و محیط‌های سازگار با GLM.
+- **محصول B — استودیوی دستی**: ویرایشگر گرافیک مرورگریِ مستقل، آفلاین و **بدون هوش مصنوعی** — بوم، لایه‌ها، تایپوگرافی فارسی، کتابخانه دارایی، مولدهای الگو، miniPaint و SVG-Edit وندورشده. بدون LLM، بدون کلید API، بدون تلمتری. همیشه.
 
-![پوستر تایپوگرافیک](examples/01-typography-poster/screenshot.png)
+دو محصول فقط منابع غیر-AI را به اشتراک می‌گذارند (فونت/دارایی/متادیتا) و هرگز به هم متصل نیستند.
 
-## «طراحی» اینجا یعنی چه؟
-
-اول **فهم مسئله‌ی ارتباطی** (بریف طراحی)، بعد **حل بصری** (جهت‌های خلاقانه‌ی
-واقعاً متفاوت)، بعد تولید اثر، و در پایان **بازبینی و اصلاح پیکسلی**. ایجنت
-بریف را پر می‌کند، کپی فارسی طبیعی می‌نویسد (املا با کد کنترل می‌شود)، روی
-اسکلت RTL-first می‌چیند، با فونت‌های واقعی رندر می‌کند، و فقط بعد از دیدن
-اسکرین‌شات واقعی طراحی را تمام‌شده اعلام می‌کند.
-
-| | |
+| ایجنت (محصول A) | استودیو (محصول B) |
 | --- | --- |
-| **پوستر فرهنگی (چاپ A3، نستعلیق)** | **کاور ریلز (آموزشی، ۱۰۸۰×۱۹۲۰)** |
-| ![cultural](examples/02-cultural-poster/screenshot.png) | ![reel](examples/03-reel-cover/screenshot.png) |
-| **تبلیغ محصول (بطری SVG — بدون متنِ AI)** | **اینفوگرافیک علمی (میله‌های RTL)** |
-| ![product](examples/04-product-ad/screenshot.png) | ![infographic](examples/05-infographic/screenshot.png) |
-| **پوستر رویداد A3 (PDF چاپ با خون‌ریزی)** | **پوستر دوزبانه (جزایر bidi)** |
-| ![event](examples/06-event-poster-a3/screenshot.png) | ![bilingual](examples/07-bilingual-poster/screenshot.png) |
-| **پوستر ریزوگراف (شبیه‌سازی دو-مرکب)** | **ادیتوریال لوکس خوشنویسی** |
-| ![riso](examples/08-risograph-poster/screenshot.png) | ![calligraphy](examples/09-luxury-calligraphy/screenshot.png) |
-| **کاروسل (۵ اسلاید هماهنگ)** | |
-| ![carousel](examples/10-carousel/slide-01.png) | |
+| ![agent](examples/agent-generated/01-typography-poster/screenshot.png) | ![studio](tests/manual-studio/screenshots/06-project-reopened.png) |
+| پوستر AntiAlgorithm: ![aa](examples/agent-generated/12-antialgorithm-poster/screenshot.png) | استودیو در کار — captures واقعی Playwright |
 
-همه‌ی محتوای نمونه خیالی و برچسب «نمونه» دارد. ده طرح، صفر واقعیتِ ساخته‌شده،
-و همه بعد از اصلاح دوباره رندر و راستی‌آزمایی شده‌اند (خروجی خام ابزارها در
-`qa-report.md` هر طرح).
+## ایجنت (محصول A)
 
-## ویژگی‌های کلیدی
+فهم مسئله‌ی ارتباطی → حل بصری → تولید HTML/SVG قابل‌ویرایش → دیدن اسکرین‌شات واقعی → اصلاح. قواعد سخت: هیچ متن فارسی داخل تصویر AI؛ هیچ واقعیتِ ساخته‌ای (`【…】`)؛ RTL ساختاری؛ املای فارسی با کد؛ گزارش QA با خروجی خام ابزارها.
 
-- **۱۳ اسکیل تخصصی** — طراحی گرافیک، پوستر، سوشال مدیا، اینفوگرافیک،
-  تایپوگرافی، نگارش فارسی، RTL، هویت برند، کارگردانی هنری، تولید تصویر،
-  طراحی چاپ، مدیریت فونت، نقد طراحی. روتر فقط اسکیل‌های لازم را بار می‌کند.
-- **کتابخانه‌ی فونت فارسی** — ۷۱ خانواده با مجوز باز (OFL/GPL/Apache با فایل
-  مجوز ضمیمه)، کشف خودکار از
-  [دیتاست Awesome-Persian-Fonts](https://github.com/alr-rashidi/Awesome-Persian-Fonts)،
-  google/fonts و مخازن رسمی؛ راستی‌آزمایی گلیف‌های فارسی برای هر فایل؛ گالری
-  نمونه‌ها؛ موتور جفت‌فونت؛ و ایمپورت‌کننده‌ی فونت کاربر که هیچ‌وقت فونت
-  تجاری/محلی را وارد مخزن عمومی نمی‌کند. فونت‌های تجاری (ایران‌سنس، ایران‌یکان،
-  دنا…) با وضعیت NOT_PERMITTED ثبت شده‌اند و بیرون از مخزن می‌مانند.
-- **موتور RTL واقعی** — `dir="rtl" lang="fa-IR"`، ویژگی‌های منطقی CSS، جزایر
-  `<bdi>`، و مجموعه‌ی ۱۲ کیس استرس bidi که واقعاً رندر می‌شوند؛ درس‌های کشف‌شده
-  در همین بیلد در [docs/RTL_GUIDE.md](docs/RTL_GUIDE.md) ثبت است.
-- **املای فارسی با کد کنترل می‌شود** — نیم‌فاصله، ی/ک فارسی، ارقام فارسی،
-  علائم نگارشی، جداکننده‌ی هزارگان «٬»، و ایزوله‌سازی توکن‌های لاتین.
-- **QA صادقانه** — `check_design.py` کنتراست را از پیکسل واقعی می‌گیرد (لایه‌های
-  تزئینی پشت متن را هم می‌بیند)، سرریز/بریدگی/هم‌پوشانی/فونت را چک می‌کند، و
-  فایل‌های `qa-report.md` خروجی خام ابزارها را در خود دارند، نه بازگویِ آن.
-- **خط لوله‌ی خروجی** — PNG یک/دو/چهاربرابر، PNG شفاف، PDF، و PDFهای چاپ با
-  ابعاد دقیق (A4 تا A0 با خون‌ریزی ۳mm و بررسی dpi). صداقت RGB/CMYK: تبدیل ICC
-  اختیاری است و صریحاً برچسب می‌خورد؛ CMYK متن‌بحرانی به پیش‌چاپ حرفه‌ای سپرده می‌شود.
-- **منبع قابل‌ویرایش** — همه‌چیز HTML/SVG + فایل است؛ متن، لوگو، شکل‌ها و
-  کارت‌ها لایه‌های جدا می‌مانند و تایپوگرافی هرگز داخل تصویر AI پخته نمی‌شود.
-
-## شروع سریع
+- **۱۹ اسکیل تخصصی** — پوستر، سوشال، اینفوگرافیک، نگارش فارسی، RTL، تایپوگرافی، برند، کارگردانی هنری، antialgorithm، svg-design، illustration، pattern-design، raster-editing، vector-editing، چاپ، فونت، نقد، تولید تصویر، هسته.
+- **فهرست ۸۳ فونت** (۷۱ فارسی‌توان + ۱۲ مکمل لاتین) — OFL/GPL/Apache با فایل مجوز ضمیمه، راستی‌آزمایی پوشش فارسی، گالری، موتور جفت‌فونت، ایمپورت‌کننده فونت کاربر.
+- **AntiAlgorithm** (اقتباس از mankidev/antialgorithm، MIT): seed، تاریخچه‌ی حرکت‌ها، roughening دست‌ساز، چک متن/کنتراست SVG. حالت‌های OFF/BALANCED/FULL.
+- **۱۲ نمونه‌ی کامل** در `examples/agent-generated/` — شامل پوستر الگوی رویه‌ای و پوستر AntiAlgorithm با خط لوله‌ی کامل — هرکدام با brief و گزارش QA.
 
 ```bash
-git clone https://github.com/kiarash65/persian-graphic-designer.git
-cd persian-graphic-designer
-bash scripts/setup.sh          # وابستگی‌ها + کرومیوم + اعتبارسنجی فونت + رندر دودی
-
-# رندر یک نمونه
-python3 scripts/render/render_design.py examples/01-typography-poster/design.html \
-    --out /tmp/poster.png --scale 2
+bash agent/scripts/setup.sh
+python3 agent/scripts/render/render_design.py examples/agent-generated/01-typography-poster/design.html --out /tmp/poster.png --scale 2
 ```
 
-در Claude Code (یا هر محیط سازگار با Agent Skills، از جمله GLM با تنظیمات
-سازگار claude-code):
+راهنما: `docs/AGENT_GUIDE.md`. دستورها: `/poster` `/persian-poster` `/anti-algorithm` `/font-manager` `/design-review` …
+وقتی کاربر پرسش بخواهد: دقیقاً پنج سؤال — اولی ثابت:
+«می‌خواهی پوستر برخلاف الگوریتم‌ها و انتخاب‌های معمول طراحی شود؟»
 
-```
-/persian-poster  یک پوستر A3 برای سمینار هوش مصنوعی با تم مینیمال
-```
+## استودیوی دستی (محصول B)
 
-یا به زبان طبیعی توصیف کنید — اسکیل روتر خودش تشخیص می‌دهد.
-
-## نقشه‌ی مخزن
-
-```
-SKILL.md  AGENTS.md  CLAUDE.md     ← نقطه‌ی ورود ایجنت (از اینجا شروع کنید)
-skills/                            ← ۱۳ اسکیل تخصصی
-engine/                            ← بریف، قالب رندر، fonts.css
-references/                        ← ۴۲ گرامر سبک، تایپوگرافی، رنگ، ترکیب
-fonts/                             ← open/ (بسته‌بندی‌شده) catalog/ licenses/ specimens/
-scripts/                           ← رندر، خروجی، اعتبارسنجی، فونت، QA
-examples/                          ← ۱۰ طراحی کامل + بریف + گزارش QA
-brands/                            ← سیستم پروفایل برند + نمونه‌ی خیالی
-tests/                             ← یونیت، فونت، RTL (۱۲ کیس رندرشده)، بصری، گزارش‌ها
-docs/                              ← راهنمای RTL، QA بصری، فهرست/نصب فونت،
-                                     تحلیل مراجع، نقشه‌ی منشأ ویژگی‌ها، نقشه‌ی راه
-.github/workflows/ci.yml           ← CI همه‌ی دروازه‌ها را روی هر push اجرا می‌کند
+```bash
+python3 tools/serve.py    # → http://127.0.0.1:8077/manual-studio/
 ```
 
-## تست‌ها (همه سبز در v0.1.0)
+ویرایش بوم (fabric.js)، متن فارسی با کنترل جهت و فهرست فونت مشترک، شکل‌ها، تصویر/drag-drop، لایه‌ها، ویژگی‌ها، تراز، واگرد/ازنو، ذخیره/بازکردن پروژه (`.pgd.json`)، خروجی (PNG/JPG/WebP/SVG ویرایش‌پذیر/PDF)، کتابخانه دارایی با جستجوی fa/en (۲۸۱ مورد مجوزدار)، ۱۳ مولد الگوی بذرپذیر، و ویرایشگرهای وندورشده **miniPaint** (رستور) + **SVG-Edit** (وکتور). کاملاً آفلاین. راهنما: `docs/MANUAL_STUDIO_GUIDE.md`.
+
+## تست‌ها (v0.1.0، همه سبز)
 
 | مجموعه | نتیجه |
 | --- | --- |
-| یونیت + فونت (pytest) | ۲۱/۲۱ |
-| کیس‌های استرس bidi رندرشده | ۱۲/۱۲ + بازبینی بصری |
-| دروازه‌ی بصری روی هر ۱۵ فایل نمونه | ۱۴/۱۴ فایل (طراحی+املا+RTL) |
-| اعتبارسنجی کاتالوگ فونت | همه‌ی فایل‌ها باز می‌شوند، hashها سالم، مجوزها ضمیمه |
+| pytest (یونیت+فونت) | ۲۱/۲۱ |
+| کیس‌های استرس RTL رندرشده | ۱۲/۱۲ + بازبینی بصری |
+| دروازه‌ی بصری نمونه‌ها | ۱۴/۱۴ فایل |
+| GUI استودیو (Playwright) | ۱۵/۱۵ گام، صفر خطای کنسول |
+| اعتبارسنجی کاتالوگ فونت | PASS |
 
-CI (`.github/workflows/ci.yml`) همه‌ی دروازه‌ها را با هر push اجرا می‌کند.
+## مستندات
 
-## مجوز
+ARCHITECTURE · IMPLEMENTATION_PLAN · REFERENCE_ANALYSIS · REFERENCE_FEATURE_MATRIX · REFERENCE_LICENSES · ASSET_LICENSES · AGENT_GUIDE · MANUAL_STUDIO_GUIDE · PERSIAN_WRITING · RTL_GUIDE · VISUAL_QA · SCREENSHOT_TESTING · FONT_CATALOG · FONT_INSTALLATION · CUSTOM_FONTS · INSTALLATION · ROADMAP · **LIMITATIONS** · **QUALITY_AND_GAPS** (خط پایه‌ی صادقانه)
 
-- کد، اسکیل‌ها و مستندات: **MIT** — [LICENSE](LICENSE).
-- فونت‌ها: هر خانواده مجوز خودش را دارد (OFL-1.1/GPL/Apache-2.0) که عیناً در
-  `fonts/licenses/<family>/` همراه سرشناسِ منبع ضمیمه شده است.
-- ارجاع: تأثیر روش‌شناختی از
-  [ali2000hos/persian-writing](https://github.com/ali2000hos/persian-writing) (MIT) و
-  [Baghlani/rtl-design](https://github.com/Baghlani/rtl-design) (Apache-2.0)
-  در اسکیل‌ها و [docs/FEATURE_ORIGIN_MAP.md](docs/FEATURE_ORIGIN_MAP.md) ثبت شده است.
+## مجوزها
 
-## قدردانی
-
-اکوسیستم فونت فارسی این کار را ممکن کرد — رستیکردار (خانواده‌ی وزیرمتن)،
-امین‌آبدی (استعداد، میخک)، SIL، گوگل فونتس، SCICT، و نگه‌دارندگان
-Awesome-Persian-Fonts / FontBaz. تحقیق از مخازن اسکیل طراحی فهرست‌شده در
-[docs/REFERENCE_ANALYSIS.md](docs/REFERENCE_ANALYSIS.md) هم الهام گرفت.
+کد/اسکیل/مستندات: MIT. فونت‌ها و دارایی‌ها مجوز خودشان را دارند (OFL/GPL/Apache/CC) و عیناً ضمیمه شده‌اند — `docs/REFERENCE_LICENSES.md` و `docs/ASSET_LICENSES.md`. فونت‌های تجاری (ایران‌سنس، ایران‌یکان، دنا…) با وضعیت NOT_PERMITTED ثبت‌اند و هرگز بسته نمی‌شوند.
