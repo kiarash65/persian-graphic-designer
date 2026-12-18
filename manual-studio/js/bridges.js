@@ -1,22 +1,15 @@
-// bridges.js — same-origin editors: miniPaint (raster) and SVG-Edit (vector).
-// Integration notes (verified against upstream docs during this build):
-// - miniPaint: documented API = direct JS access to iframe globals
-//   (contentWindow.Layers.insert / convert_layers_to_canvas, FileOpen.load_json).
+// bridges.js — STABLE adapters for the vendored editors (pinned copies).
+// miniPaint (MIT, vendored master@2026-12): documented same-origin API is
+//   direct access to iframe globals (examples/open-edit-save.html + wiki):
+//   contentWindow.Layers.insert / get_dimensions / convert_layers_to_canvas.
 //   No postMessage protocol exists upstream.
-// - SVG-Edit 7: ships setSvgString/getSvgString on the editor's svgCanvas;
-//   no documented cross-origin postMessage. We probe the iframe for the
-//   editor instance; if the upstream API moved, we say so honestly and fall
-//   back to manual SVG copy/paste inside the dialog.
+// SVG-Edit (MIT, vendored 7.5.0 dist): setSvgString/getSvgString on the editor
+//   instance; probed once, cached. If upstream moves, status says so honestly.
 export const MiniPaintBridge = {
-  status: '',
-
-  ready(frame) {
-    return !!frame.contentWindow && !!frame.contentWindow.Layers;
-  },
-
+  ready(frame) { return !!frame.contentWindow && !!frame.contentWindow.Layers; },
   async send(frame, dataURL) {
     const w = frame.contentWindow;
-    if (!w || !w.Layers) throw new Error('miniPaint هنوز آماده نیست');
+    if (!w || !w.Layers) throw new Error('miniPaint not ready yet');
     return new Promise((resolve, reject) => {
       const img = new Image();
       img.onload = async () => {
@@ -26,14 +19,13 @@ export const MiniPaintBridge = {
           setTimeout(() => resolve(true), 400);
         } catch (e) { reject(e); }
       };
-      img.onerror = () => reject(new Error('بارگذاری تصویر ناموفق'));
+      img.onerror = () => reject(new Error('image load failed'));
       img.src = dataURL;
     });
   },
-
   async pull(frame) {
     const w = frame.contentWindow;
-    if (!w || !w.Layers) throw new Error('miniPaint هنوز آماده نیست');
+    if (!w || !w.Layers) throw new Error('miniPaint not ready yet');
     const dims = w.Layers.get_dimensions();
     const ctx = document.createElement('canvas').getContext('2d');
     ctx.canvas.width = dims.width; ctx.canvas.height = dims.height;
@@ -44,26 +36,40 @@ export const MiniPaintBridge = {
 
 export const SvgEditBridge = {
   editor: null,
-
   probe(frame) {
     const w = frame.contentWindow;
     if (!w) return false;
-    this.editor = w.svgEditor || w.Editor || (w.editorInstance ?? null);
-    const sc = this.editor?.svgCanvas;
-    return !!(sc && typeof sc.setSvgString === 'function'
-              && typeof sc.getSvgString === 'function');
+    if (!this.editor) {
+      this.editor = w.svgEditor || w.Editor || null;
+      if (this.editor && this.editor.svgCanvas) window.__svgeditContract = 'instance.svgCanvas';
+    }
+    const sc = this.editor && this.editor.svgCanvas;
+    return !!(sc && typeof sc.setSvgString === 'function' && typeof sc.getSvgString === 'function');
   },
-
   setSvg(frame, svg) {
-    const sc = this.editor?.svgCanvas;
-    if (!sc) throw new Error('API ویرایشگر پیدا نشد — از درون‌ریزی دستی استفاده کنید');
+    const sc = this.editor && this.editor.svgCanvas;
+    if (!sc) throw new Error('SVG-Edit API not found — edit manually inside the frame and export via its own File menu');
     return sc.setSvgString(svg);
   },
-
   async getSvg(frame) {
-    const sc = this.editor?.svgCanvas;
-    if (!sc) throw new Error('API ویرایشگر پیدا نشد — از برون‌بری دستی استفاده کنید');
+    const sc = this.editor && this.editor.svgCanvas;
+    if (!sc) throw new Error('SVG-Edit API not found — use manual export');
     const res = await sc.getSvgString();
-    return res?.svg || res;
+    return (res && res.svg) ? res.svg : res;
   },
 };
+
+// focus indicator contract (brief 17): user must see which editor owns keys
+export function wireFocusBadge(frameId, badgeId) {
+  const frame = document.getElementById(frameId);
+  const badge = document.getElementById(badgeId);
+  if (!frame || !badge) return;
+  window.addEventListener('blur', () => { badge.hidden = true; }, true);
+  frame.contentWindow && frame.contentWindow.addEventListener('focus', () => { badge.hidden = false; }, true);
+  frame.addEventListener('load', () => {
+    try {
+      frame.contentWindow.addEventListener('focus', () => { badge.hidden = false; }, true);
+      frame.contentWindow.addEventListener('blur', () => { badge.hidden = true; }, true);
+    } catch { }
+  });
+}

@@ -12,6 +12,7 @@ CLI: rough.py src.svg dst.svg [--amount 1.0] [--seed S]
 import argparse
 import math
 import random
+import re
 import sys
 import xml.etree.ElementTree as ET
 
@@ -47,6 +48,40 @@ def num(s, default=0.0):
         return float(s)
     except Exception:
         return default
+
+
+def rough_path_d(d, rng, amp):
+    """Jitter path segments including Bezier curves (M/L/H/V/C/S/Q/T/Z/A
+    preserved as-is — arcs stay exact to avoid distorted shapes)."""
+    tokens = re.findall(r"[MmLlHhVvCcSsQqTtZzAa]|[-+]?\d*\.?\d+(?:e[-+]?\d+)?", d)
+    out, i, cur = [], 0, []
+    def flush(cmd, nums):
+        if not cmd:
+            return
+        if cmd in "CcSsQqTt":
+            j = [n + rng.gauss(0, amp * 0.6) if idx % 2 == 0 else n
+                 for idx, n in enumerate(nums)]  # jitter anchors, keep controls steadier
+            out.append(cmd + " " + " ".join(f"{n:.2f}" for n in j))
+        elif cmd in "MmLl":
+            out.append(cmd + " " + " ".join(
+                f"{n + rng.gauss(0, amp):.2f}" for n in nums))
+        elif cmd in "HhVv":
+            out.append(cmd + " " + " ".join(
+                f"{n + rng.gauss(0, amp):.2f}" for n in nums))
+        else:
+            out.append(cmd + " " + " ".join(f"{n:.2f}" for n in nums))
+    while i < len(tokens):
+        t = tokens[i]
+        if re.match(r"[A-Za-z]", t):
+            if cur:
+                flush(last_cmd, cur)
+            last_cmd, cur = t, []
+        else:
+            cur.append(float(t))
+        i += 1
+    if cur:
+        flush(last_cmd, cur)
+    return " ".join(out)
 
 
 def rough_shape(el, rng, amp):
@@ -106,7 +141,11 @@ def walk(el, rng, amp):
     if el.tag in SKIP_TAGS or el.get("data-rough") == "off":
         return
     tag = el.tag.rsplit("}", 1)[-1]
-    if tag in ("line", "rect", "polyline", "polygon", "circle", "ellipse"):
+    if tag == "path":
+        d = el.get("d")
+        if d and el.get("data-rough") != "off":
+            el.set("d", rough_path_d(d, rng, amp))
+    elif tag in ("line", "rect", "polyline", "polygon", "circle", "ellipse"):
         rough_shape(el, rng, amp)
     elif tag == "text":
         size = num(el.get("font-size", el.get("style", "").partition("font-size:")[2].split(";")[0]), 32)

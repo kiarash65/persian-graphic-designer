@@ -8,6 +8,13 @@ families. Exit 0 = pass.
 import hashlib
 import json
 import sys
+
+# Windows consoles default to a legacy codepage (cp1252) that cannot
+# encode the check/cross glyphs below; forcing UTF-8 keeps the output
+# intact on any console (errors=replace prevents hard crashes).
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 from pathlib import Path
 
 import yaml
@@ -29,7 +36,7 @@ PERSIAN = [0x067E, 0x0686, 0x0698, 0x06AF, 0x06A9, 0x06CC, 0x0622, 0x0621, 0x060
 
 
 def main() -> int:
-    catalog = yaml.safe_load(open(CAT))
+    catalog = yaml.safe_load(open(CAT, encoding="utf-8"))
     failures = []
     checked = 0
     for e in catalog:

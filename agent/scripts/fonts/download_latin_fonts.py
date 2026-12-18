@@ -13,7 +13,7 @@ from fontTools.ttLib import TTFont
 
 import yaml
 
-ROOT = Path("/home/z/my-project/persian-graphic-designer")
+ROOT = Path(__file__).resolve().parents[3]
 CAT = ROOT / "resources/fonts/catalog/fonts.yaml"
 OPEN = ROOT / "resources/fonts/open/latin"
 LIC = ROOT / "resources/fonts/licenses"

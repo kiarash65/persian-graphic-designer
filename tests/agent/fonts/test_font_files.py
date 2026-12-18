@@ -19,7 +19,7 @@ def _repo_root() -> _P:
 
 
 ROOT = _repo_root()
-CATALOG = yaml.safe_load(open(ROOT / "resources/fonts/catalog/fonts.yaml"))
+CATALOG = yaml.safe_load(open(ROOT / "resources/fonts/catalog/fonts.yaml", encoding="utf-8"))
 PERSIAN = [0x067E, 0x0686, 0x0698, 0x06AF, 0x06A9, 0x06CC, 0x0622, 0x0621, 0x060C]
 
 bundled = [e for e in CATALOG if e.get("bundled") and e.get("downloaded")]

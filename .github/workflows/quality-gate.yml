@@ -1,0 +1,34 @@
+# Repository Quality Gate — links, secrets, hygiene, structure, parity.
+# Runs on every PR/push to main alongside agent-ci and studio-windows-ci.
+name: quality-gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pyyaml (semantic workflow check)
+        run: pip install pyyaml
+
+      - name: Quality gate (links, secrets, junk, structure, parity, workflow semantics)
+        run: python tools/qa/quality_gate.py

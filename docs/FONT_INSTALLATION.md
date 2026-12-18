@@ -3,7 +3,7 @@
 ## What ships with the repo
 
 Nothing needs installing: designs load fonts via `agent/engine/rendering/fonts.css`
-(218 `@font-face` rules pointing into `resources/resources/fonts/open/**`). Chromium picks them up
+(218 `@font-face` rules pointing into `resources/fonts/open/**`). Chromium picks them up
 straight from the repo — no system font installation required.
 
 ## Regenerating the CSS
@@ -48,5 +48,5 @@ python3 agent/scripts/fonts/fill_license_texts.py      # ships canonical license
 
 ## Adding your own fonts
 
-See `docs/CUSTOM_FONTS.md` — drop into `resources/resources/fonts/incoming/` and run
-`agent/scripts/fonts/import_font.py` (never commit `resources/resources/fonts/local/`).
+See `docs/CUSTOM_FONTS.md` — drop into `resources/fonts/incoming/` and run
+`agent/scripts/fonts/import_font.py` (never commit `resources/fonts/local/`).

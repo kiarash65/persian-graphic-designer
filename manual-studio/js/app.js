@@ -1,132 +1,198 @@
-// app.js — Manual Studio core: canvas, tools, panels, undo, save/open, export.
-// Non-AI by design: this module never calls any network service beyond the
-// app's own static files. Documented scope: see docs/LIMITATIONS.md.
+// app.js — Manual Studio core. English/LTR UI; canvas content any language.
+// Local-first, offline, non-AI: no network beyond this app's static files.
+// Modules: ui.js (menus/dialogs), layers.js, imagefx.js, color.js, bridges.js.
 import { Fonts } from './fonts.js';
 import { Assets } from './assets.js';
-import { generatePattern } from './generators.js';
-import { MiniPaintBridge, SvgEditBridge } from './bridges.js';
+import { generatePattern, PATTERN_TYPES } from './generators.js';
+import { MiniPaintBridge, SvgEditBridge, wireFocusBadge } from './bridges.js';
+import { init as uiInit } from './ui.js';
+import { LayersMod } from './layers.js';
+import { ImageFX } from './imagefx.js';
+import { ColorMod } from './color.js';
 
 const $ = id => document.getElementById(id);
 const F = window.fabric;
 
-/* ---------- state ---------- */
-const state = {
-  doc: { w: 1080, h: 1350, bg: '#ffffff' },
-  tool: 'select',
-  zoom: 1,
-  history: [], histIdx: -1,
-  restoring: false,
-  pendingDrawTool: null,
+const App = window.App = {
+  canvas: null,
+  doc: { w: 1080, h: 1350, bg: '#ffffff', name: 'untitled' },
+  state: { tool: 'select', zoom: 1, history: [], histIdx: -1, restoring: false, projectName: null },
 };
 
-const canvas = new F.Canvas('c', {
-  backgroundColor: state.doc.bg,
-  preserveObjectStacking: true,
-  selection: true,
-  controlsAboveOverlay: true,
+const canvas = App.canvas = new F.Canvas('c', {
+  backgroundColor: App.doc.bg, preserveObjectStacking: true, controlsAboveOverlay: true,
 });
 
 /* ---------- helpers ---------- */
-function toast(msg, ms = 2200) {
-  const t = $('toast');
-  t.textContent = msg;
-  t.hidden = false;
-  clearTimeout(t._h);
-  t._h = setTimeout(() => { t.hidden = true; }, ms);
+export function toast(msg, ms = 2400) {
+  const t = $('toast'); t.textContent = msg; t.hidden = false;
+  clearTimeout(t._h); t._h = setTimeout(() => { t.hidden = true; }, ms);
 }
+App.toast = toast;
 
-function active() { return canvas.getActiveObject(); }
-
-function resizeCanvas() {
-  canvas.setWidth(state.doc.w);
-  canvas.setHeight(state.doc.h);
-  canvas.backgroundColor = state.doc.bg;
-  canvas.setZoom(state.zoom);
-  applyZoomViewport();
-  $('status-size').textContent = `${state.doc.w}×${state.doc.h}`;
-  canvas.requestRenderAll();
+function scheduleSnapshot() {
+  clearTimeout(scheduleSnapshot._t);
+  scheduleSnapshot._t = setTimeout(() => App.snapshot(), 300);
 }
+App.scheduleSnapshot = scheduleSnapshot;
 
-function applyZoomViewport() {
-  canvas.setDimensions({width: state.doc.w * state.zoom, height: state.doc.h * state.zoom});
+App.snapshot = function () {
+  if (App.state.restoring) return;
+  let json;
+  try { json = JSON.stringify(canvas.toJSON()); }
+  catch (e) { console.error('snapshot skipped:', e); return; }
+  const h = App.state.history;
+  h.length = App.state.histIdx + 1;
+  h.push(json);
+  if (h.length > 60) h.shift();
+  App.state.histIdx = h.length - 1;
+  App.autosave();
+};
+
+App.restore = function (idx) {
+  if (idx < 0 || idx >= App.state.history.length) return;
+  App.state.restoring = true;
+  canvas.loadFromJSON(App.state.history[idx], () => {
+    canvas.requestRenderAll();
+    App.state.restoring = false;
+    App.refreshLayers();
+    App.updateStatus();
+  });
+  App.state.histIdx = idx;
+};
+
+App.autosave = function () {
+  if (!$('chk-autosave').checked) return;
+  try {
+    localStorage.setItem('pgd-autosave', JSON.stringify({
+      doc: App.doc, fabric: canvas.toJSON(), savedAt: Date.now(),
+    }));
+  } catch (e) { /* storage full — non-fatal */ }
+};
+
+App.updateStatus = function () {
+  $('status-doc').textContent = `${App.doc.w} × ${App.doc.h} px`;
+  const o = App.sel();
+  $('status-sel').textContent = o ? `${typeName(o)} selected` : 'no selection';
+  $('status-zoom2').textContent = `zoom ${Math.round(App.state.zoom * 100)}%`;
+  $('zoom-label').textContent = `${Math.round(App.state.zoom * 100)}%`;
+  $('empty-hint').hidden = canvas.getObjects().length > 0;
+};
+
+function typeName(o) {
+  const names = { textbox: 'Text', 'i-text': 'Text', text: 'Text', image: 'Image',
+    path: 'Path', group: 'Group', rect: 'Rectangle', circle: 'Circle',
+    ellipse: 'Ellipse', triangle: 'Triangle', line: 'Line', polygon: 'Polygon' };
+  return o.friendlyName || names[o.type] || o.type;
+}
+App.typeName = typeName;
+
+App.sel = () => canvas.getActiveObject();
+
+/* ---------- canvas sizing / zoom ---------- */
+App.resizeCanvas = function () {
+  canvas.setWidth(App.doc.w); canvas.setHeight(App.doc.h);
+  canvas.backgroundColor = App.doc.bg;
+  App.applyZoom();
+};
+
+App.applyZoom = function () {
+  canvas.setZoom(App.state.zoom);   // viewport transform MUST match the element scale
+  canvas.setDimensions({ width: App.doc.w * App.state.zoom, height: App.doc.h * App.state.zoom });
   canvas.calcOffset();
   canvas.requestRenderAll();
-  $('status-zoom').textContent = `${Math.round(state.zoom * 100)}٪`;
-}
+  App.updateStatus();
+  window.UI && window.UI.drawGuides && window.UI.drawGuides();
+  window.UI && window.UI.drawRulers && window.UI.drawRulers();
+};
 
-function fitToScreen() {
+App.setZoom = function (z) { App.state.zoom = Math.max(0.05, Math.min(6, z)); App.applyZoom(); };
+App.zoomFit = function () {
   const wrap = $('canvas-wrap');
-  const zw = (wrap.clientWidth - 60) / state.doc.w;
-  const zh = (wrap.clientHeight - 60) / state.doc.h;
-  state.zoom = Math.max(0.05, Math.min(zw, zh));
-  applyZoomViewport();
-}
+  App.state.zoom = Math.max(0.05, Math.min((wrap.clientWidth - 80) / App.doc.w, (wrap.clientHeight - 80) / App.doc.h));
+  App.applyZoom();
+};
 
-/* ---------- undo / redo ---------- */
-function snapshot() {
-  if (state.restoring) return;
-  try {
-    var json = JSON.stringify(canvas.toJSON());
-  } catch (e) { console.error('snapshot skipped:', e); return; }
-  state.history = state.history.slice(0, state.histIdx + 1);
-  state.history.push(json);
-  if (state.history.length > 50) state.history.shift();
-  state.histIdx = state.history.length - 1;
-}
+/* ---------- document ---------- */
+App.newDoc = function (w, h, bg) {
+  App.doc = { w, h, bg, name: App.doc.name };
+  canvas.clear();
+  App.resizeCanvas();
+  App.snapshot();
+  App.refreshLayers();
+  toast(`New document ${w}×${h}`);
+};
 
-function restore(idx) {
-  if (idx < 0 || idx >= state.history.length) return;
-  state.restoring = true;
-  canvas.loadFromJSON(state.history[idx], () => {
-    canvas.requestRenderAll();
-    state.restoring = false;
-    refreshLayers();
+App.saveProject = function (asNew) {
+  const name = asNew ? (prompt('Project name:', App.state.projectName || 'poster') || 'poster') : (App.state.projectName || 'poster');
+  App.state.projectName = name;
+  const project = {
+    format: 'pgd-project', version: 2, name,
+    doc: App.doc, fabric: canvas.toJSON(),
+  };
+  const blob = new Blob([JSON.stringify(project, null, 1)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `${name}.pgd.json`;
+  a.click();
+  toast(`Project saved: ${name}.pgd.json`);
+};
+
+App.openProjectFile = function (file) {
+  file.text().then(txt => {
+    let p;
+    try { p = JSON.parse(txt); } catch { toast('Invalid project file'); return; }
+    if (p.format !== 'pgd-project') { toast('Not a .pgd.json project'); return; }
+    App.doc = p.doc;
+    App.state.projectName = p.name || null;
+    App.state.restoring = true;
+    canvas.loadFromJSON(p.fabric, () => {
+      App.resizeCanvas();
+      App.state.restoring = false;
+      App.snapshot(); App.refreshLayers(); App.updateStatus();
+      toast(`Project opened — ${canvas.getObjects().length} objects`);
+    });
   });
-  state.histIdx = idx;
+};
+
+/* ---------- shapes / text / images ---------- */
+function defaults() {
+  return { fill: $('q-fill').value, stroke: $('q-stroke').value, strokeWidth: 0 };
 }
 
-let snapTimer = null;
-function scheduleSnapshot() {
-  clearTimeout(snapTimer);
-  snapTimer = setTimeout(snapshot, 350);
-}
-
-canvas.on('object:added', scheduleSnapshot);
-canvas.on('object:modified', scheduleSnapshot);
-canvas.on('object:removed', scheduleSnapshot);
-canvas.on('path:created', scheduleSnapshot);
-canvas.on('text:changed', scheduleSnapshot);
-
-/* ---------- tools ---------- */
-const PEN = { colors: ['#1d1a16', '#B3402A', '#16264C', '#2AA79B', '#E8C46B', '#F2EDE4', '#C4622D', '#8FD3A7', '#666055', '#ffffff'] };
-
-function nextDefaults() {
-  const fill = $('p-fill').value;
-  const stroke = $('p-stroke').value;
-  const sw = +$('p-strokew').value;
-  return {fill, stroke, strokeWidth: sw};
-}
-
-function addShape(kind) {
-  const d = nextDefaults();
-  const cx = state.doc.w / 2, cy = state.doc.h / 2;
-  const s = Math.min(state.doc.w, state.doc.h) * 0.3;
+App.addShape = function (kind, opts = {}) {
+  const d = defaults();
+  const cx = App.doc.w / 2, cy = App.doc.h / 2;
+  const s = Math.min(App.doc.w, App.doc.h) * 0.3;
   let obj = null;
   switch (kind) {
-    case 'rect': obj = new F.Rect({width: s, height: s * 0.8, rx: 0, ...d}); break;
-    case 'roundrect': obj = new F.Rect({width: s, height: s * 0.8, rx: s * 0.12, ry: s * 0.12, ...d}); break;
-    case 'circle': obj = new F.Circle({radius: s / 2, ...d}); break;
-    case 'ellipse': obj = new F.Ellipse({rx: s / 2, ry: s / 3, ...d}); break;
-    case 'triangle': obj = new F.Triangle({width: s, height: s, ...d}); break;
+    case 'rect': obj = new F.Rect({ width: s, height: s * 0.8, ...d, ...opts }); break;
+    case 'roundrect': obj = new F.Rect({ width: s, height: s * 0.8, rx: s * 0.12, ry: s * 0.12, ...d, ...opts }); break;
+    case 'circle': obj = new F.Circle({ radius: s / 2, ...d, ...opts }); break;
+    case 'ellipse': obj = new F.Ellipse({ rx: s / 2, ry: s / 3, ...d, ...opts }); break;
+    case 'triangle': obj = new F.Triangle({ width: s, height: s, ...d, ...opts }); break;
     case 'line': obj = new F.Line([cx - s / 2, cy, cx + s / 2, cy],
-      {stroke: d.fill, strokeWidth: Math.max(2, d.strokeWidth || 3)}); break;
+      { stroke: d.fill, strokeWidth: 4, ...opts }); break;
     case 'arrow': {
       const x1 = cx - s / 2, x2 = cx + s / 2, y = cy;
-      const head = new F.Triangle({width: 22, height: 22, angle: 90,
-        left: x2, top: y, fill: d.fill, originX: 'center', originY: 'center'});
+      const head = new F.Triangle({ width: 22, height: 22, angle: 90, left: x2, top: y,
+        fill: d.fill, originX: 'center', originY: 'center' });
       obj = new F.Group([
-        new F.Line([x1, y, x2, y], {stroke: d.fill, strokeWidth: Math.max(2, d.strokeWidth || 4)}),
-        head]);
+        new F.Line([x1, y, x2, y], { stroke: d.fill, strokeWidth: 4 }), head], opts);
+      break;
+    }
+    case 'speech': {
+      const r = new F.Rect({ width: s, height: s * 0.55, rx: 18, ry: 18, ...d, ...opts });
+      const tail = new F.Polygon([{ x: cx, y: cy + s * 0.27 }, { x: cx + s * 0.12, y: cy + s * 0.27 },
+        { x: cx, y: cy + s * 0.42 }], { fill: d.fill });
+      obj = new F.Group([r, tail], opts);
+      break;
+    }
+    case 'frame': {
+      const outer = new F.Rect({ width: s, height: s, ...d });
+      const inner = new F.Rect({ width: s * 0.82, height: s * 0.82,
+        left: s * 0.09, top: s * 0.09, fill: 'rgba(0,0,0,0)', stroke: d.fill, strokeWidth: Math.max(2, s * 0.02) });
+      obj = new F.Group([outer, inner], opts);
       break;
     }
     case 'star': {
@@ -134,651 +200,460 @@ function addShape(kind) {
       for (let i = 0; i < 10; i++) {
         const a = Math.PI * i / 5 - Math.PI / 2;
         const rr = i % 2 === 0 ? s / 2 : s / 5;
-        pts.push({x: cx + rr * Math.cos(a), y: cy + rr * Math.sin(a)});
+        pts.push({ x: cx + rr * Math.cos(a), y: cy + rr * Math.sin(a) });
       }
-      obj = new F.Polygon(pts, {...d});
+      obj = new F.Polygon(pts, { ...d, ...opts });
       break;
     }
     case 'polygon': {
-      const n = 6;
-      const pts = [];
+      const n = 6, pts = [];
       for (let i = 0; i < n; i++) {
-        const a = TAU * i / n - Math.PI / 2;
-        pts.push({x: cx + s / 2 * Math.cos(a), y: cy + s / 2 * Math.sin(a)});
+        const a = Math.PI * 2 * i / n - Math.PI / 2;
+        pts.push({ x: cx + s / 2 * Math.cos(a), y: cy + s / 2 * Math.sin(a) });
       }
-      obj = new F.Polygon(pts, {...d});
+      obj = new F.Polygon(pts, { ...d, ...opts });
+      break;
+    }
+    case 'svgpath': {
+      const dAttr = prompt('SVG path d attribute:', 'M 0 0 L 100 0 L 50 100 Z');
+      if (!dAttr) return null;
+      obj = new F.Path(dAttr, { ...d, ...opts });
       break;
     }
   }
   if (obj) {
-    obj.set({left: cx - obj.getScaledWidth() / 2, top: cy - obj.getScaledHeight() / 2});
-    canvas.add(obj);
-    canvas.setActiveObject(obj);
-    canvas.requestRenderAll();
+    obj.set({ left: cx - obj.getScaledWidth() / 2, top: cy - obj.getScaledHeight() / 2 });
+    canvas.add(obj); canvas.setActiveObject(obj);
+    canvas.requestRenderAll(); scheduleSnapshot();
   }
-}
-const TAU = Math.PI * 2;
+  return obj;
+};
 
-function addTextbox() {
+App.addText = function (text, opts = {}) {
   const fam = $('t-family').value || 'Vazirmatn';
-  const t = new F.Textbox('متن فارسی خود را بنویسید', {
-    left: state.doc.w * 0.15, top: state.doc.h * 0.3,
-    width: state.doc.w * 0.7,
-    fontFamily: fam, fontSize: +$('t-size').value,
-    lineHeight: +$('t-lh').value,
-    textAlign: $('t-align').value,
-    direction: $('t-direction').value,
-    fill: $('t-color').value,
-    splitByGrapheme: false,
+  const t = new F.Textbox(text || 'Your text here', {
+    left: App.doc.w * 0.15, top: App.doc.h * 0.3, width: App.doc.w * 0.7,
+    fontFamily: fam, fontSize: +$('t-size').value, lineHeight: +$('t-lh').value,
+    textAlign: $('t-align').value, direction: $('t-direction').value,
+    fill: $('t-color').value, ...opts,
   });
   t.set('fontWeight', $('t-weight').value);
-  canvas.add(t);
-  canvas.setActiveObject(t);
-  canvas.requestRenderAll();
-  t.enterEditing();
-}
+  canvas.add(t); canvas.setActiveObject(t);
+  canvas.requestRenderAll(); scheduleSnapshot();
+  // enter editing on the next tick — fabric needs the object rendered first
+  setTimeout(() => {
+    try {
+      t.enterEditing();
+      if (t.selectAll) t.selectAll();
+    } catch (e) { /* user can double-click to edit */ }
+  }, 60);
+  return t;
+};
 
-function addImageFile(file) {
-  const reader = new FileReader();
-  reader.onload = e => {
-    F.Image.fromURL(e.target.result, img => {
-      const maxW = state.doc.w * 0.8;
+App.addImageFromURL = function (url, opts = {}) {
+  return new Promise(resolve => {
+    F.Image.fromURL(url, img => {
+      const maxW = App.doc.w * 0.8;
       if (img.width > maxW) img.scaleToWidth(maxW);
-      if (img.height > state.doc.h * 0.85) img.scaleToHeight(state.doc.h * 0.85);
-      img.set({left: state.doc.w / 2 - img.getScaledWidth() / 2,
-               top: state.doc.h / 2 - img.getScaledHeight() / 2});
-      canvas.add(img);
-      canvas.setActiveObject(img);
-      canvas.requestRenderAll();
-      scheduleSnapshot();
-    }, {crossOrigin: 'anonymous'});
-  };
+      if (img.height > App.doc.h * 0.85) img.scaleToHeight(App.doc.h * 0.85);
+      img.set({ left: App.doc.w / 2 - img.getScaledWidth() / 2,
+                top: App.doc.h / 2 - img.getScaledHeight() / 2, ...opts });
+      canvas.add(img); canvas.setActiveObject(img);
+      canvas.requestRenderAll(); scheduleSnapshot();
+      resolve(img);
+    }, { crossOrigin: 'anonymous' });
+  });
+};
+App.addImageFile = function (file) {
+  const reader = new FileReader();
+  reader.onload = e => App.addImageFromURL(e.target.result)
+    .then(() => toast('Image added'));
   reader.readAsDataURL(file);
-}
+};
 
-/* drag-drop images onto canvas */
-const wrap = $('canvas-wrap');
-wrap.addEventListener('dragover', e => { e.preventDefault(); });
-wrap.addEventListener('drop', e => {
-  e.preventDefault();
-  const f = [...e.dataTransfer.files].find(x => x.type.startsWith('image/'));
-  if (f) addImageFile(f);
-});
-
-/* tool rail */
-document.querySelectorAll('#toolrail .tool[data-tool]').forEach(btn => {
-  btn.onclick = () => setTool(btn.dataset.tool);
-});
-function setTool(tool) {
-  state.tool = tool;
-  document.querySelectorAll('#toolrail .tool').forEach(b =>
-    b.classList.toggle('active', b.dataset.tool === tool));
-  canvas.isDrawingMode = tool === 'draw';
-  if (tool === 'draw') {
-    canvas.freeDrawingBrush = new F.PencilBrush(canvas);
-    canvas.freeDrawingBrush.color = $('p-fill').value;
-    canvas.freeDrawingBrush.width = 4;
-  }
-  if (tool === 'text') addTextbox();
-  if (tool === 'image') $('file-image').click();
-  if (['rect', 'roundrect', 'circle', 'ellipse', 'triangle', 'line', 'arrow', 'star', 'polygon'].includes(tool)) {
-    addShape(tool);
-    setTool('select');
-  }
-}
-canvas.on('path:created', () => setTool('select'));
-
-/* ---------- selection-driven panels ---------- */
-function refreshLayers() {
-  const list = $('layers-list');
-  list.innerHTML = '';
-  const objs = canvas.getObjects().slice().reverse();
-  objs.forEach((o, i) => {
-    const li = document.createElement('li');
-    li.className = o === active() ? 'sel' : '';
-    li.innerHTML = `<span>${i + 1}</span>
-      <span class="ltype">${typeName(o)}</span><span class="spacer"></span>
-      <button title="نمایش/مخفی">${o.visible ? '👁' : '—'}</button>
-      <button title="قفل">${o.lockMovementX ? '🔒' : '🔓'}</button>`;
-    li.onclick = e => {
-      if (e.target.tagName === 'BUTTON') return;
-      canvas.setActiveObject(o);
-      canvas.requestRenderAll();
-      refreshLayers();
-    };
-    const [bVis, bLock] = li.querySelectorAll('button');
-    bVis.onclick = () => { o.visible = !o.visible; canvas.requestRenderAll(); refreshLayers(); scheduleSnapshot(); };
-    bLock.onclick = () => {
-      const lock = !o.lockMovementX;
-      o.set({lockMovementX: lock, lockMovementY: lock, lockRotation: lock,
-             lockScalingX: lock, lockScalingY: lock});
-      refreshLayers(); scheduleSnapshot();
-    };
-    list.appendChild(li);
-  });
-}
-function typeName(o) {
-  const names = {textbox: 'متن', 'i-text': 'متن', text: 'متن', image: 'تصویر',
-    path: 'مسیر', group: 'گروه', rect: 'مستطیل', circle: 'دایره', ellipse: 'بیضی',
-    triangle: 'مثلث', line: 'خط', polygon: 'چندضلعی'};
-  return names[o.type] || o.type;
-}
-
-function pushPropsToPanel() {
-  const o = active();
+/* ---------- object operations ---------- */
+App.duplicate = function () {
+  const o = App.sel();
   if (!o) return;
-  const set = (id, v) => { $(id).value = Math.round(v * 100) / 100; };
-  $('p-fill').value = rgbToHex(o.fill) || '#000000';
-  $('p-stroke').value = rgbToHex(o.stroke) || '#000000';
-  $('p-strokew').value = o.strokeWidth || 0;
-  $('p-opacity').value = Math.round((o.opacity ?? 1) * 100);
-  set('p-x', o.left); set('p-y', o.top);
-  set('p-w', o.getScaledWidth()); set('p-h', o.getScaledHeight());
-  set('p-angle', o.angle || 0);
-  set('p-skewx', o.skewX || 0); set('p-skewy', o.skewY || 0);
-  if (o.type === 'rect') set('p-rx', o.rx || 0);
-  if (o.type === 'textbox' || o.type === 'i-text' || o.type === 'text') {
-    $('t-family').value = o.fontFamily;
-    $('t-size').value = o.fontSize;
-    $('t-lh').value = o.lineHeight;
-    $('t-align').value = o.textAlign;
-    $('t-direction').value = o.direction || 'rtl';
-    $('t-color').value = rgbToHex(o.fill) || '#000000';
-    $('t-weight').value = String(o.fontWeight || 400);
-    $('t-spacing').value = o.charSpacing || 0;
-  }
-}
-function rgbToHex(c) {
-  if (typeof c === 'string' && c.startsWith('#')) return c;
-  if (!c) return null;
-  try {
-    const m = F.Color.fromName(c) || c;
-    const src = Array.isArray(m) ? m : F.Color.sourceFromHex(c) || [0, 0, 0];
-    return '#' + src.slice(0, 3).map(v => (+v).toString(16).padStart(2, '0')).join('');
-  } catch { return null; }
-}
-
-canvas.on('selection:created', () => { pushPropsToPanel(); refreshLayers(); });
-canvas.on('selection:updated', () => { pushPropsToPanel(); refreshLayers(); });
-canvas.on('selection:cleared', refreshLayers);
-canvas.on('object:modified', () => { pushPropsToPanel(); refreshLayers(); });
-
-/* property inputs */
-const propBindings = [
-  ['p-fill', o => o.set('fill', $('p-fill').value)],
-  ['p-stroke', o => o.set('stroke', $('p-stroke').value)],
-  ['p-strokew', o => o.set('strokeWidth', +$('p-strokew').value)],
-  ['p-opacity', o => o.set('opacity', +$('p-opacity').value / 100)],
-  ['p-x', o => o.set('left', +$('p-x').value)],
-  ['p-y', o => o.set('top', +$('p-y').value)],
-  ['p-w', o => o.scaleToWidth(Math.max(4, +$('p-w').value))],
-  ['p-h', o => o.scaleToHeight(Math.max(4, +$('p-h').value))],
-  ['p-angle', o => o.rotate(+$('p-angle').value)],
-  ['p-skewx', o => o.set('skewX', +$('p-skewx').value)],
-  ['p-skewy', o => o.set('skewY', +$('p-skewy').value)],
-  ['p-rx', o => o.type === 'rect' && o.set({rx: +$('p-rx').value, ry: +$('p-rx').value})],
-];
-for (const [id, fn] of propBindings) {
-  $(id).addEventListener('change', () => {
-    const o = active();
-    if (!o) return;
-    fn(o);
-    canvas.requestRenderAll();
-    scheduleSnapshot();   // property edits participate in undo history
+  o.clone(c => {
+    c.set({ left: o.left + 40, top: o.top + 40 });
+    canvas.add(c); canvas.setActiveObject(c);
+    App.refreshLayers(); scheduleSnapshot();
   });
-}
-
-/* typography controls */
-function applyType(fn) {
-  const o = active();
-  if (!o || !/text/.test(o.type)) return;
-  fn(o);
-  canvas.requestRenderAll();
-  scheduleSnapshot();
-}
-$('t-family').addEventListener('change', () => applyType(o => o.set('fontFamily', $('t-family').value)));
-$('t-weight').addEventListener('change', () => applyType(o => o.set('fontWeight', $('t-weight').value)));
-$('t-size').addEventListener('change', () => applyType(o => o.set('fontSize', +$('t-size').value)));
-$('t-lh').addEventListener('change', () => applyType(o => o.set('lineHeight', +$('t-lh').value)));
-$('t-align').addEventListener('change', () => applyType(o => o.set('textAlign', $('t-align').value)));
-$('t-direction').addEventListener('change', () => applyType(o => o.set('direction', $('t-direction').value)));
-$('t-color').addEventListener('change', () => applyType(o => o.set('fill', $('t-color').value)));
-$('t-spacing').addEventListener('change', () => {
-  applyType(o => o.set('charSpacing', +$('t-spacing').value));
-  $('spacing-warn').hidden = !(+$('t-spacing').value && ($('t-direction').value === 'rtl'));
-});
-document.addEventListener('font-picked', e => {
-  const o = active();
-  if (o && /text/.test(o.type)) {
-    o.set('fontFamily', e.detail);
-    canvas.requestRenderAll(); scheduleSnapshot(); toast(`قلم روی انتخاب: ${e.detail}`);
-  } else {
-    $('t-family').value = e.detail;
-    toast(`قلم فعال برای متن بعدی: ${e.detail}`);
-  }
-});
-
-/* swatches */
-(function fillSwatches() {
-  const box = $('swatches');
-  for (const c of PEN.colors.concat(['#F6F1E7', '#0E3B2E', '#1B4BD8', '#E64980', '#12868F'])) {
-    const b = document.createElement('button');
-    b.style.background = c;
-    b.title = c;
-    b.onclick = () => {
-      const o = active();
-      if (o) { o.set('fill', c); canvas.requestRenderAll(); scheduleSnapshot(); }
-      $('p-fill').value = c;
-    };
-    box.appendChild(b);
-  }
-})();
-
-/* align buttons */
-document.querySelectorAll('[data-align]').forEach(b => {
-  b.onclick = () => {
-    const o = active();
-    if (!o) return;
-    const w = o.getScaledWidth(), h = o.getScaledHeight();
-    const m = {left: 0, 'center-h': (state.doc.w - w) / 2, right: state.doc.w - w,
-               top: 0, 'center-v': (state.doc.h - h) / 2, bottom: state.doc.h - h}[b.dataset.align];
-    if (['left', 'center-h', 'right'].includes(b.dataset.align)) o.set('left', m);
-    else o.set('top', m);
-    canvas.requestRenderAll(); scheduleSnapshot();
-  };
-});
-
-/* layers ops */
-$('btn-layer-up').onclick = () => { const o = active(); if (o) { canvas.bringForward(o); refreshLayers(); scheduleSnapshot(); } };
-$('btn-layer-down').onclick = () => { const o = active(); if (o) { canvas.sendBackwards(o); refreshLayers(); scheduleSnapshot(); } };
-$('btn-group').onclick = () => {
+};
+App.deleteSel = function () {
+  const o = App.sel(); if (!o) return;
+  canvas.remove(o);
+  App.refreshLayers(); scheduleSnapshot();
+  App.updateStatus();
+};
+App.group = function () {
   const sel = canvas.getActiveObjects();
   if (sel.length > 1) {
     const g = new F.Group(sel);
     sel.forEach(o => canvas.remove(o));
     canvas.add(g); canvas.setActiveObject(g);
-    refreshLayers(); scheduleSnapshot();
-  } else toast('بیش از یک شیء انتخاب کنید');
+    App.refreshLayers(); scheduleSnapshot();
+  } else toast('Select more than one object');
 };
-$('btn-ungroup').onclick = () => {
-  const o = active();
-  if (o && o.type === 'group') {
-    o.getObjects().forEach(child => canvas.add(child));
-    canvas.remove(o);
-    refreshLayers(); scheduleSnapshot();
-  } else if (o && o.type === 'activeSelection') {
+App.ungroup = function () {
+  const o = App.sel();
+  if (o && (o.type === 'group' || o.type === 'activeSelection')) {
     canvas.discardActiveObject();
     o.getObjects().forEach(x => canvas.add(x));
-    refreshLayers(); scheduleSnapshot();
-  } else toast('یک گروه انتخاب کنید');
+    canvas.remove(o);
+    App.refreshLayers(); scheduleSnapshot();
+  } else toast('Select a group first');
 };
-$('btn-dup').onclick = () => {
-  const o = active();
-  if (!o) return;
-  o.clone(c => {
-    c.set({left: o.left + 40, top: o.top + 40});
-    canvas.add(c); canvas.setActiveObject(c);
-    refreshLayers(); scheduleSnapshot();
+App.flip = function (axis) {
+  const o = App.sel(); if (!o) return;
+  o.set(axis === 'h' ? 'flipX' : 'flipY', !o[axis === 'h' ? 'flipX' : 'flipY']);
+  canvas.requestRenderAll(); scheduleSnapshot();
+};
+App.alignTo = function (mode, target = 'canvas') {
+  const o = App.sel(); if (!o) return;
+  let W = App.doc.w, H = App.doc.h, X = 0, Y = 0;
+  if (target === 'selection') {
+    const sel = canvas.getActiveObject();
+    if (sel && sel.type === 'activeSelection') { W = sel.getScaledWidth(); H = sel.getScaledHeight(); }
+  }
+  const w = o.getScaledWidth(), h = o.getScaledHeight();
+  const map = { left: X, 'center-h': X + (W - w) / 2, right: X + W - w,
+                top: Y, 'center-v': Y + (H - h) / 2, bottom: Y + H - h };
+  if (['left', 'center-h', 'right'].includes(mode)) o.set('left', map[mode]);
+  else o.set('top', map[mode]);
+  canvas.requestRenderAll(); scheduleSnapshot();
+};
+App.distribute = function (axis) {
+  const objs = canvas.getActiveObjects();
+  if (objs.length < 3) { toast('Select 3+ objects to distribute'); return; }
+  const key = axis === 'h' ? 'left' : 'top';
+  const size = axis === 'h' ? 'getScaledWidth' : 'getScaledHeight';
+  const sorted = objs.slice().sort((a, b) => a[key] - b[key]);
+  const first = sorted[0], last = sorted[sorted.length - 1];
+  const span = (last[key] + last[size]()) - (first[key] + first[size]());
+  let acc = first[key] + first[size]();
+  for (let i = 1; i < sorted.length - 1; i++) {
+    const o = sorted[i];
+    acc += (span - sorted.reduce((s, x) => s + x[size](), 0)) / (sorted.length - 1);
+    o.set(key, acc);
+    acc += o[size]();
+  }
+  canvas.requestRenderAll(); scheduleSnapshot();
+};
+App.order = function (dir) {
+  const o = App.sel(); if (!o) return;
+  if (dir === 'up') canvas.bringForward(o);
+  else if (dir === 'down') canvas.sendBackwards(o);
+  else if (dir === 'top') canvas.bringToFront(o);
+  else canvas.sendToBack(o);
+  App.refreshLayers(); scheduleSnapshot();
+};
+App.toggleLock = function () {
+  const o = App.sel(); if (!o) return;
+  const lock = !o.lockMovementX;
+  o.set({ lockMovementX: lock, lockMovementY: lock, lockRotation: lock, lockScalingX: lock, lockScalingY: lock });
+  App.refreshLayers();
+};
+App.toggleHide = function () {
+  const o = App.sel(); if (!o) return;
+  o.visible = !o.visible;
+  canvas.requestRenderAll(); App.refreshLayers(); scheduleSnapshot();
+};
+App.applyToSel = function (fn) {
+  const o = App.sel(); if (!o) return null;
+  fn(o);
+  canvas.requestRenderAll(); scheduleSnapshot();
+  return o;
+};
+
+/* ---------- SVG / patterns / assets ---------- */
+App.insertSVG = function (svg, name, maxWf = 0.4) {
+  return new Promise((resolve, reject) => {
+    F.loadSVGFromString(svg, (objects, options) => {
+      try {
+        if (!objects || !objects.length) {
+          // defs-only SVG (e.g. PatternFills): insert rasterized + honest toast
+          App.addImageFromURL('data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(svg))))
+            .then(img => { toast(`${name} inserted as raster (defs-only SVG)`); resolve(img); });
+          return;
+        }
+        const group = F.util.groupSVGElements(objects, options);
+        if (group.width > App.doc.w * maxWf) group.scaleToWidth(App.doc.w * maxWf);
+        group.set({ left: App.doc.w / 2 - group.getScaledWidth() / 2, top: App.doc.h * 0.25 });
+        canvas.add(group); canvas.setActiveObject(group);
+        canvas.requestRenderAll(); scheduleSnapshot();
+        resolve(group);
+      } catch (e) { reject(e); }
+    }, null, { crossOrigin: 'anonymous' });
   });
 };
-$('btn-del').onclick = () => {
-  const o = active();
-  if (!o) return;
-  canvas.remove(o);
-  refreshLayers(); scheduleSnapshot();
+App.generatePatternSVG = function (params) { return generatePattern(params); };
+
+App.insertAsset = function (a) {
+  return fetch(`/resources/assets/${a.file}`)
+    .then(r => { if (!r.ok) throw new Error('asset fetch failed'); return r.text(); })
+    .then(svg => App.insertSVG(svg, a.name_en || a.id))
+    .then(() => {
+      const dlg = document.getElementById('dlg-assets');
+      if (dlg && dlg.open) dlg.close();
+      App.toast(`${a.name_fa || a.name_en} inserted — ${a.license}`);
+    })
+    .catch(e => App.toast('Insert failed: ' + e.message));
 };
-document.addEventListener('keydown', e => {
-  if (e.key === 'Delete' && active() && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
-    canvas.remove(active()); refreshLayers(); scheduleSnapshot();
+
+/* ---------- export ---------- */
+App.exportAs = function (fmt, scale = 2, area = 'canvas', transparent = false) {
+  const z0 = App.state.zoom;
+  canvas.setZoom(1);
+  const dims0 = { w: canvas.getWidth(), h: canvas.getHeight() };
+  let filename = `${App.state.projectName || 'poster'}`;
+  if (area === 'selection') {
+    const o = App.sel();
+    if (!o) { canvas.setZoom(z0); App.applyZoom(); toast('Nothing selected'); return; }
+    const w = Math.round(o.getScaledWidth()), h = Math.round(o.getScaledHeight());
+    const data = o.toDataURL({ multiplier: scale, format: 'png' });
+    canvas.setZoom(z0); App.applyZoom();
+    return { data, w: w * scale, h: h * scale, filename: `${filename}-selection` };
   }
-});
+  canvas.setDimensions({ width: App.doc.w, height: App.doc.h });
+  canvas.requestRenderAll();
+  let result;
+  if (fmt === 'svg') {
+    const svg = canvas.toSVG({ viewport: { x: 0, y: 0, width: App.doc.w, height: App.doc.h } });
+    result = { blob: new Blob([svg], { type: 'image/svg+xml' }), filename: `${filename}.svg` };
+  } else if (fmt === 'pdf') {
+    const data = canvas.toDataURL({ format: 'png', multiplier: 2 });
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF({ unit: 'px', format: [App.doc.w, App.doc.h],
+      orientation: App.doc.w > App.doc.h ? 'landscape' : 'portrait',
+      hotfixes: ['px_scaling'], compress: true });
+    pdf.addImage(data, 'PNG', 0, 0, App.doc.w, App.doc.h);
+    result = { blob: pdf.output('blob'), filename: `${filename}.pdf` };
+  } else {
+    if (transparent) { canvas.backgroundColor = 'rgba(0,0,0,0)'; canvas.requestRenderAll(); }
+    const data = canvas.toDataURL({ format: fmt, multiplier: scale, quality: 0.94 });
+    canvas.backgroundColor = App.doc.bg; canvas.requestRenderAll();
+    result = { data, w: Math.round(App.doc.w * scale), h: Math.round(App.doc.h * scale),
+               filename: `${filename}-${App.doc.w * scale}x${App.doc.h * scale}.${fmt}` };
+  }
+  canvas.setZoom(z0);
+  canvas.setDimensions({ width: dims0.w, height: dims0.h });
+  canvas.requestRenderAll();
+  App.updateStatus();
+  return result;
+};
 
-/* ---------- zoom / pan / rulers / guides / snap ---------- */
-wrap.addEventListener('wheel', e => {
-  if (!e.ctrlKey && !e.metaKey) return;
-  e.preventDefault();
-  state.zoom = Math.max(0.05, Math.min(4, state.zoom * (e.deltaY < 0 ? 1.1 : 0.9)));
-  applyZoomViewport();
-}, {passive: false});
-$('btn-fit').onclick = fitToScreen;
+/* ---------- tools ---------- */
+const TOOLS = [
+  { id: 'select', icon: 'pointer', label: 'Select (V)' },
+  { id: 'rect', icon: 'square', label: 'Rectangle (R)' },
+  { id: 'roundrect', icon: 'rounded', label: 'Rounded rectangle' },
+  { id: 'circle', icon: 'circle', label: 'Circle (O)' },
+  { id: 'ellipse', icon: 'ellipse', label: 'Ellipse' },
+  { id: 'triangle', icon: 'triangle', label: 'Triangle' },
+  { id: 'polygon', icon: 'hexagon', label: 'Polygon (6)' },
+  { id: 'star', icon: 'star', label: 'Star' },
+  { id: 'line', icon: 'line', label: 'Line (L)' },
+  { id: 'arrow', icon: 'arrow', label: 'Arrow' },
+  { id: 'speech', icon: 'bubble', label: 'Speech bubble' },
+  { id: 'frame', icon: 'frame', label: 'Decorative frame' },
+  { id: 'svgpath', icon: 'path', label: 'Custom SVG path' },
+  { id: 'draw', icon: 'pencil', label: 'Freehand (P)' },
+  { sep: true },
+  { id: 'text', icon: 'text', label: 'Text (T)' },
+  { id: 'image', icon: 'photo', label: 'Image (I)' },
+  { sep: true },
+  { id: 'raster', icon: 'filters', label: 'Raster editor (miniPaint)' },
+  { id: 'vector', icon: 'scissors', label: 'Vector editor (SVG-Edit)' },
+  { id: 'patterns', icon: 'patterns', label: 'Pattern generators' },
+  { id: 'assets', icon: 'shapes', label: 'Asset library' },
+  { id: 'fonts', icon: 'fonts', label: 'Font manager' },
+];
 
-wrap.addEventListener('mousemove', e => {
-  const r = wrap.getBoundingClientRect();
-  const x = Math.round((e.clientX - r.left + wrap.scrollLeft) / state.zoom);
-  const y = Math.round((e.clientY - r.top + wrap.scrollTop) / state.zoom);
-  $('status-pos').textContent = `${x} , ${y}`;
-});
+App.buildToolbar = function () {
+  const rail = $('toolrail');
+  rail.innerHTML = '';
+  for (const t of TOOLS) {
+    if (t.sep) { const s = document.createElement('div'); s.className = 'sep'; rail.appendChild(s); continue; }
+    const b = document.createElement('button');
+    b.className = 'tool'; b.dataset.tool = t.id; b.title = t.label;
+    const ic = `/resources/assets/icons/tabler/${t.icon}.svg`;
+    b.innerHTML = `<img src="${ic}" alt="" onerror="this.replaceWith(document.createTextNode('·'))">`;
+    b.onclick = () => App.setTool(t.id);
+    rail.appendChild(b);
+  }
+};
 
-function drawRulers() {
-  const step = 100 * state.zoom;
-  const mk = (el, vertical) => {
-    el.innerHTML = '';
-    const frag = document.createDocumentFragment();
-    for (let px = 0; px < Math.max(state.doc.w, state.doc.h) * state.zoom; px += step) {
-      const t = document.createElement('div');
-      t.textContent = Math.round(px / state.zoom);
-      t.style.cssText = `position:absolute;${vertical ? 'top' : 'inset-inline-start'}:${px + 4}px;font-size:8px;color:var(--muted);`;
-      frag.appendChild(t);
-    }
-    el.style.position = 'relative';
-    el.appendChild(frag);
-  };
-  mk($('ruler-h'), false);
-  mk($('ruler-v'), true);
-}
-drawRulers();
+App.setTool = function (tool) {
+  App.state.tool = tool;
+  document.querySelectorAll('#toolrail .tool').forEach(b =>
+    b.classList.toggle('active', b.dataset.tool === tool));
+  $('ctx-tool-label').textContent = { select: 'Select', rect: 'Rectangle', roundrect: 'Rounded rect',
+    circle: 'Circle', ellipse: 'Ellipse', triangle: 'Triangle', polygon: 'Polygon', star: 'Star',
+    line: 'Line', arrow: 'Arrow', speech: 'Speech bubble', frame: 'Frame', svgpath: 'SVG path',
+    draw: 'Freehand', text: 'Text', image: 'Image' }[tool] || tool;
+  canvas.isDrawingMode = tool === 'draw';
+  if (tool === 'draw') {
+    canvas.freeDrawingBrush = new F.PencilBrush(canvas);
+    canvas.freeDrawingBrush.color = $('q-fill').value;
+    canvas.freeDrawingBrush.width = 4;
+  }
+  if (tool === 'text') App.addText();
+  if (tool === 'image') $('file-image').click();
+  if (['rect', 'roundrect', 'circle', 'ellipse', 'triangle', 'line', 'arrow',
+       'star', 'polygon', 'speech', 'frame', 'svgpath'].includes(tool)) {
+    App.addShape(tool);
+    App.setTool('select');
+  }
+  if (tool === 'raster' || tool === 'vector' || tool === 'patterns' || tool === 'assets' || tool === 'fonts') {
+    window.UI.openDialog(tool);
+    App.setTool('select');
+  }
+};
 
-function drawGuides() {
-  const ov = $('guides-overlay');
-  ov.hidden = !$('chk-guides').checked;
-  if (ov.hidden) return;
-  const bleed = $('chk-bleed').checked;
-  const px = v => v * state.zoom;
-  ov.style.cssText = `position:absolute;width:${px(state.doc.w)}px;height:${px(state.doc.h)}px;pointer-events:none;`;
-  ov.innerHTML = `
-    <div style="position:absolute;inset:0;outline:2px dashed #1B4BD8AA"></div>
-    <div style="position:absolute;left:50%;top:0;bottom:0;border-inline-start:1px solid #B3402A88"></div>
-    <div style="position:absolute;top:50%;left:0;right:0;border-top:1px solid #B3402A88"></div>
-    <div style="position:absolute;inset:${px(state.doc.w * 0.06)}px;outline:1px dashed #2AA79BAA"></div>
-    ${bleed ? `<div style="position:absolute;inset:-10px;outline:1px dashed #E8C46BAA"></div>` : ''}`;
-  wrap.querySelectorAll('.guides-overlay').forEach(() => {});
-  if (!ov.parentElement) wrap.appendChild(ov);
-}
-$('chk-guides').addEventListener('change', drawGuides);
-$('chk-bleed').addEventListener('change', drawGuides);
+/* ---------- events ---------- */
+canvas.on('object:added', scheduleSnapshot);
+canvas.on('object:modified', () => { App.pushContext(); App.refreshLayers(); scheduleSnapshot(); });
+canvas.on('object:removed', scheduleSnapshot);
+canvas.on('path:created', () => App.setTool('select'));
+canvas.on('text:changed', scheduleSnapshot);
+canvas.on('selection:created', () => { App.pushContext(); App.refreshLayers(); App.updateStatus(); });
+canvas.on('selection:updated', () => { App.pushContext(); App.refreshLayers(); App.updateStatus(); });
+canvas.on('selection:cleared', () => { App.refreshLayers(); App.updateStatus(); });
 
+/* snapping + pan + zoom */
+let spaceDown = false;
 canvas.on('object:moving', e => {
   if (!$('chk-snap').checked) return;
   const o = e.target;
-  const cx = state.doc.w / 2, cy = state.doc.h / 2;
-  const snap = (v, target) => Math.abs(v - target) < 8 ? target : v;
-  o.set({left: snap(o.left + o.getScaledWidth() / 2, cx) - o.getScaledWidth() / 2,
-         top: snap(o.top + o.getScaledHeight() / 2, cy) - o.getScaledHeight() / 2});
+  const cx = App.doc.w / 2, cy = App.doc.h / 2;
+  const snap = (v, t) => Math.abs(v - t) < 8 ? t : v;
+  o.set({ left: snap(o.left + o.getScaledWidth() / 2, cx) - o.getScaledWidth() / 2,
+          top: snap(o.top + o.getScaledHeight() / 2, cy) - o.getScaledHeight() / 2 });
 });
 
-/* ---------- document dialog ---------- */
-$('btn-new').onclick = () => $('dlg-doc').showModal();
-$('doc-cancel').onclick = () => $('dlg-doc').close();
-$('doc-preset').addEventListener('change', () => {
-  const v = $('doc-preset').value;
-  if (v !== 'custom') {
-    const [w, h] = v.split('x');
-    $('doc-w').value = w; $('doc-h').value = h;
-  }
+const wrap = $('canvas-wrap');
+wrap.addEventListener('wheel', e => {
+  if (!e.ctrlKey && !e.metaKey) return;
+  e.preventDefault();
+  App.setZoom(App.state.zoom * (e.deltaY < 0 ? 1.1 : 0.9));
+}, { passive: false });
+wrap.addEventListener('mousemove', e => {
+  const r = wrap.getBoundingClientRect();
+  const x = Math.round((e.clientX - r.left + wrap.scrollLeft) / App.state.zoom);
+  const y = Math.round((e.clientY - r.top + wrap.scrollTop) / App.state.zoom);
+  $('status-pos').textContent = `${x}, ${y}`;
 });
-$('doc-ok').onclick = () => {
-  state.doc = {w: +$('doc-w').value, h: +$('doc-h').value, bg: $('doc-bg').value};
-  canvas.clear();
-  resizeCanvas();
-  drawGuides();
-  drawRulers();
-  snapshot();
-  $('dlg-doc').close();
-  toast(`سند جدید: ${state.doc.w}×${state.doc.h}`);
-};
-$('btn-doc').onclick = () => $('dlg-doc').showModal();
-
-/* ---------- undo / redo buttons ---------- */
-$('btn-undo').onclick = () => restore(state.histIdx - 1);
-$('btn-redo').onclick = () => restore(state.histIdx + 1);
+wrap.addEventListener('dragover', e => e.preventDefault());
+wrap.addEventListener('drop', e => {
+  e.preventDefault();
+  const f = [...e.dataTransfer.files].find(x => x.type.startsWith('image/'));
+  if (f) App.addImageFile(f);
+});
 document.addEventListener('keydown', e => {
-  if ((e.ctrlKey || e.metaKey) && e.key === 'z' && !e.shiftKey) { e.preventDefault(); restore(state.histIdx - 1); }
-  if ((e.ctrlKey || e.metaKey) && (e.key === 'y' || (e.key === 'z' && e.shiftKey))) { e.preventDefault(); restore(state.histIdx + 1); }
-});
-
-/* ---------- save / open project ---------- */
-$('btn-save').onclick = () => {
-  const project = {
-    format: 'pgd-project', version: 1,
-    doc: state.doc,
-    fabric: canvas.toJSON(),
-  };
-  const blob = new Blob([JSON.stringify(project, null, 1)], {type: 'application/json'});
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = 'poster.pgd.json';
-  a.click();
-  toast('پروژه ذخیره شد (پوستر.pgd.json)');
-};
-$('btn-open').onclick = () => $('file-project').click();
-$('file-project').addEventListener('change', e => {
-  const f = e.target.files[0];
-  if (!f) return;
-  f.text().then(txt => {
-    const p = JSON.parse(txt);
-    if (p.format !== 'pgd-project') { toast('قالب پروژه معتبر نیست'); return; }
-    state.doc = p.doc;
-    state.restoring = true;
-    canvas.loadFromJSON(p.fabric, () => {
-      resizeCanvas(); drawGuides(); drawRulers();
-      state.restoring = false;
-      snapshot();
-      refreshLayers();
-      toast('پروژه باز شد');
-    });
-  });
-  e.target.value = '';
-});
-
-/* ---------- export ---------- */
-$('btn-export').onclick = () => $('dlg-export').showModal();
-$('ex-cancel').onclick = () => $('dlg-export').close();
-$('ex-ok').onclick = () => {
-  const fmt = $('ex-format').value;
-  const mult = +$('ex-scale').value;
-  canvas.discardActiveObject().requestRenderAll();
-  // neutralize zoom so exports are exactly doc-size × multiplier
-  const z0 = state.zoom;
-  canvas.setZoom(1);
-  canvas.setDimensions({width: state.doc.w, height: state.doc.h});
-  canvas.requestRenderAll();
-  if (fmt === 'svg') {
-    const svg = canvas.toSVG({viewport: {x: 0, y: 0, width: state.doc.w, height: state.doc.h}});
-    download(new Blob([svg], {type: 'image/svg+xml'}), `poster-${state.doc.w}x${state.doc.h}.svg`);
-  } else if (fmt === 'pdf') {
-    const data = canvas.toDataURL({format: 'png', multiplier: 2});
-    const {jsPDF} = window.jspdf;
-    const pdf = new jsPDF({unit: 'px', format: [state.doc.w, state.doc.h],
-                           orientation: state.doc.w > state.doc.h ? 'landscape' : 'portrait',
-                           hotfixes: ['px_scaling'], compress: true});
-    pdf.addImage(data, 'PNG', 0, 0, state.doc.w, state.doc.h);
-    pdf.save(`poster-${state.doc.w}x${state.doc.h}.pdf`);
-  } else {
-    const data = canvas.toDataURL({format: fmt, multiplier: mult, quality: 0.94});
-    const a = document.createElement('a');
-    a.href = data;
-    a.download = `poster-${state.doc.w}x${state.doc.h}@${mult}x.${fmt}`;
-    a.click();
+  if (e.code === 'Space') spaceDown = true;
+  const tag = document.activeElement.tagName;
+  if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+  const editing = canvas.getActiveObject() && canvas.getActiveObject().isEditing;
+  if (editing) return;  // never fire tool shortcuts while typing inside a text object
+  if (e.key === 'Delete') App.deleteSel();
+  if ((e.ctrlKey || e.metaKey) && e.key === 'd') { e.preventDefault(); App.duplicate(); }
+  if ((e.ctrlKey || e.metaKey) && e.key === 'z' && !e.shiftKey) { e.preventDefault(); App.restore(App.state.histIdx - 1); }
+  if ((e.ctrlKey || e.metaKey) && (e.key === 'y' || (e.key === 'z' && e.shiftKey))) { e.preventDefault(); App.restore(App.state.histIdx + 1); }
+  if ((e.ctrlKey || e.metaKey) && e.key === 'g') { e.preventDefault(); e.shiftKey ? App.ungroup() : App.group(); }
+  if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); App.saveProject(false); }
+  const k = e.key.toLowerCase();
+  if (!e.ctrlKey && !e.metaKey) {
+    if (k === 'v' || k === 'escape') App.setTool('select');
+    if (k === 't') App.setTool('text');
+    if (k === 'r') App.addShape('rect');
+    if (k === 'o') App.addShape('circle');
+    if (k === 'l') App.addShape('line');
+    if (k === 'p') App.setTool('draw');
   }
-  // restore zoom
-  state.zoom = z0;
-  applyZoomViewport();
-  toast('خروجی ساخته شد');
-  $('dlg-export').close();
-};
-function download(blob, name) {
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = name;
-  a.click();
-}
-
-/* ---------- image file input ---------- */
-$('file-image').addEventListener('change', e => {
-  const f = e.target.files[0];
-  if (f) { addImageFile(f); setTool('select'); }
-  e.target.value = '';
-});
-
-/* ---------- pattern generator modal ---------- */
-$('btn-patterns').onclick = () => { $('dlg-patterns').showModal(); rollPreview(); };
-$('gen-roll').onclick = () => {
-  $('gen-seed').value = Math.floor(Math.random() * 9999);
-  rollPreview();
-};
-['gen-type', 'gen-seed', 'gen-density', 'gen-spacing', 'gen-complexity',
- 'gen-color', 'gen-accent'].forEach(id => $(id).addEventListener('change', rollPreview));
-function genParams() {
-  return {type: $('gen-type').value, seed: +$('gen-seed').value, size: 1000,
-          density: +$('gen-density').value, scale: 1, rotation: 0,
-          spacing: +$('gen-spacing').value, complexity: +$('gen-complexity').value,
-          color: $('gen-color').value, accent: $('gen-accent').value,
-          stroke_width: 2, opacity: 1, fill: 'none'};
-}
-function rollPreview() {
-  const svg = generatePattern(genParams());
-  $('gen-preview').srcdoc = svg;
-  $('gen-preview').dataset.svg = svg;
-}
-$('gen-insert').onclick = () => {
-  const svg = $('gen-preview').dataset.svg;
-  F.loadSVGFromString(svg, (objs, opt) => {
-    const g = F.util.groupSVGElements(objs, opt);
-    g.scaleToWidth(state.doc.w * 0.5);
-    g.set({left: state.doc.w / 2 - g.getScaledWidth() / 2,
-           top: state.doc.h * 0.15});
-    canvas.add(g); canvas.setActiveObject(g);
-    canvas.requestRenderAll(); scheduleSnapshot();
-    $('dlg-patterns').close();
-    toast('الگو در بوم درج شد');
-  });
-};
-
-/* ---------- assets modal ---------- */
-$('btn-assets').onclick = async () => {
-  $('dlg-assets').showModal();
-  await Assets.load();
-  const cats = $('asset-cats');
-  cats.innerHTML = '';
-  for (const c of ['all', ...Assets.categories()]) {
-    const b = document.createElement('button');
-    b.textContent = c === 'all' ? 'همه' : c;
-    b.onclick = () => {
-      Assets.cat = c;
-      [...cats.children].forEach(x => x.classList.remove('on'));
-      b.classList.add('on');
-      Assets.renderGrid($('asset-grid'), Assets.search($('asset-search').value, c));
-    };
-    cats.appendChild(b);
+  if (App.sel() && ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) {
+    e.preventDefault();
+    const step = e.shiftKey ? 10 : 1;
+    const o = App.sel();
+    if (e.key === 'ArrowLeft') o.set('left', o.left - step);
+    if (e.key === 'ArrowRight') o.set('left', o.left + step);
+    if (e.key === 'ArrowUp') o.set('top', o.top - step);
+    if (e.key === 'ArrowDown') o.set('top', o.top + step);
+    canvas.requestRenderAll(); App.pushContext();
   }
-  Assets.renderGrid($('asset-grid'), Assets.search('', 'all'));
+});
+document.addEventListener('keyup', e => { if (e.code === 'Space') spaceDown = false; });
+
+/* context push → contextbar fields */
+App.pushContext = function () {
+  const o = App.sel();
+  if (!o) return;
+  const set = (id, v) => { $(id).value = Math.round(v * 100) / 100; };
+  set('q-w', o.getScaledWidth()); set('q-h', o.getScaledHeight());
+  set('q-x', o.left); set('q-y', o.top); set('q-angle', o.angle || 0);
+  $('q-fill').value = toHex(o.fill) || '#1d1a16';
+  $('q-stroke').value = toHex(o.stroke) || '#1d1a16';
+  $('p-opacity').value = Math.round((o.opacity ?? 1) * 100);
+  set('p-skewx', o.skewX || 0); set('p-skewy', o.skewY || 0);
+  if (o.type === 'rect') set('p-rx', o.rx || 0);
+  $('p-strokew2').value = o.strokeWidth || 0;
+  if (/text/.test(o.type)) {
+    $('t-family').value = o.fontFamily; $('t-size').value = o.fontSize;
+    $('t-lh').value = o.lineHeight; $('t-align').value = o.textAlign;
+    $('t-direction').value = o.direction || 'ltr';
+    $('t-color').value = toHex(o.fill) || '#1d1a16';
+    $('t-weight').value = String(o.fontWeight || 400);
+    $('t-spacing').value = o.charSpacing || 0;
+    $('spacing-warn').hidden = !(+o.charSpacing && (o.direction === 'rtl'));
+  }
 };
-$('asset-search').addEventListener('input', e =>
-  Assets.renderGrid($('asset-grid'), Assets.search(e.target.value, Assets.cat)));
-async function insertAsset(a) {
-  const obj = await Assets.insert(canvas, a, state.doc.w);
-  scheduleSnapshot();
-  $('dlg-assets').close();
-  toast(`${a.name_fa || a.name_en} درج شد — ${a.license}`);
-  return obj;
+function toHex(c) {
+  if (typeof c === 'string' && c.startsWith('#')) return c;
+  if (!c || typeof c === 'object') return null;
+  try {
+    const src = F.Color.sourceFromHex(c) || F.Color.fromName(c);
+    if (!src) return null;
+    return '#' + src.slice(0, 3).map(v => (+v).toString(16).padStart(2, '0')).join('');
+  } catch { return null; }
 }
-document.addEventListener('asset-picked', e => insertAsset(e.detail));
-
-/* ---------- fonts modal ---------- */
-$('btn-fonts').onclick = async () => {
-  $('dlg-fonts').showModal();
-  Fonts.renderList($('font-list'), $('font-search').value);
-};
-$('font-search').addEventListener('input', e =>
-  Fonts.renderList($('font-list'), e.target.value));
-
-/* ---------- miniPaint bridge modal ---------- */
-$('btn-raster').onclick = () => {
-  $('dlg-raster').showModal();
-  setStatus('mp-status', 'در حال آماده‌سازی miniPaint…');
-  const probe = setInterval(() => {
-    if (MiniPaintBridge.ready($('mp-frame'))) {
-      setStatus('mp-status', 'miniPaint آماده است (API محلی، آفلاین)');
-      clearInterval(probe);
-    }
-  }, 500);
-};
-function setStatus(id, msg) { $(id).textContent = msg; }
-$('mp-send').onclick = async () => {
-  const o = active();
-  if (!o || o.type !== 'image') { toast('یک تصویر را انتخاب کنید'); return; }
-  try {
-    const url = o.getSrc ? o.getSrc() : o.toDataURL();
-    await MiniPaintBridge.send($('mp-frame'), url);
-    setStatus('mp-status', 'تصویر به miniPaint منتقل شد — ویرایش کنید و «بازگرداندن» را بزنید');
-  } catch (ex) { setStatus('mp-status', 'خطا: ' + ex.message); }
-};
-$('mp-return').onclick = async () => {
-  try {
-    const dataURL = await MiniPaintBridge.pull($('mp-frame'));
-    F.Image.fromURL(dataURL, img => {
-      img.scaleToWidth(state.doc.w * 0.7);
-      img.set({left: state.doc.w / 2 - img.getScaledWidth() / 2,
-               top: state.doc.h / 2 - img.getScaledHeight() / 2});
-      canvas.add(img);
-      canvas.setActiveObject(img);
-      canvas.requestRenderAll(); scheduleSnapshot();
-      setStatus('mp-status', 'نتیجه به بوم بازگشت');
-      toast('تصویر ویرایش‌شده اضافه شد');
-    }, {crossOrigin: 'anonymous'});
-  } catch (ex) { setStatus('mp-status', 'خطا: ' + ex.message); }
-};
-
-/* ---------- SVG-Edit bridge modal ---------- */
-$('btn-svgedit').onclick = () => {
-  $('dlg-vector').showModal();
-  setStatus('sv-status', 'در حال آماده‌سازی SVG-Edit…');
-  const probe = setInterval(() => {
-    if (SvgEditBridge.probe($('sv-frame'))) {
-      setStatus('sv-status', 'SVG-Edit آماده است — ارسال/بازگرداندن کار می‌کند');
-      clearInterval(probe);
-    }
-  }, 600);
-  setTimeout(() => {
-    clearInterval(probe);
-    if (!SvgEditBridge.editor) {
-      setStatus('sv-status', 'API خودکار پیدا نشد — ویرایش دستی داخل قاب انجام دهید؛ ' +
-        'SVG نهایی را از دکمه‌های خود SVG-Edit برون‌بگیرید و دوباره بازکردن پروژه در بوم ممکن است لازم باشد.');
-    }
-  }, 9000);
-};
-function selectionOrCanvasSvg() {
-  const o = active();
-  if (o && o.toSVG) return o.toSVG();
-  return canvas.toSVG();
-}
-$('sv-send').onclick = () => {
-  try {
-    SvgEditBridge.setSvg($('sv-frame'), selectionOrCanvasSvg());
-    setStatus('sv-status', 'SVG به ویرایشگر رفت');
-  } catch (ex) { setStatus('sv-status', ex.message); }
-};
-$('sv-return').onclick = async () => {
-  try {
-    const svg = await SvgEditBridge.getSvg($('sv-frame'));
-    F.loadSVGFromString(svg, (objs, opt) => {
-      const g = F.util.groupSVGElements(objs, opt);
-      g.scaleToWidth(Math.min(state.doc.w * 0.7, g.width));
-      g.set({left: state.doc.w / 2 - g.getScaledWidth() / 2,
-             top: state.doc.h / 2 - g.getScaledHeight() / 2});
-      canvas.add(g); canvas.setActiveObject(g);
-      canvas.requestRenderAll(); scheduleSnapshot();
-      $('dlg-vector').close();
-      toast('SVG ویرایش‌شده به بوم بازگشت');
-    });
-  } catch (ex) { setStatus('sv-status', ex.message); }
-};
+App.toHex = toHex;
 
 /* ---------- boot ---------- */
 (async () => {
+  App.buildToolbar();
   await Fonts.load();
   Fonts.fillSelect($('t-family'));
-  resizeCanvas();
-  fitToScreen();
-  drawGuides();
-  drawRulers();
-  snapshot();
-  refreshLayers();
-  toast('استودیوی دستی آماده است — مستقل و بدون هوش مصنوعی');
+  App.resizeCanvas();
+  App.zoomFit();
+  window.UI.init = uiInit;  // extend, never overwrite (ui.js registers openDialog/guides)
+  window.MiniPaintBridge = MiniPaintBridge; window.SvgEditBridge = SvgEditBridge;
+  window.UI.init();
+  window.LayersMod.init();
+  window.ImageFX.init();
+  window.ColorMod.init();
+  window.BridgesUI = { init() { wireFocusBadge('mp-frame', 'mp-focus'); wireFocusBadge('sv-frame', 'sv-focus'); } };
+  window.BridgesUI.init();
+  App.snapshot();
+  App.refreshLayers();
+  App.updateStatus();
+  // restore autosave session (documents the autosave feature; user can Start fresh)
+  let restored = false;
+  try {
+    const auto = localStorage.getItem('pgd-autosave');
+    if (auto) {
+      const p = JSON.parse(auto);
+      if (p && p.fabric && p.fabric.objects && p.fabric.objects.length) {
+        App.doc = p.doc;
+        App.state.restoring = true;
+        canvas.loadFromJSON(p.fabric, () => {
+          App.resizeCanvas(); App.state.restoring = false;
+          App.snapshot(); App.refreshLayers(); App.updateStatus();
+          restored = true;
+        });
+      }
+    }
+  } catch (e) { /* ignore */ }
+  if (!restored) setTimeout(() => { $('start-screen').classList.remove('closed'); }, 250);
+  App.updateStatus();
 })();
-
-/* test hooks (documented): used by tests/manual-studio/gui_test.py only */
-window.__studio = {
-  canvas, state, addImageFile, snapshot, restore, scheduleSnapshot, insertAsset,
-  ready: () => document.fonts.status === 'loaded' && !!$('t-family').options.length,
-};

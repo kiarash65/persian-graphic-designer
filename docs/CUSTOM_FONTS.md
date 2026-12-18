@@ -19,8 +19,8 @@ The importer:
 - reads family/subfamily, weight, style, variable axes (fvar), Unicode coverage
   (checks پ چ ژ گ ک ی آ ء ،) and glyph count
 - detects malformed files (skipped) and duplicates (by sha256 — skipped)
-- copies the file to `resources/resources/fonts/local/<family-id>/` (git-ignored, stays local)
-- registers it in `resources/resources/fonts/catalog/fonts.yaml` with
+- copies the file to `resources/fonts/local/<family-id>/` (git-ignored, stays local)
+- registers it in `resources/fonts/catalog/fonts.yaml` with
   `license_status: USER_SUPPLIED` unless a license text sits next to the file
 - never overwrites an existing family file silently
 
@@ -31,15 +31,15 @@ The importer:
 | `font:list` → `python3 agent/scripts/fonts/font_list.py --cat local` | list registered fonts |
 | `font:validate` → `python3 agent/scripts/fonts/validate_fonts.py` | integrity check |
 | `font:preview` → `python3 agent/scripts/fonts/build_specimens.py --family <id>` | render a specimen PNG |
-| `font:remove` → `python3 agent/scripts/fonts/remove_font.py --family <id> [--confirm]` | moves files to `resources/resources/fonts/incoming/trash/` — **never deletes originals without confirmation** |
+| `font:remove` → `python3 agent/scripts/fonts/remove_font.py --family <id> [--confirm]` | moves files to `resources/fonts/incoming/trash/` — **never deletes originals without confirmation** |
 
 ## Rules the system enforces
 
-1. `resources/resources/fonts/local/` and `resources/resources/fonts/incoming/` are git-ignored — a commercial or
+1. `resources/fonts/local/` and `resources/fonts/incoming/` are git-ignored — a commercial or
    unverified font can never leak into the public repo by accident.
 2. Imported fonts render in designs via `fonts.css` regeneration:
    after import run `python3 agent/scripts/fonts/gen_fonts_css.py`.
-3. Updating the project never touches `resources/resources/fonts/local/` — your files survive
+3. Updating the project never touches `resources/fonts/local/` — your files survive
    `git pull`, rebuilds and re-cataloging.
 4. A font is only "installed" when imported AND validated — the agent must not
    claim otherwise.
