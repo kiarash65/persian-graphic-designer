@@ -1,0 +1,93 @@
+{
+  "passed": 15,
+  "total": 15,
+  "console_errors": [],
+  "steps": [
+    {
+      "step": "startup",
+      "pass": true,
+      "note": "boot + fonts + font select populated"
+    },
+    {
+      "step": "document preset",
+      "pass": true,
+      "note": "story/reel 1080×1920 applied"
+    },
+    {
+      "step": "persian text tool",
+      "pass": true,
+      "note": "type=textbox direction=rtl font=Vazirmatn"
+    },
+    {
+      "step": "font switching",
+      "pass": true,
+      "note": "Estedad applied to selected textbox"
+    },
+    {
+      "step": "shape tool",
+      "pass": true,
+      "note": "objects on canvas: 2"
+    },
+    {
+      "step": "move (drag)",
+      "pass": true,
+      "note": "before=(378,830) after=(257,771)"
+    },
+    {
+      "step": "properties inspector (fill)",
+      "pass": true,
+      "note": "fill #B3402A applied"
+    },
+    {
+      "step": "undo",
+      "pass": true,
+      "note": "second fill reverted via history → #1d1a16"
+    },
+    {
+      "step": "asset library fa/en",
+      "pass": true,
+      "note": "fa='قلب'→2, en='star'→1, objects=2"
+    },
+    {
+      "step": "pattern generator",
+      "pass": true,
+      "note": "rosette preview+insert, objects=3"
+    },
+    {
+      "step": "svg export",
+      "pass": true,
+      "note": "toSVG fired (editable text/vector)"
+    },
+    {
+      "step": "png export @2x",
+      "pass": true,
+      "note": "exported (2160, 3840) (expected 2160×3840 for 1080×1920)"
+    },
+    {
+      "step": "project save/open",
+      "pass": true,
+      "note": "saved 3 objects → cleared → reopened 3"
+    },
+    {
+      "step": "miniPaint round-trip",
+      "pass": true,
+      "note": "iframe Layers=True, status='نتیجه به بوم بازگشت'"
+    },
+    {
+      "step": "SVG-Edit embedded",
+      "pass": true,
+      "note": "status: SVG-Edit آماده است — ارسال/بازگرداندن کار می‌کند",
+      "honest": "SVG-Edit آماده است — ارسال/بازگرداندن کار می‌کند"
+    }
+  ],
+  "screenshots": [
+    "01-startup.png",
+    "02-doc-preset.png",
+    "03-persian-text.png",
+    "04-asset-inserted.png",
+    "05-pattern-inserted.png",
+    "06-project-reopened.png",
+    "07-minipaint-roundtrip.png",
+    "08-svgedit.png"
+  ]
+}

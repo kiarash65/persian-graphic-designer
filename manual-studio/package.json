@@ -1,0 +1,19 @@
+{
+  "name": "pgd-manual-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Manual Studio — independent, offline, non-AI graphic design editor from persian-graphic-designer. Static app: no build step, no npm dependencies. Served from the repository root for same-origin access to shared fonts/assets and the vendored miniPaint/SVG-Edit editors.",
+  "scripts": {
+    "serve": "python3 tools/serve.py",
+    "serve:studio-only": "python3 -m http.server 8078 --directory manual-studio",
+    "test": "python3 tests/manual-studio/gui_test.py",
+    "test:agent": "python3 -m pytest tests/agent/unit tests/agent/fonts -q"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "notes": {
+    "canvas": "fabric.js 5.5.2 — the last release shipping a UMD browser bundle (fabric 6+ is ESM-only); vendored under vendor/fabric. Upgrade path: import-map + ESM build.",
+    "offline": "All JS/fonts/assets are local. Same-origin embedding drives miniPaint and SVG-Edit (documented upstream APIs).",
+    "ai": "This product must NEVER connect to Claude/GLM/LLM APIs. See AGENTS.md contract."
+  }
+}

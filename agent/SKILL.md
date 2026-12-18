@@ -58,11 +58,17 @@ Load **only** the skills this design needs (progressive disclosure, saves contex
 | typography, فونت, تایپوگرافی | `agent/skills/typography` + `agent/skills/font-management` |
 | brand, برند, identity, لوگو | `agent/skills/brand-identity` |
 | mood/style choice, art direction | `agent/skills/art-direction` |
+| originality, ضدالگوریتم, "not generic", /anti-algorithm | `agent/skills/antialgorithm` |
+| SVG artwork/files, vector poster | `agent/skills/svg-design` |
+| illustrations, icons, asset library | `agent/skills/illustration` |
+| patterns, textures, backgrounds, tile geometry | `agent/skills/pattern-design` |
+| image crops/filters/corrections, raster | `agent/skills/raster-editing` |
+| deep vector/path editing | `agent/skills/vector-editing` |
 | AI artwork needed (photo/illustration) | `agent/skills/image-generation` |
 | review/redesign existing design | `agent/skills/design-critique` |
 | always (final QA) | `agent/skills/design-critique` |
 
-Style grammar references: `references/styles/<style>.md` (42 styles).
+Style grammar references: `agent/references/styles/<style>.md` (42 styles).
 Pick a style from the brief, or propose 3–5 genuinely different directions
 (`agent/skills/art-direction/SKILL.md`) when the user has not fixed one.
 
@@ -75,7 +81,7 @@ Pick a style from the brief, or propose 3–5 genuinely different directions
   `agent/skills/font-management/SKILL.md`.
 - Compose with real Persian metrics: body line-height 1.8–2.0, no
   `letter-spacing` on Persian text, display sizes from the type scale in
-  `references/typography/TYPE_SCALE.md`.
+  `agent/references/typography/TYPE_SCALE.md`.
 
 ### Step 4 — Build the design
 - Start from `agent/engine/rendering/TEMPLATE.html` (correct RTL skeleton, font
@@ -105,9 +111,34 @@ deliver `--print` PDFs with bleed + crop marks and warn that color is RGB
 
 ## Commands (if the host supports slash commands)
 
-`/poster`, `/persian-poster`, `/instagram-design`, `/reel-cover`, `/carousel`,
-`/infographic`, `/brand-kit`, `/design-review`, `/font-manager` — each maps to a
-sub-skill above. Otherwise, natural language works: "یک پوستر A3 برای کنفرانس …".
+`/poster`, `/persian-poster`, `/graphic-design`, `/instagram-post`, `/reel-cover`,
+`/carousel`, `/infographic`, `/anti-algorithm`, `/font-manager`, `/design-review` —
+each maps to a sub-skill above. Otherwise, natural language works: "یک پوستر A3 برای کنفرانس …".
+
+## Five-question poster consultation (only when the user asks for questions)
+
+When the user explicitly requests questions before a poster, ask **exactly
+FIVE**. The first is fixed:
+
+> **«می‌خواهی پوستر برخلاف الگوریتم‌ها و انتخاب‌های معمول طراحی شود؟»**
+> ۱. بله، کاملاً متفاوت و جسورانه.  ۲. نه، طراحی استاندارد و متناسب با موضوع.  ۳. ترکیبی، متفاوت ولی همچنان حرفه‌ای و کاربردی.
+
+This answer sets the AntiAlgorithm mode (FULL / OFF / BALANCED — see
+`agent/skills/antialgorithm/SKILL.md`). Then ask **FOUR dynamically chosen
+questions** that would most improve THIS design (audience, main message,
+intended reaction, content requirements, brand identity, visual references,
+mood, imagery, print/digital, dimensions, logo, restrictions). Rules:
+never ask what the request already answers; never reuse a generic set for
+every project; never ask a second questionnaire; if the user does not request
+questions, do not force this flow. After the answers: build the brief →
+direction → copy → assets → fonts → artwork → compose → render → screenshot →
+improve.
+
+## Design output & structure
+
+Per design, save under `agent-output/<design-name>/`: original source, render
+config, full-size screenshot, reduced preview, QA report, visual critique, and
+the final corrected source.
 
 ## Fonts
 

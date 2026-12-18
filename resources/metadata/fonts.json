@@ -1,0 +1,5194 @@
+{
+ "count": 83,
+ "families": [
+  {
+   "id": "vazirmatn",
+   "name": "Vazirmatn",
+   "fa": "وزیرمتن",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/vazirmatn/Vazirmatn-Thin.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/vazirmatn/Vazirmatn-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/vazirmatn/Vazirmatn-Light.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/vazirmatn/Vazirmatn-Regular.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/vazirmatn/Vazirmatn-Medium.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/vazirmatn/Vazirmatn-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/vazirmatn/Vazirmatn-Bold.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/vazirmatn/Vazirmatn-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/vazirmatn/Vazirmatn-Black.ttf",
+     "url": "/resources/fonts/open/sans/vazirmatn/Vazirmatn-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "aradvf",
+   "name": "AradFDVF",
+   "fa": "آراد",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/aradvf/AradFDVF.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFDVF.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": [
+      "wght",
+      "DSTY"
+     ]
+    },
+    {
+     "file": "sans/aradvf/AradFD-Black.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-BlackDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-BlackDots2.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-BlackDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-BlackDots3.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-Bold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-BoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-BoldDots2.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-BoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-BoldDots3.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraBlack.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraBlack.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraBlackDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraBlackDots2.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraBlackDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraBlackDots3.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraBoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraBoldDots2.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraBoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraBoldDots3.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraLightDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraLightDots2.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ExtraLightDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ExtraLightDots3.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-Light.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-LightDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-LightDots2.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-LightDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-LightDots3.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-Medium.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-MediumDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-MediumDots2.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-MediumDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-MediumDots3.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-Regular.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-RegularDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-RegularDots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-RegularDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-RegularDots3.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-SemiBoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-SemiBoldDots2.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-SemiBoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-SemiBoldDots3.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-Thin.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ThinDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ThinDots2.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradFD-ThinDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradFD-ThinDots3.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradVF.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradVF.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": [
+      "wght",
+      "DSTY"
+     ]
+    },
+    {
+     "file": "sans/aradvf/Arad-Black.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-BlackDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-BlackDots2.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-BlackDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-BlackDots3.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-Bold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-BoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-BoldDots2.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-BoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-BoldDots3.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraBlack.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraBlack.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraBlackDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraBlackDots2.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraBlackDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraBlackDots3.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraBoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraBoldDots2.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraBoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraBoldDots3.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraLightDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraLightDots2.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ExtraLightDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ExtraLightDots3.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-Light.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-LightDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-LightDots2.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-LightDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-LightDots3.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-Medium.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-MediumDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-MediumDots2.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-MediumDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-MediumDots3.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-Regular.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-RegularDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-RegularDots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-RegularDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-RegularDots3.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-SemiBoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-SemiBoldDots2.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-SemiBoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-SemiBoldDots3.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-Thin.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ThinDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ThinDots2.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/Arad-ThinDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/Arad-ThinDots3.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNLVF.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNLVF.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": [
+      "wght",
+      "DSTY"
+     ]
+    },
+    {
+     "file": "sans/aradvf/AradNL-Black.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-BlackDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-BlackDots2.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-BlackDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-BlackDots3.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-Bold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-BoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-BoldDots2.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-BoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-BoldDots3.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraBlack.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraBlack.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraBlackDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraBlackDots2.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraBlackDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraBlackDots3.ttf",
+     "weight": 1000,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraBoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraBoldDots2.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraBoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraBoldDots3.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraLightDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraLightDots2.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ExtraLightDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ExtraLightDots3.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-Light.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-LightDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-LightDots2.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-LightDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-LightDots3.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-Medium.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-MediumDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-MediumDots2.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-MediumDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-MediumDots3.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-Regular.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-RegularDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-RegularDots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-RegularDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-RegularDots3.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-SemiBoldDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-SemiBoldDots2.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-SemiBoldDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-SemiBoldDots3.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-Thin.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ThinDots2.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ThinDots2.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aradvf/AradNL-ThinDots3.ttf",
+     "url": "/resources/fonts/open/sans/aradvf/AradNL-ThinDots3.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "aq-normal-sans",
+   "name": "AQ Normal Sans",
+   "fa": "نرمال سنس",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-Black.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-Bold.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-Light.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-Medium.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-Regular.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-Thin.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/aq-normal-sans/AQNormalSans-VF.ttf",
+     "url": "/resources/fonts/open/sans/aq-normal-sans/AQNormalSans-VF.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samim",
+   "name": "Samim FD-WOL",
+   "fa": "صمیم",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/samim/Samim-Bold-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-Bold-FD-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-FD-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-Medium-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-Medium-FD-WOL.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-Bold-FD.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-Bold-FD.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-FD.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-FD.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-Medium-FD.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-Medium-FD.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-Bold.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-Medium.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-Bold-WOL.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-Bold-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-Medium-WOL.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-Medium-WOL.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/samim/Samim-WOL.ttf",
+     "url": "/resources/fonts/open/sans/samim/Samim-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "shabnam",
+   "name": "Shabnam FD-WOL",
+   "fa": "شبنم",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/shabnam/Shabnam-Bold-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Bold-FD-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-FD-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Light-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Light-FD-WOL.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Medium-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Medium-FD-WOL.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Thin-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Thin-FD-WOL.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Bold-FD.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Bold-FD.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-FD.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-FD.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Light-FD.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Light-FD.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Medium-FD.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Medium-FD.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Thin-FD.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Thin-FD.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Bold.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Light.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Medium.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Thin.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Bold-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Bold-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Light-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Light-WOL.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Medium-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Medium-WOL.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-Thin-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-Thin-WOL.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shabnam/Shabnam-WOL.ttf",
+     "url": "/resources/fonts/open/sans/shabnam/Shabnam-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "estedad",
+   "name": "Estedad",
+   "fa": "استعداد",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/estedad/Estedad-Thin.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/estedad/Estedad-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/estedad/Estedad-Light.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/estedad/Estedad-Regular.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/estedad/Estedad-Medium.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/estedad/Estedad-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/estedad/Estedad-Bold.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/estedad/Estedad-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/estedad/Estedad-Black.ttf",
+     "url": "/resources/fonts/open/sans/estedad/Estedad-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "kuhmard",
+   "name": "Kuhmard",
+   "fa": "کوهمرد",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/kuhmard/Kuhmard-Bold.otf",
+     "url": "/resources/fonts/open/sans/kuhmard/Kuhmard-Bold.otf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "dastkhat",
+   "name": "Dastkhat NoEn",
+   "fa": "دست‌خط",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/dastkhat/DastkhatNoEn[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum[wght].ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarNoEn-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarNoEn-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondNoEn-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondNoEn-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatNoEn-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatNoEn-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamond-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamond-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/Dastkhat-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/Dastkhat-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBar-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBar-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-Medium.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-Regular.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-Light.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-Black.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatBarFaNum-Thin.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatBarFaNum-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatDiamondFaNum-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatDiamondFaNum-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/dastkhat/DastkhatFaNum-Bold.ttf",
+     "url": "/resources/fonts/open/sans/dastkhat/DastkhatFaNum-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "sepehr",
+   "name": "Sepehr",
+   "fa": "سپهر",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/sepehr/Sepehr-Bold.otf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Bold.otf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Bold.ttf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Light.otf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Light.otf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Light.ttf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Medium.otf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Medium.otf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Medium.ttf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Regular.otf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Regular.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Regular.ttf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Thin.otf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Thin.otf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sepehr/Sepehr-Thin.ttf",
+     "url": "/resources/fonts/open/sans/sepehr/Sepehr-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "sahel",
+   "name": "Sahel FD-WOL",
+   "fa": "ساحل",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/sahel/Sahel-Black-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Black-FD-WOL.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Bold-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Bold-FD-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-FD-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Light-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Light-FD-WOL.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-SemiBold-FD-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-SemiBold-FD-WOL.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Black-FD.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Black-FD.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Bold-FD.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Bold-FD.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-FD.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-FD.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Light-FD.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Light-FD.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-SemiBold-FD.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-SemiBold-FD.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Black.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Bold.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Light.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-VF.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-VF.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/sahel/Sahel.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Black-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Black-WOL.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Bold-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Bold-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-Light-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-Light-WOL.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-SemiBold-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-SemiBold-WOL.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/sahel/Sahel-WOL.ttf",
+     "url": "/resources/fonts/open/sans/sahel/Sahel-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xm-yekan",
+   "name": "XM Yekan",
+   "fa": "XM یکان",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "sans/xm-yekan/XM Yekan.ttf",
+     "url": "/resources/fonts/open/sans/xm-yekan/XM Yekan.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/xm-yekan/XM YekanBd.ttf",
+     "url": "/resources/fonts/open/sans/xm-yekan/XM YekanBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/xm-yekan/XM YekanBdIt.ttf",
+     "url": "/resources/fonts/open/sans/xm-yekan/XM YekanBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "sans/xm-yekan/XM YekanIt.ttf",
+     "url": "/resources/fonts/open/sans/xm-yekan/XM YekanIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ganjnamehsans",
+   "name": "GanjNamehSans",
+   "fa": "گنجنامه",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/ganjnamehsans/GanjNamehSans-Regular.otf",
+     "url": "/resources/fonts/open/sans/ganjnamehsans/GanjNamehSans-Regular.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/ganjnamehsans/GanjNamehSans-Regular.ttf",
+     "url": "/resources/fonts/open/sans/ganjnamehsans/GanjNamehSans-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "behdad",
+   "name": "Behdad",
+   "fa": "بهداد",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/behdad/Behdad-Regular.otf",
+     "url": "/resources/fonts/open/sans/behdad/Behdad-Regular.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/behdad/Behdad-Regular.ttf",
+     "url": "/resources/fonts/open/sans/behdad/Behdad-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "shahab",
+   "name": "Shahab",
+   "fa": "شهاب",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/shahab/Shahab-Regular.otf",
+     "url": "/resources/fonts/open/sans/shahab/Shahab-Regular.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/shahab/Shahab-Regular.ttf",
+     "url": "/resources/fonts/open/sans/shahab/Shahab-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "lemonada",
+   "name": "Lemonada",
+   "fa": "لمونادا",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/lemonada/Lemonada-Light.ttf",
+     "url": "/resources/fonts/open/sans/lemonada/Lemonada-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/lemonada/Lemonada-Regular.ttf",
+     "url": "/resources/fonts/open/sans/lemonada/Lemonada-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/lemonada/Lemonada-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/lemonada/Lemonada-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/lemonada/Lemonada-Bold.ttf",
+     "url": "/resources/fonts/open/sans/lemonada/Lemonada-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/lemonada/Lemonada-Medium.ttf",
+     "url": "/resources/fonts/open/sans/lemonada/Lemonada-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/lemonada/Lemonada-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/sans/lemonada/Lemonada-VariableFont_wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alan-sans",
+   "name": "Alan Sans",
+   "fa": "الن سنس",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/alan-sans/AlanSans-Light.ttf",
+     "url": "/resources/fonts/open/sans/alan-sans/AlanSans-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alan-sans/AlanSans-Medium.ttf",
+     "url": "/resources/fonts/open/sans/alan-sans/AlanSans-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alan-sans/AlanSans-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/alan-sans/AlanSans-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alan-sans/AlanSans-Regular.ttf",
+     "url": "/resources/fonts/open/sans/alan-sans/AlanSans-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alan-sans/AlanSans-Bold.ttf",
+     "url": "/resources/fonts/open/sans/alan-sans/AlanSans-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alan-sans/AlanSans-Black.ttf",
+     "url": "/resources/fonts/open/sans/alan-sans/AlanSans-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alan-sans/AlanSans-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/alan-sans/AlanSans-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alan-sans/AlanSans-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/sans/alan-sans/AlanSans-VariableFont_wght.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "almarai",
+   "name": "Almarai",
+   "fa": "المراعی",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/almarai/Almarai-Light.ttf",
+     "url": "/resources/fonts/open/sans/almarai/Almarai-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/almarai/Almarai-Regular.ttf",
+     "url": "/resources/fonts/open/sans/almarai/Almarai-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/almarai/Almarai-Bold.ttf",
+     "url": "/resources/fonts/open/sans/almarai/Almarai-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/almarai/Almarai-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/almarai/Almarai-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "changa",
+   "name": "Changa",
+   "fa": "چنگا",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/changa/Changa-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/changa/Changa-ExtraLight.ttf",
+     "weight": 250,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/changa/Changa-Light.ttf",
+     "url": "/resources/fonts/open/sans/changa/Changa-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/changa/Changa-Regular.ttf",
+     "url": "/resources/fonts/open/sans/changa/Changa-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/changa/Changa-Medium.ttf",
+     "url": "/resources/fonts/open/sans/changa/Changa-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/changa/Changa-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/changa/Changa-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/changa/Changa-Bold.ttf",
+     "url": "/resources/fonts/open/sans/changa/Changa-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/changa/Changa-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/changa/Changa-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/changa/Changa-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/sans/changa/Changa-VariableFont_wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "el-messiri",
+   "name": "El Messiri",
+   "fa": "المسیری",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/el-messiri/ElMessiri-Regular.ttf",
+     "url": "/resources/fonts/open/sans/el-messiri/ElMessiri-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/el-messiri/ElMessiri-Medium.ttf",
+     "url": "/resources/fonts/open/sans/el-messiri/ElMessiri-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/el-messiri/ElMessiri-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/el-messiri/ElMessiri-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/el-messiri/ElMessiri-Bold.ttf",
+     "url": "/resources/fonts/open/sans/el-messiri/ElMessiri-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/el-messiri/ElMessiri-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/sans/el-messiri/ElMessiri-VariableFont_wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harmattan",
+   "name": "Harmattan",
+   "fa": "هارماتان",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/harmattan/Harmattan-Regular.ttf",
+     "url": "/resources/fonts/open/sans/harmattan/Harmattan-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/harmattan/Harmattan-Medium.ttf",
+     "url": "/resources/fonts/open/sans/harmattan/Harmattan-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/harmattan/Harmattan-Bold.ttf",
+     "url": "/resources/fonts/open/sans/harmattan/Harmattan-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/harmattan/Harmattan-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/harmattan/Harmattan-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "alexandria",
+   "name": "Alexandria",
+   "fa": "اسکندریه",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/alexandria/Alexandria-Thin.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-Thin.ttf",
+     "weight": 250,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-ExtraLight.ttf",
+     "weight": 250,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-Light.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-Regular.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-Medium.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-Bold.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-Black.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/alexandria/Alexandria-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/sans/alexandria/Alexandria-VariableFont_wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cairo",
+   "name": "Cairo",
+   "fa": "قاهره",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/cairo/Cairo-ExtraLight.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-ExtraLight.ttf",
+     "weight": 250,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/cairo/Cairo-Light.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/cairo/Cairo-Regular.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/cairo/Cairo-Medium.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/cairo/Cairo-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/cairo/Cairo-Bold.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/cairo/Cairo-ExtraBold.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/cairo/Cairo-Black.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/cairo/Cairo-VariableFont_slnt,wght.ttf",
+     "url": "/resources/fonts/open/sans/cairo/Cairo-VariableFont_slnt,wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght",
+      "slnt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reem-kufi",
+   "name": "Reem Kufi",
+   "fa": "ریم کوفی",
+   "category": "sans",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "sans/reem-kufi/ReemKufi-Regular.ttf",
+     "url": "/resources/fonts/open/sans/reem-kufi/ReemKufi-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/reem-kufi/ReemKufi-SemiBold.ttf",
+     "url": "/resources/fonts/open/sans/reem-kufi/ReemKufi-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/reem-kufi/ReemKufi-Medium.ttf",
+     "url": "/resources/fonts/open/sans/reem-kufi/ReemKufi-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "sans/reem-kufi/ReemKufi-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/sans/reem-kufi/ReemKufi-VariableFont_wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "sans/reem-kufi/ReemKufi-Bold.ttf",
+     "url": "/resources/fonts/open/sans/reem-kufi/ReemKufi-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "vira",
+   "name": "vira",
+   "fa": "ویرا",
+   "category": "monospace",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "monospace/vira/vira.ttf",
+     "url": "/resources/fonts/open/monospace/vira/vira.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "zira-code",
+   "name": "Zira Code",
+   "fa": "زیراکد",
+   "category": "monospace",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "monospace/zira-code/ZiraCode.ttf",
+     "url": "/resources/fonts/open/monospace/zira-code/ZiraCode.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "amiri",
+   "name": "Amiri Quran",
+   "fa": "امیری",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/amiri/Amiri-Regular.ttf",
+     "url": "/resources/fonts/open/serif/amiri/Amiri-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/amiri/Amiri-Bold.ttf",
+     "url": "/resources/fonts/open/serif/amiri/Amiri-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/amiri/Amiri-Italic.ttf",
+     "url": "/resources/fonts/open/serif/amiri/Amiri-Italic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/amiri/Amiri-BoldItalic.ttf",
+     "url": "/resources/fonts/open/serif/amiri/Amiri-BoldItalic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "parastoo",
+   "name": "Parastoo Print",
+   "fa": "پرستو",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/parastoo/Parastoo-Print.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Print.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Print-Bold.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Print-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Print-Bold-FD.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Print-Bold-FD.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Print-FD.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Print-FD.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Print-Bold-FD-WOL.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Print-Bold-FD-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Print-FD-WOL.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Print-FD-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Print-Bold-WOL.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Print-Bold-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Print-WOL.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Print-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Bold.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Bold-FD.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Bold-FD.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-FD.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-FD.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Bold-FD-WOL.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Bold-FD-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-FD-WOL.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-FD-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-Bold-WOL.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-Bold-WOL.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/parastoo/Parastoo-WOL.ttf",
+     "url": "/resources/fonts/open/serif/parastoo/Parastoo-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "gandom",
+   "name": "Gandom WOL",
+   "fa": "گندم",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/gandom/Gandom-WOL.ttf",
+     "url": "/resources/fonts/open/serif/gandom/Gandom-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/gandom/Gandom-FD.ttf",
+     "url": "/resources/fonts/open/serif/gandom/Gandom-FD.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/gandom/Gandom.ttf",
+     "url": "/resources/fonts/open/serif/gandom/Gandom.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/gandom/Gandom-FD-WOL.ttf",
+     "url": "/resources/fonts/open/serif/gandom/Gandom-FD-WOL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mirza",
+   "name": "Mirza",
+   "fa": "میرزا",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/mirza/Mirza-Regular.ttf",
+     "url": "/resources/fonts/open/serif/mirza/Mirza-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/mirza/Mirza-Medium.ttf",
+     "url": "/resources/fonts/open/serif/mirza/Mirza-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/mirza/Mirza-SemiBold.ttf",
+     "url": "/resources/fonts/open/serif/mirza/Mirza-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/mirza/Mirza-Bold.ttf",
+     "url": "/resources/fonts/open/serif/mirza/Mirza-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "katibeh",
+   "name": "Katibeh",
+   "fa": "کتیبه",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/katibeh/Katibeh-Regular.ttf",
+     "url": "/resources/fonts/open/display/katibeh/Katibeh-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "nika",
+   "name": "Nika",
+   "fa": "نیکا",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/nika/Nika-Regular.otf",
+     "url": "/resources/fonts/open/serif/nika/Nika-Regular.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/nika/Nika-Regular.ttf",
+     "url": "/resources/fonts/open/serif/nika/Nika-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "farbod",
+   "name": "Farbod",
+   "fa": "فربد",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/farbod/Farbod-Regular.otf",
+     "url": "/resources/fonts/open/serif/farbod/Farbod-Regular.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/farbod/Farbod-Regular.ttf",
+     "url": "/resources/fonts/open/serif/farbod/Farbod-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "freefarsi",
+   "name": "FreeFarsi",
+   "fa": "فری‌فارسی",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "Apache-2.0",
+   "files": [
+    {
+     "file": "serif/freefarsi/FreeFarsi-BoldItalic.ttf",
+     "url": "/resources/fonts/open/serif/freefarsi/FreeFarsi-BoldItalic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/freefarsi/FreeFarsi-Bold.ttf",
+     "url": "/resources/fonts/open/serif/freefarsi/FreeFarsi-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/freefarsi/FreeFarsi-Italic.ttf",
+     "url": "/resources/fonts/open/serif/freefarsi/FreeFarsi-Italic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/freefarsi/FreeFarsi-Mono.ttf",
+     "url": "/resources/fonts/open/serif/freefarsi/FreeFarsi-Mono.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/freefarsi/FreeFarsi.ttf",
+     "url": "/resources/fonts/open/serif/freefarsi/FreeFarsi.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "pfont",
+   "name": "Pfont",
+   "fa": "قلم آزاد",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/pfont/Pfont-Bold.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Bold.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-BoldItalic.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-BoldItalic.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Italic.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Italic.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Light.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Light.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-LightItalic.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-LightItalic.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Regular.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Regular.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Bold.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Bold.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-BoldItalic.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-BoldItalic.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Italic.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Italic.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Light.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Light.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-LightItalic.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-LightItalic.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Regular.otf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Regular.otf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Bold.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Bold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-BoldItalic.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-BoldItalic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Italic.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Italic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Light.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Light.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-LightItalic.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-LightItalic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Regular.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Bold.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Bold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-BoldItalic.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-BoldItalic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Italic.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Italic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Light.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Light.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-LightItalic.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-LightItalic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/pfont/Pfont-Regular.ttf",
+     "url": "/resources/fonts/open/serif/pfont/Pfont-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "nazli",
+   "name": "Nazli",
+   "fa": "نازلی",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "serif/nazli/nazli.ttf",
+     "url": "/resources/fonts/open/serif/nazli/nazli.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/nazli/nazlib.ttf",
+     "url": "/resources/fonts/open/serif/nazli/nazlib.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "lateef",
+   "name": "Lateef",
+   "fa": "لطیف",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/lateef/Lateef-Bold.ttf",
+     "url": "/resources/fonts/open/serif/lateef/Lateef-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/lateef/Lateef-ExtraBold.ttf",
+     "url": "/resources/fonts/open/serif/lateef/Lateef-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/lateef/Lateef-ExtraLight.ttf",
+     "url": "/resources/fonts/open/serif/lateef/Lateef-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/lateef/Lateef-Regular.ttf",
+     "url": "/resources/fonts/open/serif/lateef/Lateef-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/lateef/Lateef-Light.ttf",
+     "url": "/resources/fonts/open/serif/lateef/Lateef-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/lateef/Lateef-Medium.ttf",
+     "url": "/resources/fonts/open/serif/lateef/Lateef-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/lateef/Lateef-SemiBold.ttf",
+     "url": "/resources/fonts/open/serif/lateef/Lateef-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "aref-ruqaa",
+   "name": "Aref Ruqaa",
+   "fa": "عارف رقعه",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/aref-ruqaa/ArefRuqaa-Regular.ttf",
+     "url": "/resources/fonts/open/serif/aref-ruqaa/ArefRuqaa-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/aref-ruqaa/ArefRuqaa-Bold.ttf",
+     "url": "/resources/fonts/open/serif/aref-ruqaa/ArefRuqaa-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "scheherazade-new",
+   "name": "Scheherazade New",
+   "fa": "شهرزاد نیو",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/scheherazade-new/ScheherazadeNew-Medium.ttf",
+     "url": "/resources/fonts/open/serif/scheherazade-new/ScheherazadeNew-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/scheherazade-new/ScheherazadeNew-Bold.ttf",
+     "url": "/resources/fonts/open/serif/scheherazade-new/ScheherazadeNew-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/scheherazade-new/ScheherazadeNew-Regular.ttf",
+     "url": "/resources/fonts/open/serif/scheherazade-new/ScheherazadeNew-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/scheherazade-new/ScheherazadeNew-SemiBold.ttf",
+     "url": "/resources/fonts/open/serif/scheherazade-new/ScheherazadeNew-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "markazi-text",
+   "name": "Markazi Text",
+   "fa": "مرکزی تکست",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/markazi-text/MarkaziText-Regular.ttf",
+     "url": "/resources/fonts/open/serif/markazi-text/MarkaziText-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/markazi-text/MarkaziText-SemiBold.ttf",
+     "url": "/resources/fonts/open/serif/markazi-text/MarkaziText-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/markazi-text/MarkaziText-Medium.ttf",
+     "url": "/resources/fonts/open/serif/markazi-text/MarkaziText-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/markazi-text/MarkaziText-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/serif/markazi-text/MarkaziText-VariableFont_wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "serif/markazi-text/MarkaziText-Bold.ttf",
+     "url": "/resources/fonts/open/serif/markazi-text/MarkaziText-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-yas",
+   "name": "XB Yas",
+   "fa": "XB یاس",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "serif/xb-yas/XB Yas.ttf",
+     "url": "/resources/fonts/open/serif/xb-yas/XB Yas.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-yas/XB YasBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-yas/XB YasBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-yas/XB YasBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-yas/XB YasBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-yas/XB YasIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-yas/XB YasIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-riyaz",
+   "name": "XB Riyaz",
+   "fa": "XB ریاض",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "serif/xb-riyaz/XB Riyaz.ttf",
+     "url": "/resources/fonts/open/serif/xb-riyaz/XB Riyaz.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-riyaz/XB RiyazBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-riyaz/XB RiyazBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-riyaz/XB RiyazBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-riyaz/XB RiyazBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-riyaz/XB RiyazIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-riyaz/XB RiyazIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-zar",
+   "name": "XB Zar",
+   "fa": "XB زر",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/xb-zar/XB ZarOblique.ttf",
+     "url": "/resources/fonts/open/serif/xb-zar/XB ZarOblique.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-zar/XB ZarObliqueBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-zar/XB ZarObliqueBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-zar/XB Zar.ttf",
+     "url": "/resources/fonts/open/serif/xb-zar/XB Zar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-zar/XB ZarBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-zar/XB ZarBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-zar/XB ZarBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-zar/XB ZarBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-zar/XB ZarIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-zar/XB ZarIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-shafigh",
+   "name": "XB Shafigh",
+   "fa": "XB شفیق",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "serif/xb-shafigh/XB Shafigh.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh/XB Shafigh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh/XB ShafighBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh/XB ShafighBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh/XB ShafighBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh/XB ShafighBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh/XB ShafighIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh/XB ShafighIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-shafigh-kurd",
+   "name": "XB Shafigh Kurd",
+   "fa": "XB شفیق کرد",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "serif/xb-shafigh-kurd/XB Shafigh Kurd.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh-kurd/XB Shafigh Kurd.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh-kurd/XB Shafigh KurdBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh-kurd/XB Shafigh KurdBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh-kurd/XB Shafigh KurdBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh-kurd/XB Shafigh KurdBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh-kurd/XB Shafigh KurdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh-kurd/XB Shafigh KurdIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-shafigh-uzbek",
+   "name": "XB Shafigh Uzbek",
+   "fa": "XB شفیق ازبک",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "serif/xb-shafigh-uzbek/XB Shafigh Uzbek.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh-uzbek/XB Shafigh Uzbek.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh-uzbek/XB Shafigh UzbekBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh-uzbek/XB Shafigh UzbekBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh-uzbek/XB Shafigh UzbekBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh-uzbek/XB Shafigh UzbekBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-shafigh-uzbek/XB Shafigh UzbekIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-shafigh-uzbek/XB Shafigh UzbekIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xm-traffic",
+   "name": "XM Traffic",
+   "fa": "XM ترافیک",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/xm-traffic/XM Traffic.ttf",
+     "url": "/resources/fonts/open/serif/xm-traffic/XM Traffic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xm-traffic/XM TrafficBd.ttf",
+     "url": "/resources/fonts/open/serif/xm-traffic/XM TrafficBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xm-traffic/XM TrafficBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xm-traffic/XM TrafficBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xm-traffic/XM TrafficIt.ttf",
+     "url": "/resources/fonts/open/serif/xm-traffic/XM TrafficIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-kayhan",
+   "name": "XB Kayhan",
+   "fa": "XB کیهان",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/xb-kayhan/XB Kayhan.ttf",
+     "url": "/resources/fonts/open/serif/xb-kayhan/XB Kayhan.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-kayhan/XB KayhanBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-kayhan/XB KayhanBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-kayhan/XB KayhanBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-kayhan/XB KayhanBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-kayhan/XB KayhanIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-kayhan/XB KayhanIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-kayhan/XB KayhanNavaar.ttf",
+     "url": "/resources/fonts/open/serif/xb-kayhan/XB KayhanNavaar.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-kayhan/XB KayhanPook.ttf",
+     "url": "/resources/fonts/open/serif/xb-kayhan/XB KayhanPook.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-kayhan/XB KayhanSayeh.ttf",
+     "url": "/resources/fonts/open/serif/xb-kayhan/XB KayhanSayeh.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-niloofar",
+   "name": "XB Niloofar",
+   "fa": "XB نیلوفر",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/xb-niloofar/XB Niloofar.ttf",
+     "url": "/resources/fonts/open/serif/xb-niloofar/XB Niloofar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-niloofar/XB NiloofarBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-niloofar/XB NiloofarBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-niloofar/XB NiloofarBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-niloofar/XB NiloofarBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-niloofar/XB NiloofarIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-niloofar/XB NiloofarIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-sols",
+   "name": "XB Sols",
+   "fa": "XB سولس",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "serif/xb-sols/XB Sols.ttf",
+     "url": "/resources/fonts/open/serif/xb-sols/XB Sols.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-sols/XB SolsBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-sols/XB SolsBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-sols/XB SolsBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-sols/XB SolsBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-sols/XB SolsIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-sols/XB SolsIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-yagut",
+   "name": "XB Yagut",
+   "fa": "XB یاقوت",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "serif/xb-yagut/XB Yagut.ttf",
+     "url": "/resources/fonts/open/serif/xb-yagut/XB Yagut.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-yagut/XB YagutBd.ttf",
+     "url": "/resources/fonts/open/serif/xb-yagut/XB YagutBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-yagut/XB YagutBdIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-yagut/XB YagutBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "serif/xb-yagut/XB YagutIt.ttf",
+     "url": "/resources/fonts/open/serif/xb-yagut/XB YagutIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "noon",
+   "name": "Noon",
+   "fa": "نون",
+   "category": "serif",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "serif/noon/Noon-Regular.ttf",
+     "url": "/resources/fonts/open/serif/noon/Noon-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mikhak",
+   "name": "Mikhak",
+   "fa": "میخک",
+   "category": "handwritten",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "handwritten/mikhak/Mikhak-Thin.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-Thin.ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/mikhak/Mikhak-ExtraLight.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-ExtraLight.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/mikhak/Mikhak-Light.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/mikhak/Mikhak-Regular.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/mikhak/Mikhak-Medium.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/mikhak/Mikhak-SemiBold.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/mikhak/Mikhak-Bold.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/mikhak/Mikhak-ExtraBold.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/mikhak/Mikhak-Black.ttf",
+     "url": "/resources/fonts/open/handwritten/mikhak/Mikhak-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xp-paatch",
+   "name": "XP Paatch",
+   "fa": "XP پاچ",
+   "category": "handwritten",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "handwritten/xp-paatch/XP Paatch.ttf",
+     "url": "/resources/fonts/open/handwritten/xp-paatch/XP Paatch.ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/xp-paatch/XP PaatchBd.ttf",
+     "url": "/resources/fonts/open/handwritten/xp-paatch/XP PaatchBd.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "handwritten/xp-paatch/XP PaatchBdIt.ttf",
+     "url": "/resources/fonts/open/handwritten/xp-paatch/XP PaatchBdIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "handwritten/xp-paatch/XP PaatchIt.ttf",
+     "url": "/resources/fonts/open/handwritten/xp-paatch/XP PaatchIt.ttf",
+     "weight": 200,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "rooyinfree",
+   "name": "RooyinFree",
+   "fa": "رویین",
+   "category": "pixel",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "pixel/rooyinfree/RooyinFree-Bold.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFree-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFree-Regular.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFree-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFree-RegularDots2.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFree-RegularDots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFreeFaNum-Bold.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFreeFaNum-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFreeFaNum-Regular.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFreeFaNum-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFreeFaNum-RegularDots2.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFreeFaNum-RegularDots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFree-Bold.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFree-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFree-Regular.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFree-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFree-RegularDots2.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFree-RegularDots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFreeNonEn-Bold.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFreeNonEn-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFreeNonEn-Regular.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFreeNonEn-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/rooyinfree/RooyinFreeNonEn-RegularDots2.ttf",
+     "url": "/resources/fonts/open/pixel/rooyinfree/RooyinFreeNonEn-RegularDots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "sorena",
+   "name": "Sorena-FD",
+   "fa": "سورنا",
+   "category": "pixel",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "pixel/sorena/SorenaFD-Normal.ttf",
+     "url": "/resources/fonts/open/pixel/sorena/SorenaFD-Normal.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/sorena/SorenaFD-Pixel.ttf",
+     "url": "/resources/fonts/open/pixel/sorena/SorenaFD-Pixel.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/sorena/Sorena-Normal.ttf",
+     "url": "/resources/fonts/open/pixel/sorena/Sorena-Normal.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/sorena/Sorena-Pixel.ttf",
+     "url": "/resources/fonts/open/pixel/sorena/Sorena-Pixel.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "handjet",
+   "name": "Handjet",
+   "fa": "هندجت",
+   "category": "pixel",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "pixel/handjet/Handjet-Regular.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/handjet/Handjet-Thin.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-Thin.ttf",
+     "weight": 250,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/handjet/Handjet-Light.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/handjet/Handjet-ExtraLight.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-ExtraLight.ttf",
+     "weight": 250,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/handjet/Handjet-Medium.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/handjet/Handjet-Bold.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/handjet/Handjet-Black.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-Black.ttf",
+     "weight": 900,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/handjet/Handjet-ExtraBold.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "pixel/handjet/Handjet-VariableFont_ELGR,ELSH,wght.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-VariableFont_ELGR,ELSH,wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght",
+      "ELGR",
+      "ELSH"
+     ]
+    },
+    {
+     "file": "pixel/handjet/Handjet-SemiBold.ttf",
+     "url": "/resources/fonts/open/pixel/handjet/Handjet-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ario",
+   "name": "ArioFaNum",
+   "fa": "آریو",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/ario/ArioFaNum-Dots1.ttf",
+     "url": "/resources/fonts/open/display/ario/ArioFaNum-Dots1.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/ArioFaNum-Dots2.ttf",
+     "url": "/resources/fonts/open/display/ario/ArioFaNum-Dots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/ArioFaNum-Dots3.ttf",
+     "url": "/resources/fonts/open/display/ario/ArioFaNum-Dots3.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/ArioFaNum-Dots4.ttf",
+     "url": "/resources/fonts/open/display/ario/ArioFaNum-Dots4.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/Ario-Dots1.ttf",
+     "url": "/resources/fonts/open/display/ario/Ario-Dots1.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/Ario-Dots2.ttf",
+     "url": "/resources/fonts/open/display/ario/Ario-Dots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/Ario-Dots3.ttf",
+     "url": "/resources/fonts/open/display/ario/Ario-Dots3.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/Ario-Dots4.ttf",
+     "url": "/resources/fonts/open/display/ario/Ario-Dots4.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/ArioNonEn-Dots1.ttf",
+     "url": "/resources/fonts/open/display/ario/ArioNonEn-Dots1.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/ArioNonEn-Dots2.ttf",
+     "url": "/resources/fonts/open/display/ario/ArioNonEn-Dots2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/ArioNonEn-Dots3.ttf",
+     "url": "/resources/fonts/open/display/ario/ArioNonEn-Dots3.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ario/ArioNonEn-Dots4.ttf",
+     "url": "/resources/fonts/open/display/ario/ArioNonEn-Dots4.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "lalezar",
+   "name": "Lalezar",
+   "fa": "لاله‌زار",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/lalezar/Lalezar-Regular.ttf",
+     "url": "/resources/fonts/open/display/lalezar/Lalezar-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "jomhuria",
+   "name": "Jomhuria",
+   "fa": "جمهوریا",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/jomhuria/Jomhuria-Regular.ttf",
+     "url": "/resources/fonts/open/display/jomhuria/Jomhuria-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xb-titre",
+   "name": "XB Titre Shadow",
+   "fa": "XB تیتر",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "display/xb-titre/XB Titre Shadow.ttf",
+     "url": "/resources/fonts/open/display/xb-titre/XB Titre Shadow.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/xb-titre/XB Titre ShadowIt.ttf",
+     "url": "/resources/fonts/open/display/xb-titre/XB Titre ShadowIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/xb-titre/XB Titre.ttf",
+     "url": "/resources/fonts/open/display/xb-titre/XB Titre.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/xb-titre/XB TitreIt.ttf",
+     "url": "/resources/fonts/open/display/xb-titre/XB TitreIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "badeen-display",
+   "name": "Badeen Display",
+   "fa": "بدین دیسپلی",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/badeen-display/BadeenDisplay-Regular.ttf",
+     "url": "/resources/fonts/open/display/badeen-display/BadeenDisplay-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "blaka",
+   "name": "Blaka",
+   "fa": "بلاکا",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/blaka/Blaka-Regular.ttf",
+     "url": "/resources/fonts/open/display/blaka/Blaka-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "marhey",
+   "name": "Marhey",
+   "fa": "مرحی",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/marhey/Marhey-Light.ttf",
+     "url": "/resources/fonts/open/display/marhey/Marhey-Light.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/marhey/Marhey-Regular.ttf",
+     "url": "/resources/fonts/open/display/marhey/Marhey-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/marhey/Marhey-Medium.ttf",
+     "url": "/resources/fonts/open/display/marhey/Marhey-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/marhey/Marhey-SemiBold.ttf",
+     "url": "/resources/fonts/open/display/marhey/Marhey-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/marhey/Marhey-Bold.ttf",
+     "url": "/resources/fonts/open/display/marhey/Marhey-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/marhey/Marhey-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/display/marhey/Marhey-VariableFont_wght.ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oi",
+   "name": "Oi",
+   "fa": "اوی",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/oi/Oi-Regular.ttf",
+     "url": "/resources/fonts/open/display/oi/Oi-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "rakkas",
+   "name": "Rakkas",
+   "fa": "رکاس",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/rakkas/Rakkas-Regular.ttf",
+     "url": "/resources/fonts/open/display/rakkas/Rakkas-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "irannastaliq",
+   "name": "IranNastaliq-Web",
+   "fa": "ایران نستعلیق",
+   "category": "calligraphic",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "calligraphic/irannastaliq/IranNastaliq-Web.ttf",
+     "url": "/resources/fonts/open/calligraphic/irannastaliq/IranNastaliq-Web.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "calligraphic/irannastaliq/IranNastaliq.ttf",
+     "url": "/resources/fonts/open/calligraphic/irannastaliq/IranNastaliq.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "gulzar",
+   "name": "Gulzar",
+   "fa": "گلزار",
+   "category": "calligraphic",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "calligraphic/gulzar/Gulzar-Regular.ttf",
+     "url": "/resources/fonts/open/calligraphic/gulzar/Gulzar-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "noto-nastaliq-urdu",
+   "name": "Noto Nastaliq Urdu",
+   "fa": "نوتو نستعلیق اردو",
+   "category": "calligraphic",
+   "persian": true,
+   "latin": false,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-Regular.ttf",
+     "url": "/resources/fonts/open/calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-SemiBold.ttf",
+     "url": "/resources/fonts/open/calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-Bold.ttf",
+     "url": "/resources/fonts/open/calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-VariableFont_wght.ttf",
+     "url": "/resources/fonts/open/calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-VariableFont_wght.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-Medium.ttf",
+     "url": "/resources/fonts/open/calligraphic/noto-nastaliq-urdu/NotoNastaliqUrdu-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "awami-nastaliq",
+   "name": "Awami Nastaliq",
+   "fa": "عوامی نستعلیق",
+   "category": "calligraphic",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "calligraphic/awami-nastaliq/AwamiNastaliq-Bold.ttf",
+     "url": "/resources/fonts/open/calligraphic/awami-nastaliq/AwamiNastaliq-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "calligraphic/awami-nastaliq/AwamiNastaliq-ExtraBold.ttf",
+     "url": "/resources/fonts/open/calligraphic/awami-nastaliq/AwamiNastaliq-ExtraBold.ttf",
+     "weight": 800,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "calligraphic/awami-nastaliq/AwamiNastaliq-Medium.ttf",
+     "url": "/resources/fonts/open/calligraphic/awami-nastaliq/AwamiNastaliq-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "calligraphic/awami-nastaliq/AwamiNastaliq-Regular.ttf",
+     "url": "/resources/fonts/open/calligraphic/awami-nastaliq/AwamiNastaliq-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "calligraphic/awami-nastaliq/AwamiNastaliq-SemiBold.ttf",
+     "url": "/resources/fonts/open/calligraphic/awami-nastaliq/AwamiNastaliq-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "xp-vosta",
+   "name": "XP Vosta",
+   "fa": "XP وستا",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "GPL-2.0-or-later (font license)",
+   "files": [
+    {
+     "file": "display/xp-vosta/XP Vosta.ttf",
+     "url": "/resources/fonts/open/display/xp-vosta/XP Vosta.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/xp-vosta/XP VostaBd.ttf",
+     "url": "/resources/fonts/open/display/xp-vosta/XP VostaBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/xp-vosta/XP VostaBdIt.ttf",
+     "url": "/resources/fonts/open/display/xp-vosta/XP VostaBdIt.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/xp-vosta/XP VostaIt.ttf",
+     "url": "/resources/fonts/open/display/xp-vosta/XP VostaIt.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "vibes",
+   "name": "Vibes",
+   "fa": "وایبز",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "display/vibes/Vibes-Regular.ttf",
+     "url": "/resources/fonts/open/display/vibes/Vibes-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "inter",
+   "name": "Inter",
+   "fa": "Inter",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/inter/Inter[opsz,wght].ttf",
+     "url": "/resources/fonts/open/latin/inter/Inter[opsz,wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "opsz",
+      "wght"
+     ]
+    },
+    {
+     "file": "latin/inter/Inter-Italic[opsz,wght].ttf",
+     "url": "/resources/fonts/open/latin/inter/Inter-Italic[opsz,wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "opsz",
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "montserrat",
+   "name": "Montserrat",
+   "fa": "Montserrat",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/montserrat/Montserrat[wght].ttf",
+     "url": "/resources/fonts/open/latin/montserrat/Montserrat[wght].ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "latin/montserrat/Montserrat-Italic[wght].ttf",
+     "url": "/resources/fonts/open/latin/montserrat/Montserrat-Italic[wght].ttf",
+     "weight": 100,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dm-sans",
+   "name": "DM Sans",
+   "fa": "DM Sans",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/dm-sans/DMSans[opsz,wght].ttf",
+     "url": "/resources/fonts/open/latin/dm-sans/DMSans[opsz,wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "opsz",
+      "wght"
+     ]
+    },
+    {
+     "file": "latin/dm-sans/DMSans-Italic[opsz,wght].ttf",
+     "url": "/resources/fonts/open/latin/dm-sans/DMSans-Italic[opsz,wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "opsz",
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "space-grotesk",
+   "name": "Space Grotesk",
+   "fa": "Space Grotesk",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/space-grotesk/SpaceGrotesk[wght].ttf",
+     "url": "/resources/fonts/open/latin/space-grotesk/SpaceGrotesk[wght].ttf",
+     "weight": 300,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archivo",
+   "name": "Archivo",
+   "fa": "Archivo",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/archivo/Archivo[wdth,wght].ttf",
+     "url": "/resources/fonts/open/latin/archivo/Archivo[wdth,wght].ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": [
+      "wght",
+      "wdth"
+     ]
+    },
+    {
+     "file": "latin/archivo/Archivo-Italic[wdth,wght].ttf",
+     "url": "/resources/fonts/open/latin/archivo/Archivo-Italic[wdth,wght].ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": [
+      "wght",
+      "wdth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oswald",
+   "name": "Oswald",
+   "fa": "Oswald",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/oswald/Oswald[wght].ttf",
+     "url": "/resources/fonts/open/latin/oswald/Oswald[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bebas-neue",
+   "name": "Bebas Neue",
+   "fa": "Bebas Neue",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/bebas-neue/BebasNeue-Regular.ttf",
+     "url": "/resources/fonts/open/latin/bebas-neue/BebasNeue-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "playfair-display",
+   "name": "Playfair Display",
+   "fa": "Playfair Display",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/playfair-display/PlayfairDisplay[wght].ttf",
+     "url": "/resources/fonts/open/latin/playfair-display/PlayfairDisplay[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "latin/playfair-display/PlayfairDisplay-Italic[wght].ttf",
+     "url": "/resources/fonts/open/latin/playfair-display/PlayfairDisplay-Italic[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lora",
+   "name": "Lora",
+   "fa": "Lora",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/lora/Lora[wght].ttf",
+     "url": "/resources/fonts/open/latin/lora/Lora[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    },
+    {
+     "file": "latin/lora/Lora-Italic[wght].ttf",
+     "url": "/resources/fonts/open/latin/lora/Lora-Italic[wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ibm-plex-mono",
+   "name": "IBM Plex Mono",
+   "fa": "IBM Plex Mono",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": false,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/ibm-plex-mono/IBMPlexMono-Regular.ttf",
+     "url": "/resources/fonts/open/latin/ibm-plex-mono/IBMPlexMono-Regular.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "latin/ibm-plex-mono/IBMPlexMono-Medium.ttf",
+     "url": "/resources/fonts/open/latin/ibm-plex-mono/IBMPlexMono-Medium.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "latin/ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+     "url": "/resources/fonts/open/latin/ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+     "weight": 600,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "latin/ibm-plex-mono/IBMPlexMono-Bold.ttf",
+     "url": "/resources/fonts/open/latin/ibm-plex-mono/IBMPlexMono-Bold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "roboto",
+   "name": "Roboto",
+   "fa": "Roboto",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/roboto/Roboto[wdth,wght].ttf",
+     "url": "/resources/fonts/open/latin/roboto/Roboto[wdth,wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght",
+      "wdth"
+     ]
+    },
+    {
+     "file": "latin/roboto/Roboto-Italic[wdth,wght].ttf",
+     "url": "/resources/fonts/open/latin/roboto/Roboto-Italic[wdth,wght].ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": [
+      "wght",
+      "wdth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manrope",
+   "name": "Manrope",
+   "fa": "Manrope",
+   "category": "latin",
+   "persian": false,
+   "latin": true,
+   "variable": true,
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "file": "latin/manrope/Manrope[wght].ttf",
+     "url": "/resources/fonts/open/latin/manrope/Manrope[wght].ttf",
+     "weight": 200,
+     "italic": false,
+     "axes": [
+      "wght"
+     ]
+    }
+   ]
+  }
+ ]
+}
