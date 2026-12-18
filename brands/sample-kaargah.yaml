@@ -1,0 +1,25 @@
+id: sample-kaargah
+name: کارگاه
+status: sample            # fictional — demonstrates the schema; never forced on users
+logo: null                # put brands/sample-kaargah/logo.svg here (real vector)
+colors:
+  primary: "#1B4D3E"      # سبز بنفش‌مایه — سربلند و فرهنگی
+  secondary: "#E8C46B"    # طلایی گرم برای تاکید
+  accent: "#B3402A"       # آجری — فقط برای CTA
+  neutrals: ["#111111", "#F5F1E8"]
+  contrast_pairs_verified:   # checked with references/color/CONTRAST.md rules
+    - ["#F5F1E8", "#1B4D3E", 7.4]
+    - ["#111111", "#E8C46B", 8.9]
+typography:
+  headlines: { family: estedad, weights: [700, 900] }
+  body: { family: vazirmatn, weights: [400, 500] }
+  latin: { family: Inter }
+  notes: "بدون letter-spacing روی فارسی؛ ارتفاع خط بدنه ۱٫۹."
+tone_of_voice: [فرهنگی, رسمی-گرم]
+audience: "هنرمندان و طراحان مستقل، ۲۵–۴۰ سال"
+restrictions:
+  - "لوگو هرگز روی تصویر شلوغ بدون اسکریم"
+  - "بدون رنگ بنفش/صورتی فلورسنت"
+  - "قیمت‌ها همیشه با ارقام فارسی"
+preferred_styles: [persian-heritage, modern-editorial]
+previous_designs: []

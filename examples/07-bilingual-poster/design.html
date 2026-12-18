@@ -1,0 +1,112 @@
+<!doctype html>
+<!-- SAMPLE 07 — Bilingual Poster: کنفرانس UX (1080x1350)
+     Style: swiss-editorial. Persian primary, English secondary — bidi islands. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>کنفرانس طراحی تجربه‌ی کاربر — پوستر دوزبانه</title>
+<link rel="stylesheet" href="../../engine/rendering/fonts.css">
+<style>
+  :root {
+    --paper: #F7F4EE;
+    --ink: #16161A;
+    --blue: #1B4BD8;
+    --grid: #E3DFD6;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--paper); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.85; }
+
+  .canvas { position: relative; width: 100%; height: 100%; padding: 72px 80px;
+    display: grid; grid-template-rows: auto auto 1fr auto; row-gap: 0; }
+
+  /* visible modular grid — swiss furniture */
+  .rule-top { grid-row: 1; height: 5px; background: var(--ink); margin-bottom: 6px; }
+  .head-row { grid-row: 2; display: grid; grid-template-columns: 1fr auto; }
+
+  .brandcell .fa { font-family: "Estedad"; font-weight: 800; font-size: 34px; }
+  .brandcell .en { font-family: Inter, sans-serif; font-weight: 500; font-size: 15px;
+    color: #6E6B63; letter-spacing: 1px; text-transform: uppercase; }
+
+  .numcell { text-align: end; }
+  .numcell .idx { font-family: "Zira Code", monospace; font-size: 20px; color: var(--blue); direction: ltr; }
+  .numcell .yr { font-family: "Zira Code", monospace; font-size: 20px; color: #6E6B63; direction: ltr; }
+
+  .main { grid-row: 3; display: grid; grid-template-columns: 1fr 380px; column-gap: 56px;
+    margin-top: 44px; border-top: 2px solid var(--ink); }
+
+  .left h1 { font-family: "Estedad"; font-weight: 900; font-size: 96px;
+    line-height: 1.28; margin-top: 48px; }
+  .left h1 .en-line { display: block; font-family: Inter, sans-serif; font-weight: 700;
+    font-size: 44px; letter-spacing: -0.5px; color: var(--blue); direction: ltr;
+    text-align: start; margin-top: 18px; }
+  .left .lede { margin-top: 34px; font-size: 27px; color: #46443E; max-width: 520px; }
+  .left .lede b { color: var(--ink); }
+
+  .right { padding-top: 48px; }
+  .session { border-top: 1px solid var(--ink); padding: 18px 0 26px; }
+  .session .t { font-weight: 700; font-size: 27px; }
+  .session .t .latin { font-family: Inter, sans-serif; direction: ltr; unicode-bidi: isolate; }
+  .session .d { font-size: 22px; color: #6E6B63; margin-top: 6px; }
+  .session .d .latin { font-family: "Zira Code", monospace; font-size: 19px; direction: ltr; unicode-bidi: isolate; }
+
+  .footer { grid-row: 4; border-top: 2px solid var(--ink); padding-top: 22px;
+    display: grid; grid-template-columns: 1fr auto; align-items: baseline; }
+  .footer .place { font-size: 25px; }
+  .footer .place .latin { font-family: Inter, sans-serif; direction: ltr; unicode-bidi: isolate; }
+  .footer .reg { background: var(--blue); color: var(--paper);
+    padding: 12px 26px; font-size: 24px; font-weight: 700; }
+  .footer .reg .latin { font-family: Inter, sans-serif; direction: ltr; unicode-bidi: isolate; }
+  .samp { margin-top: 10px; font-size: 17px; color: #6E685B; }
+</style>
+</head>
+<body>
+<!-- ORIGINAL COPY: کاربر ارائه کرد: «کنفرانس طراحی تجربه‌ی کاربر؛ ۲ روز، ۱۴ سخنرانی،
+     ۶ کارگاه. پردیس هنرهای زیبا، تهران. ثبت‌نام: uxconf.example» -->
+<main class="canvas">
+  <div class="rule-top"></div>
+  <div class="head-row">
+    <div class="brandcell">
+      <div class="fa">کنفرانس طراحی تجربه‌ی کاربر</div>
+      <div class="en">User Experience Design Conference — 5th Edition</div>
+    </div>
+    <div class="numcell">
+      <div class="idx">UX/C05</div>
+      <div class="yr">2026 — 1405</div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="left">
+      <h1>دو روز،<br>۱۴ سخنرانی،<br>۶ کارگاه.
+        <span class="en-line">Design for Humans, Ship for Real.</span>
+      </h1>
+      <p class="lede">از پژوهش با کاربر فارسی‌زبان تا سیستم‌های طراحی دوزبانه —
+        امسال تمرکز روی <b>تایپوگرافی فارسی در محصول</b> و سنجش تجربه است.</p>
+    </div>
+    <div class="right">
+      <div class="session">
+        <div class="t">گشایش — <span class="latin"><bdi>Niloufar K.</bdi></span> (نمونه)</div>
+        <div class="d">چرا <bdi>RTL</bdi> یک بعد فراموش‌شده‌ی طراحی محصول است — <span class="latin">09:00–09:45</span></div>
+      </div>
+      <div class="session">
+        <div class="t">کارگاه — سیستم طراحی دوزبانه</div>
+        <div class="d">از فونت تا <span class="latin">design tokens</span> — <span class="latin">11:00–13:30</span></div>
+      </div>
+      <div class="session">
+        <div class="t">پنل — سنجش تجربه بدون سنجش‌گرایی</div>
+        <div class="d">چهار پژوهشگر، یک میز — <span class="latin">16:00–17:00</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="place">پردیس هنرهای زیبا، تهران — ۱۸ و ۱۹ مهر ۱۴۰۵ — ثبت‌نام در <span class="latin">uxconf.example</span>
+      <div class="samp">نمونه — رویداد، اسامی و برنامه خیالی‌اند؛ پوستر دوزبانه با جزایر <bdi>LTR</bdi> ایزوله</div>
+    </div>
+    <div class="reg">ثبت‌نام: <span class="latin">uxconf.example</span></div>
+  </div>
+</main>
+</body>
+</html>

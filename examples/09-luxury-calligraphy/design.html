@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- SAMPLE 09 — Luxury Editorial Poster: نستعلیق؛ خطِ آهنگین (1080x1350)
+     Style: luxury-editorial × classical-calligraphy — silence, ink, one line of nastaliq.
+     نمونه — fictional exhibition -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>نستعلیق؛ خطِ آهنگین — پوستر ادیتوریال لوکس</title>
+<link rel="stylesheet" href="../../engine/rendering/fonts.css">
+<style>
+  :root {
+    --bg: #12100D;
+    --ink: #EAE3D4;
+    --gold: #C9A05C;
+    --mute: #8F8778;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--bg); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.9; }
+
+  .canvas { position: relative; width: 100%; height: 100%; padding: 96px; }
+  .name, .meta, .foot, .samp, .script { inset-inline: 96px; }
+
+  .meta { position: absolute; top: 110px; display: flex;
+    justify-content: space-between; font-size: 24px; color: var(--mute); }
+  .meta .latin { font-family: Inter, sans-serif; direction: ltr; unicode-bidi: isolate; letter-spacing: 2px; }
+
+  /* the script IS the poster — one line, vast silence */
+  .script { position: absolute; top: 400px; text-align: center;
+    font-family: "Gulzar"; font-size: 185px; line-height: 2.05; color: var(--ink); }
+
+  .goldline { position: absolute; top: 800px; left: 50%; transform: translateX(-50%);
+    width: 200px; height: 1px; background: var(--gold); }
+
+  .name { position: absolute; top: 840px; text-align: center;
+    font-family: "Estedad"; font-weight: 300; font-size: 62px; line-height: 1.5; }
+  .name b { font-weight: 700; color: var(--gold); }
+
+  .foot { position: absolute; bottom: 96px; display: grid;
+    grid-template-columns: 1fr 1fr; row-gap: 6px; }
+  .foot .k { font-size: 21px; color: var(--mute); }
+  .foot .v { font-size: 24px; text-align: end; color: var(--ink); }
+  .samp { position: absolute; bottom: 40px; text-align: center;
+    font-size: 17px; color: #8F8778; }
+</style>
+</head>
+<body>
+<main class="canvas">
+  <div class="meta">
+    <span>نمایشگاه خط ایران (نمونه)</span>
+    <span class="latin">CALLIGRAPHY — TEHRAN</span>
+  </div>
+
+  <div class="script">نستعلیق</div>
+
+  <div class="goldline"></div>
+
+  <div class="name"><b>خطِ آهنگین</b> — پنج قرن نوازندگیِ حروف</div>
+
+  <div class="foot">
+    <span class="k">زمان</span><span class="v">۱۱ مهر تا ۹ آبان ۱۴۰۵ — هر روز ۱۰ تا ۱۹</span>
+    <span class="k">مکان</span><span class="v">گالری صحن (مکان نمونه)، تهران</span>
+    <span class="k">آثار</span><span class="v">۳۲ اثر از ۱۲ خوشنویس معاصر (نمونه)</span>
+  </div>
+  <div class="samp">نمونه — نمایشگاه، مکان و اعداد خیالی‌اند</div>
+</main>
+</body>
+</html>

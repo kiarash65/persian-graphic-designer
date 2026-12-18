@@ -1,0 +1,8 @@
+# Brand index — persian-graphic-designer
+# Each brand lives in its own YAML file next to this index. Load the brand the
+# user selects; never force the sample profile.
+brands:
+  - id: sample-kaargah
+    file: sample-kaargah.yaml
+    name: کارگاه (نمونه)
+    note: "Sample profile demonstrating the schema — fictional brand."
