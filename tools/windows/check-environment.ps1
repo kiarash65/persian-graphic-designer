@@ -79,4 +79,8 @@ foreach ($f in @("manual-studio\index.html", "tools\serve.mjs", "tools\serve.py"
                  "tools\serve.ps1", "resources\metadata\fonts.json", "agent\SKILL.md")) {
     if (Test-Path (Join-Path $repo $f)) { Line "PASS" "present: $f" } else { Line "FAIL" "MISSING: $f" }
 }
+# This script is a REPORT: dependency probes above (Test-Cmd) can leave
+# $LASTEXITCODE != 0 (e.g. 'pip show' on a missing package). Clear it so the
+# caller's exit code reflects the [FAIL] lines, not a probe's residue.
+$global:LASTEXITCODE = 0
 Write-Host "=== done - fix every FAIL / ACTION above before running tests ==="

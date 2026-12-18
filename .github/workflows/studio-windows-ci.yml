@@ -39,6 +39,7 @@ jobs:
             $fails | ForEach-Object { Write-Host "  $_" -ForegroundColor Red }
             exit 1
           }
+          exit 0   # explicit: report-only step, no FAIL lines => pass
 
       - name: PowerShell 5.1 syntax gate over every repo .ps1
         run: |
