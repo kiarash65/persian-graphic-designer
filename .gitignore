@@ -1,0 +1,22 @@
+# — user font space (never commit) —
+fonts/local/
+fonts/incoming/
+!.gitkeep
+
+# — secrets & local tooling —
+.secrets/
+*.token
+tools/
+.env
+
+# — generated/ephemeral —
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+/tmp/
+tests/rtl/_cases.html
+
+# — exports kept out of git except documented ones —
+exports/
+!examples/06-event-poster-a3/design-A3-print.pdf

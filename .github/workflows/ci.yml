@@ -1,0 +1,33 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          pip install fonttools pyyaml pillow playwright pytest
+          python -m playwright install chromium --with-deps
+      - name: Validate font catalog
+        run: python scripts/fonts/validate_fonts.py
+      - name: Unit tests (orthography, catalog, assets)
+        run: python -m pytest tests/unit tests/fonts -q
+      - name: Rendered RTL stress cases
+        run: python tests/rtl/render_rtl_cases.py
+      - name: Visual checks over all examples
+        run: python tests/visual/run_visual_checks.py
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-reports
+          path: tests/reports/
