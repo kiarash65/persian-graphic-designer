@@ -112,17 +112,18 @@ def main() -> int:
             print(f"⚠ {dest.name} already exists in {fam_id} — keeping existing, original stays at {f}")
             continue
         shutil.copy2(f, dest)
-        # find license text beside the file
-        lic = None
-        for cand in list(f.parent.glob("*.txt")) + list(f.parent.glob("LICENSE*")) + list(f.parent.glob("OFL*")):
-            if cand.is_file():
-                lic = cand.read_text(encoding="utf-8", errors="ignore")[:4000]
-                (dest_dir / f"LICENSE-{cand.name}").write_text(lic, encoding="utf-8")
+        # find license text beside the file — a bare TXT is NOT proof: it must
+        # actually contain a known license signature (OFL/GPL/Apache/MIT/CC)
+        lic = False
+        KNOWN = ("SIL OPEN FONT LICENSE", "OPEN FONT LICENSE", "GNU GENERAL PUBLIC",
+                 "Apache License", "MIT License", "Copyright (c)", "Attribution 4.0",
+                 "CC-BY", "creative commons")
+        for cand in sorted(font_dir.glob("*.txt")) + sorted(font_dir.glob("*.md")):
+            head = cand.read_text(encoding="utf-8", errors="ignore")[:4000].lower()
+            if any(sig.lower() in head for sig in KNOWN):
+                lic = True
                 break
-        entry = {
-            "id": fam_id, "family_display": info["family"], "family_name": info["family"],
-            "category": "local", "bundled": False, "downloaded": True,
-            "license_status": "OPEN_REDISTRIBUTABLE (license text supplied with file)" if lic
+        "license_status": "OPEN_REDISTRIBUTABLE (license text supplied with file)" if lic
                               else "USER_SUPPLIED — license not verified; stays in fonts/local (git-ignored)",
             "source": f"imported from {f}", "files": [{
                 "file": f"local/{fam_id}/{f.name}", "sha256": h,
