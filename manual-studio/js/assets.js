@@ -4,6 +4,19 @@ export const Assets = {
   db: [],
   cat: 'all',
 
+  favorites() {
+    let ids = [];
+    try { ids = JSON.parse(localStorage.getItem('pgd-favs') || '[]'); } catch { }
+    return this.db.filter(a => ids.includes(a.id));
+  },
+
+  toggleFav(id) {
+    let ids = [];
+    try { ids = JSON.parse(localStorage.getItem('pgd-favs') || '[]'); } catch { }
+    ids = ids.includes(id) ? ids.filter(x => x !== id) : [...ids, id];
+    localStorage.setItem('pgd-favs', JSON.stringify(ids));
+  },
+
   async load() {
     const res = await fetch('/resources/metadata/assets.json');
     this.db = (await res.json()).assets;
@@ -25,22 +38,31 @@ export const Assets = {
 
   renderGrid(grid, items) {
     grid.innerHTML = '';
+    const esc = t => String(t).replace(/[&<>"']/g,
+      c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    let favIds = [];
+    try { favIds = JSON.parse(localStorage.getItem('pgd-favs') || '[]'); } catch { }
     for (const a of items.slice(0, 240)) {
       const card = document.createElement('div');
       card.className = 'asset';
       card.title = `${a.name_en} / ${a.name_fa} — ${a.license} — ${a.attribution}`;
       card.innerHTML = `<img loading="lazy" src="/resources/assets/${a.file}" alt="">
-        <div class="nm">${a.name_fa || a.name_en}</div>
-        <div class="lic">${a.license.split(' ')[0]}</div>`;
-      card.onclick = () => (window.__studio?.insertAsset
-        ? window.__studio.insertAsset(a)
-        : document.dispatchEvent(new CustomEvent('asset-picked', {detail: a})));
+        <div class="nm">${esc(a.name_fa || a.name_en)}</div>
+        <div class="lic">${esc(a.license.split(' ')[0])}${favIds.includes(a.id) ? ' ★' : ''}</div>`;
+      card.onclick = () => window.App.insertAsset(a);
+      card.oncontextmenu = e => {
+        e.preventDefault();
+        Assets.toggleFav(a.id);
+        const grid = document.getElementById('asset-grid');
+        const q = document.getElementById('asset-search').value;
+        Assets.renderGrid(grid, Assets.search(q, 'all'));
+      };
       grid.appendChild(card);
     }
     if (!items.length) grid.innerHTML = '<p class="hint">چیزی پیدا نشد.</p>';
   },
 
-  async insert(canvas, asset, docW) {
+  async insert(canvas, asset, docW) { // canvas param kept for API stability
     const res = await fetch(`/resources/assets/${asset.file}`);
     const svg = await res.text();
     return new Promise((resolve, reject) => {
