@@ -1,0 +1,6 @@
+{
+ "design_check": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/gallery/poster-024/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean",
+ "orthography": "ian-graphic-designer/examples/gallery/poster-024/design.html\n  ✓ Persian characters, punctuation and ZWNJ patterns clean",
+ "rendered": true,
+ "pass": true
+}

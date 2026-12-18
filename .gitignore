@@ -6,7 +6,6 @@ resources/fonts/incoming/
 # — secrets & local tooling —
 .secrets/
 *.token
-tools/
 .env
 
 # — generated/ephemeral —

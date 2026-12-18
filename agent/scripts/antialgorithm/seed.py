@@ -64,14 +64,31 @@ def pick(items, exclude):
     return rng.choice(pool)
 
 
-def roll(kind: str, only: str | None, keep: dict) -> dict:
+def roll(kind: str, only: str | None, keep: dict, fixed_seed=None) -> dict:
+    global rng
+    if fixed_seed is not None:
+        rng = random.Random(fixed_seed)  # reproducible
     if kind == "visual":
         axes = ["method", "color", "layout", "type", "anchor", "setting", "region"]
-        seed = {}
+        # --only: truly isolate ONE axis — other axes come from the last seed
         if only:
-            prev = history.recent_values("visual", only, 1)
-            seed = {}
-            # re-roll one axis: rebuild others deterministically from history? simplest: roll fresh
+            if only not in axes:
+                print(f"unknown axis: {only} (choose from {', '.join(axes)})")
+                raise SystemExit(2)
+            prev = history.load("seed")
+            prev = next((r["seed"] for r in reversed(prev)
+                         if r.get("kind") == "visual" and only in r.get("seed", {})), None)
+            if prev is None:
+                print("no previous seed to keep — rolling a full seed first "
+                      "(re-run --only afterwards)")
+            seed = dict(prev or roll("visual", None, keep, fixed_seed) if prev is None else prev)
+            src = {"method": sum(METHODS.values(), []), "color": COLORS,
+                   "layout": LAYOUTS, "type": TYPES, "anchor": ANCHORS,
+                   "setting": SETTINGS, "region": REGIONS}[only]
+            used = set(history.recent_values("visual", only, 12))
+            seed[only] = pick(src, used)
+            seed.update(keep)
+            return seed
         used12 = {a: set(history.recent_values("visual", a, 12)) for a in axes}
         seed = {}
         for a in axes:
@@ -108,7 +125,8 @@ def roll(kind: str, only: str | None, keep: dict) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("kind", nargs="?", default="visual", choices=["visual", "text", "idea"])
-    ap.add_argument("--only")
+    ap.add_argument("--only", help="re-roll ONE axis, keeping the rest from the last seed of this kind")
+    ap.add_argument("--seed", type=int, default=None, help="reproducible roll (SystemRandom is used without it)")
     ap.add_argument("--keep", action="append", default=[])
     ap.add_argument("--no-log", action="store_true")
     args = ap.parse_args()
@@ -116,7 +134,7 @@ def main() -> int:
     for kv in args.keep:
         k, _, v = kv.partition("=")
         keep[k.strip()] = v.strip()
-    seed = roll(args.kind, args.only, keep)
+    seed = roll(args.kind, args.only, keep, fixed_seed=args.seed)
     for k, v in seed.items():
         print(f"{k}: {v}")
     if not args.no_log:

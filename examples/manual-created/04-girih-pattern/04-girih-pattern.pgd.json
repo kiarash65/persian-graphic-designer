@@ -1,0 +1,783 @@
+{
+ "format": "pgd-project",
+ "version": 2,
+ "name": "poster",
+ "doc": {
+  "w": 1080,
+  "h": 1350,
+  "bg": "#ffffff",
+  "name": "untitled"
+ },
+ "fabric": {
+  "version": "5.5.2",
+  "objects": [
+   {
+    "type": "group",
+    "version": "5.5.2",
+    "originX": "left",
+    "originY": "top",
+    "left": 324,
+    "top": 337.5,
+    "width": 1000,
+    "height": 1000,
+    "fill": "rgb(0,0,0)",
+    "stroke": null,
+    "strokeWidth": 0,
+    "strokeDashArray": null,
+    "strokeLineCap": "butt",
+    "strokeDashOffset": 0,
+    "strokeLineJoin": "miter",
+    "strokeUniform": false,
+    "strokeMiterLimit": 4,
+    "scaleX": 0.43,
+    "scaleY": 0.43,
+    "angle": 0,
+    "flipX": false,
+    "flipY": false,
+    "opacity": 1,
+    "shadow": null,
+    "visible": true,
+    "backgroundColor": "",
+    "fillRule": "nonzero",
+    "paintFirst": "fill",
+    "globalCompositeOperation": "source-over",
+    "skewX": 0,
+    "skewY": 0,
+    "objects": [
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": -421,
+      "top": -364.7,
+      "width": 840,
+      "height": 727.4,
+      "fill": "",
+      "stroke": "#16264c",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 1,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        920,
+        500
+       ],
+       [
+        "L",
+        652.8,
+        588.2
+       ],
+       [
+        "L",
+        710,
+        863.7
+       ],
+       [
+        "L",
+        500,
+        676.4
+       ],
+       [
+        "L",
+        290,
+        863.7
+       ],
+       [
+        "L",
+        347.2,
+        588.2
+       ],
+       [
+        "L",
+        80,
+        500
+       ],
+       [
+        "L",
+        347.2,
+        411.8
+       ],
+       [
+        "L",
+        290,
+        136.3
+       ],
+       [
+        "L",
+        500,
+        323.6
+       ],
+       [
+        "L",
+        710,
+        136.3
+       ],
+       [
+        "L",
+        652.8,
+        411.8
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": -311.8,
+      "top": -270.2,
+      "width": 621.6,
+      "height": 538.4,
+      "fill": "",
+      "stroke": "#e8c46b",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 1,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        810.8,
+        500
+       ],
+       [
+        "L",
+        613,
+        565.3
+       ],
+       [
+        "L",
+        655.4,
+        769.2
+       ],
+       [
+        "L",
+        500,
+        630.5
+       ],
+       [
+        "L",
+        344.6,
+        769.2
+       ],
+       [
+        "L",
+        387,
+        565.3
+       ],
+       [
+        "L",
+        189.2,
+        500
+       ],
+       [
+        "L",
+        387,
+        434.7
+       ],
+       [
+        "L",
+        344.6,
+        230.8
+       ],
+       [
+        "L",
+        500,
+        369.5
+       ],
+       [
+        "L",
+        655.4,
+        230.8
+       ],
+       [
+        "L",
+        613,
+        434.7
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": -202.6,
+      "top": -175.6,
+      "width": 403.2,
+      "height": 349.2,
+      "fill": "",
+      "stroke": "#16264c",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 1,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        701.6,
+        500
+       ],
+       [
+        "L",
+        573.3,
+        542.3
+       ],
+       [
+        "L",
+        600.8,
+        674.6
+       ],
+       [
+        "L",
+        500,
+        584.7
+       ],
+       [
+        "L",
+        399.2,
+        674.6
+       ],
+       [
+        "L",
+        426.7,
+        542.3
+       ],
+       [
+        "L",
+        298.4,
+        500
+       ],
+       [
+        "L",
+        426.7,
+        457.7
+       ],
+       [
+        "L",
+        399.2,
+        325.4
+       ],
+       [
+        "L",
+        500,
+        415.3
+       ],
+       [
+        "L",
+        600.8,
+        325.4
+       ],
+       [
+        "L",
+        573.3,
+        457.7
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": 90.2,
+      "top": -118.9,
+      "width": 141,
+      "height": 235.8,
+      "fill": "",
+      "stroke": "#e8c46b",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 0.9,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        591.2,
+        485.3
+       ],
+       [
+        "L",
+        591.2,
+        514.7
+       ],
+       [
+        "L",
+        732.2,
+        382.1
+       ],
+       [
+        "L",
+        732.2,
+        617.9
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": 13,
+      "top": 70.6,
+      "width": 204.2,
+      "height": 188.4,
+      "fill": "",
+      "stroke": "#e8c46b",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 0.9,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        558.4,
+        571.6
+       ],
+       [
+        "L",
+        532.9,
+        586.4
+       ],
+       [
+        "L",
+        718.2,
+        642.1
+       ],
+       [
+        "L",
+        514,
+        760
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": -219.2,
+      "top": 70.6,
+      "width": 204.2,
+      "height": 188.4,
+      "fill": "",
+      "stroke": "#e8c46b",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 0.9,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        467.1,
+        586.4
+       ],
+       [
+        "L",
+        441.6,
+        571.6
+       ],
+       [
+        "L",
+        486,
+        760
+       ],
+       [
+        "L",
+        281.8,
+        642.1
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": -233.2,
+      "top": -118.9,
+      "width": 141,
+      "height": 235.8,
+      "fill": "",
+      "stroke": "#e8c46b",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 0.9,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        408.8,
+        514.7
+       ],
+       [
+        "L",
+        408.8,
+        485.3
+       ],
+       [
+        "L",
+        267.8,
+        617.9
+       ],
+       [
+        "L",
+        267.8,
+        382.1
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": -219.2,
+      "top": -261,
+      "width": 204.2,
+      "height": 188.4,
+      "fill": "",
+      "stroke": "#e8c46b",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 0.9,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        441.6,
+        428.4
+       ],
+       [
+        "L",
+        467.1,
+        413.6
+       ],
+       [
+        "L",
+        281.8,
+        357.9
+       ],
+       [
+        "L",
+        486,
+        240
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": 13,
+      "top": -261,
+      "width": 204.2,
+      "height": 188.4,
+      "fill": "",
+      "stroke": "#e8c46b",
+      "strokeWidth": 2,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 0.9,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "path": [
+       [
+        "M",
+        532.9,
+        413.6
+       ],
+       [
+        "L",
+        558.4,
+        428.4
+       ],
+       [
+        "L",
+        514,
+        240
+       ],
+       [
+        "L",
+        718.2,
+        357.9
+       ],
+       [
+        "Z"
+       ]
+      ]
+     },
+     {
+      "type": "circle",
+      "version": "5.5.2",
+      "originX": "left",
+      "originY": "top",
+      "left": -45.5,
+      "top": -45.5,
+      "width": 90,
+      "height": 90,
+      "fill": "#16264c",
+      "stroke": null,
+      "strokeWidth": 1,
+      "strokeDashArray": null,
+      "strokeLineCap": "butt",
+      "strokeDashOffset": 0,
+      "strokeLineJoin": "miter",
+      "strokeUniform": false,
+      "strokeMiterLimit": 4,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "flipX": false,
+      "flipY": false,
+      "opacity": 1,
+      "shadow": null,
+      "visible": true,
+      "backgroundColor": "",
+      "fillRule": "nonzero",
+      "paintFirst": "fill",
+      "globalCompositeOperation": "source-over",
+      "skewX": 0,
+      "skewY": 0,
+      "radius": 45,
+      "startAngle": 0,
+      "endAngle": 360
+     }
+    ]
+   },
+   {
+    "type": "textbox",
+    "version": "5.5.2",
+    "originX": "left",
+    "originY": "top",
+    "left": 161.5,
+    "top": 958.53,
+    "width": 756,
+    "height": 381.94,
+    "fill": "#1d1a16",
+    "stroke": null,
+    "strokeWidth": 1,
+    "strokeDashArray": null,
+    "strokeLineCap": "butt",
+    "strokeDashOffset": 0,
+    "strokeLineJoin": "miter",
+    "strokeUniform": false,
+    "strokeMiterLimit": 4,
+    "scaleX": 1,
+    "scaleY": 1,
+    "angle": 0,
+    "flipX": false,
+    "flipY": false,
+    "opacity": 1,
+    "shadow": null,
+    "visible": true,
+    "backgroundColor": "",
+    "fillRule": "nonzero",
+    "paintFirst": "fill",
+    "globalCompositeOperation": "source-over",
+    "skewX": 0,
+    "skewY": 0,
+    "fontFamily": "Estedad",
+    "fontWeight": "900",
+    "fontSize": 130,
+    "text": "هندسه‌ی شب",
+    "underline": false,
+    "overline": false,
+    "linethrough": false,
+    "textAlign": "center",
+    "fontStyle": "normal",
+    "lineHeight": 1.6,
+    "textBackgroundColor": "",
+    "charSpacing": 0,
+    "styles": [],
+    "direction": "rtl",
+    "path": null,
+    "pathStartOffset": 0,
+    "pathSide": "left",
+    "pathAlign": "baseline",
+    "minWidth": 20,
+    "splitByGrapheme": false
+   }
+  ],
+  "background": "#ffffff"
+ }
+}

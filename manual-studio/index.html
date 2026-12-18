@@ -1,69 +1,71 @@
 <!doctype html>
 <!-- ============================================================
      Manual Studio — persian-graphic-designer (Product B)
-     A standalone, offline, NON-AI graphic design editor.
-     No LLM connection, no API keys, no telemetry. Canvas + real tools.
-     Serve from the repository root (same-origin requirement):
-       python3 tools/serve.py   →  http://127.0.0.1:8077/manual-studio/
+     English UI, LTR, professional workspace. Persian poster content
+     is fully supported INSIDE the canvas (direction-aware text).
+     Offline, local-first, NON-AI: no LLM, no API keys, no telemetry.
+     Run: Start-Studio.ps1  →  http://127.0.0.1:8077/manual-studio/
      ============================================================ -->
-<html dir="rtl" lang="fa-IR">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>استودیوی طراحی دستی — persian-graphic-designer</title>
+<title>Manual Studio — persian-graphic-designer</title>
 <link rel="stylesheet" href="css/studio.css">
 <script src="vendor/fabric/fabric.min.js"></script>
 <script src="vendor/jspdf/jspdf.umd.min.js"></script>
 </head>
 <body>
 
-<header class="topbar">
+<!-- ============ menu bar ============ -->
+<nav class="menubar" id="menubar">
   <div class="brand">
-    <span class="logo-dot"></span>
-    <b>استودیوی دستی</b>
-    <span class="tag">مستقل — بدون هوش مصنوعی</span>
+    <img class="brand-ic" src="/resources/assets/icons/tabler/brush.svg" alt="">
+    <b>Manual Studio</b>
+    <span class="tag">offline · non-AI</span>
   </div>
-
-  <div class="doc-actions">
-    <button id="btn-new" title="سند جدید">جدید</button>
-    <button id="btn-open" title="بازکردن پروژه (JSON)">بازکردن</button>
-    <button id="btn-save" title="ذخیره پروژه (JSON)">ذخیره</button>
-    <button id="btn-undo" title="واگرد (Ctrl+Z)">↷</button>
-    <button id="btn-redo" title="ازنو (Ctrl+Shift+Z)">↶</button>
-    <button id="btn-doc" title="اندازه و تنظیمات سند">سند…</button>
+  <div id="menus"></div>
+  <div class="menu-right">
+    <button id="btn-prefs" class="ghost" title="Preferences">Preferences</button>
+    <button id="btn-about" class="ghost" title="About">About</button>
   </div>
+</nav>
 
-  <div class="export-actions">
-    <button id="btn-export" class="primary">خروجی…</button>
+<!-- ============ context toolbar ============ -->
+<div class="contextbar" id="contextbar">
+  <div class="ctx-group" id="ctx-toolinfo">
+    <span id="ctx-tool-label">Select tool</span>
   </div>
-</header>
+  <div class="ctx-group">
+    <label>W <input type="number" id="q-w" class="mini"></label>
+    <label>H <input type="number" id="q-h" class="mini"></label>
+    <label>X <input type="number" id="q-x" class="mini"></label>
+    <label>Y <input type="number" id="q-y" class="mini"></label>
+    <label>∠ <input type="number" id="q-angle" class="mini"></label>
+  </div>
+  <div class="ctx-group">
+    <input type="color" id="q-fill" value="#1d1a16" title="Fill">
+    <input type="color" id="q-stroke" value="#1d1a16" title="Stroke">
+    <button id="btn-flip-h" class="ghost" title="Flip horizontal">⇋</button>
+    <button id="btn-flip-v" class="ghost" title="Flip vertical">⇵</button>
+    <button id="btn-dup" class="ghost" title="Duplicate (Ctrl+D)">⧉</button>
+    <button id="btn-del" class="ghost" title="Delete (Del)">🗑</button>
+  </div>
+  <div class="ctx-group right">
+    <label class="chk"><input type="checkbox" id="chk-snap" checked> Snap</label>
+    <label class="chk"><input type="checkbox" id="chk-guides" checked> Guides</label>
+    <label class="chk"><input type="checkbox" id="chk-bleed"> Bleed</label>
+    <button id="btn-zoom-out" class="ghost" title="Zoom out">−</button>
+    <span id="zoom-label">100%</span>
+    <button id="btn-zoom-in" class="ghost" title="Zoom in">+</button>
+    <button id="btn-fit" class="ghost" title="Fit to screen">Fit</button>
+  </div>
+</div>
 
+<!-- ============ workspace ============ -->
 <main class="workspace">
+  <nav class="toolrail" id="toolrail"></nav>
 
-  <!-- ============ tools (left rail) ============ -->
-  <nav class="toolrail" id="toolrail">
-    <button class="tool active" data-tool="select" title="انتقال/انتخاب (V)">▣</button>
-    <button class="tool" data-tool="rect" title="مستطیل (R)">▭</button>
-    <button class="tool" data-tool="roundrect" title="مستطیل گرد">▢</button>
-    <button class="tool" data-tool="circle" title="دایره (C)">◯</button>
-    <button class="tool" data-tool="ellipse" title="بیضی">⬭</button>
-    <button class="tool" data-tool="triangle" title="مثلث">△</button>
-    <button class="tool" data-tool="line" title="خط (L)">╱</button>
-    <button class="tool" data-tool="arrow" title="فلش">→</button>
-    <button class="tool" data-tool="star" title="ستاره">★</button>
-    <button class="tool" data-tool="polygon" title="چندضلعی (n=6)">⬡</button>
-    <button class="tool" data-tool="draw" title="قلم آزاد (P)">✎</button>
-    <button class="tool" data-tool="text" title="متن (T)">م</button>
-    <button class="tool" data-tool="image" title="تصویر (I)">🖼</button>
-    <hr>
-    <button id="btn-raster" class="tool" title="ویرایشگر رستور miniPaint">🖉</button>
-    <button id="btn-svgedit" class="tool" title="ویرایشگر برداری SVG-Edit">✂</button>
-    <button id="btn-patterns" class="tool" title="مولدهای الگو">❋</button>
-    <button id="btn-assets" class="tool" title="کتابخانه دارایی">◇</button>
-    <button id="btn-fonts" class="tool" title="مدیر فونت">الف</button>
-  </nav>
-
-  <!-- ============ canvas area ============ -->
   <section class="canvas-area">
     <div class="rulers">
       <div class="ruler-h" id="ruler-h"></div>
@@ -73,190 +75,316 @@
     <div class="canvas-wrap" id="canvas-wrap">
       <canvas id="c"></canvas>
       <div class="guides-overlay" id="guides-overlay" hidden></div>
+      <div class="empty-hint" id="empty-hint" hidden>
+        <h2>Empty document</h2>
+        <p>Press <b>T</b> and click the canvas to add text,<br>
+           <b>R</b> for a rectangle, or use the <b>Assets</b> panel to insert artwork.<br>
+           Persian text works out of the box — set direction to RTL in Typography.</p>
+      </div>
     </div>
-    <footer class="canvas-status">
-      <span id="status-size">—</span>
-      <span id="status-zoom">۱۰۰٪</span>
-      <span id="status-pos">۰ , ۰</span>
-      <label class="chk"><input type="checkbox" id="chk-snap" checked> اسنپ</label>
-      <label class="chk"><input type="checkbox" id="chk-guides" checked> راهنماها</label>
-      <label class="chk"><input type="checkbox" id="chk-bleed"> خون‌ریزی</label>
-      <button id="btn-fit">جای‌گیری</button>
+    <footer class="statusbar">
+      <span id="status-doc">1080 × 1350 px</span>
+      <span id="status-sel">no selection</span>
+      <span id="status-zoom2">zoom 100%</span>
+      <span id="status-pos">0, 0</span>
+      <span class="spacer"></span>
+      <label class="chk"><input type="checkbox" id="chk-autosave" checked> Autosave</label>
+      <button id="btn-export" class="primary">Export…</button>
     </footer>
   </section>
 
-  <!-- ============ panels (right) ============ -->
   <aside class="panels">
-
     <section class="panel" id="panel-layers">
-      <h3>لایه‌ها <button id="btn-layer-up" title="بالا">↑</button>
-        <button id="btn-layer-down" title="پایین">↓</button></h3>
-      <ul id="layers-list" class="layers-list"></ul>
+      <h3>Layers <span class="hint-inline">drag to reorder · double-click to rename</span></h3>
+      <ul id="layers-list" class="layers-list" aria-label="Layers"></ul>
       <div class="row">
-        <button id="btn-group">گروه</button>
-        <button id="btn-ungroup">بازکردن گروه</button>
-        <button id="btn-dup">تکرار</button>
-        <button id="btn-del" class="danger">حذف</button>
-      </div>
-    </section>
-
-    <section class="panel" id="panel-props">
-      <h3>ویژگی‌ها</h3>
-      <div class="grid2">
-        <label>پرکننده <input type="color" id="p-fill" value="#1d1a16"></label>
-        <label>خط <input type="color" id="p-stroke" value="#1d1a16"></label>
-        <label>ضخامت خط <input type="number" id="p-strokew" value="0" min="0" max="60"></label>
-        <label>شفافیت <input type="number" id="p-opacity" value="100" min="0" max="100"></label>
-        <label>X <input type="number" id="p-x"></label>
-        <label>Y <input type="number" id="p-y"></label>
-        <label>پهنا <input type="number" id="p-w"></label>
-        <label>بلندی <input type="number" id="p-h"></label>
-        <label>زاویه <input type="number" id="p-angle"></label>
-        <label>کجی X <input type="number" id="p-skewx" step="1"></label>
-        <label>کجی Y <input type="number" id="p-skewy" step="1"></label>
-        <label>گوشه (مستطیل) <input type="number" id="p-rx" min="0"></label>
-      </div>
-      <div class="row">
-        <button data-align="left">⇤</button><button data-align="center-h">⇔</button>
-        <button data-align="right">⇥</button><button data-align="top">⇧</button>
-        <button data-align="center-v">⇕</button><button data-align="bottom">⇩</button>
+        <button id="btn-layer-up" title="Bring forward">▲</button>
+        <button id="btn-layer-down" title="Send backward">▼</button>
+        <button id="btn-group">Group</button>
+        <button id="btn-ungroup">Ungroup</button>
+        <button id="btn-copy">Duplicate</button>
+        <button id="btn-del2" class="danger">Delete</button>
       </div>
     </section>
 
     <section class="panel" id="panel-type">
-      <h3>تایپوگرافی</h3>
-      <label>قلم <select id="t-family"></select></label>
-      <div class="grid2">
-        <label>وزن <select id="t-weight">
-          <option value="100">۱۰۰</option><option value="200">۲۰۰</option>
-          <option value="300">۳۰۰</option><option value="400" selected>۴۰۰</option>
-          <option value="500">۵۰۰</option><option value="600">۶۰۰</option>
-          <option value="700">۷۰۰</option><option value="800">۸۰۰</option>
-          <option value="900">۹۰۰</option></select></label>
-        <label>اندازه <input type="number" id="t-size" value="64" min="8"></label>
-        <label>ارتفاع خط <input type="number" id="t-lh" value="1.8" step="0.05" min="0.8"></label>
-        <label>جهت <select id="t-direction">
-          <option value="rtl" selected>راست‌به‌چپ (فارسی)</option>
-          <option value="ltr">چپ‌به‌راست (لاتین)</option></select></label>
+      <h3>Typography</h3>
+      <label>Font family <select id="t-family"></select></label>
+      <div class="grid3">
+        <label>Weight <select id="t-weight">
+          <option value="100">100</option><option value="200">200</option>
+          <option value="300">300</option><option value="400" selected>400</option>
+          <option value="500">500</option><option value="600">600</option>
+          <option value="700">700</option><option value="800">800</option>
+          <option value="900">900</option></select></label>
+        <label>Size <input type="number" id="t-size" value="64" min="6"></label>
+        <label>Line height <input type="number" id="t-lh" value="1.6" step="0.05" min="0.7"></label>
       </div>
-      <label>تراز <select id="t-align">
-        <option value="right" selected>راست (شروع)</option>
-        <option value="center">وسط</option>
-        <option value="left">چپ (پایان)</option></select></label>
-      <div class="grid2">
-        <label>رنگ متن <input type="color" id="t-color" value="#1d1a16"></label>
-        <label>فاصله‌ی حرف <input type="number" id="t-spacing" value="0" step="5"></label>
+      <div class="grid3">
+        <label>Direction <select id="t-direction">
+          <option value="ltr" selected>LTR (English)</option>
+          <option value="rtl">RTL (Persian)</option></select></label>
+        <label>Align <select id="t-align">
+          <option value="left" selected>Left</option>
+          <option value="center">Center</option>
+          <option value="right">Right</option></select></label>
+        <label>Letter spacing <input type="number" id="t-spacing" value="0" step="5"></label>
       </div>
-      <p class="hint" id="spacing-warn" hidden>⚠ فاصله‌ی حروف اتصال حروف فارسی را می‌شکند — برای متن فارسی روی صفر بماند.</p>
+      <div class="grid3">
+        <label>Text color <input type="color" id="t-color" value="#1d1a16"></label>
+        <label>Outline <input type="color" id="t-stroke" value="#ffffff"></label>
+        <label>Outline width <input type="number" id="t-strokew" value="0" min="0" max="20"></label>
+      </div>
+      <div class="grid2">
+        <label>Shadow blur <input type="number" id="t-shadow" value="0" min="0" max="60"></label>
+        <label>Background fill <input type="color" id="t-bg" value="#ffffff"></label>
+      </div>
+      <p class="hint" id="spacing-warn" hidden>⚠ Letter spacing breaks Persian letter joining — keep 0 for RTL text.</p>
+      <div class="row">
+        <button id="t-bold" class="ghost">B</button>
+        <button id="t-italic" class="ghost">I</button>
+        <button id="t-underline" class="ghost">U</button>
+        <button id="t-uppercase" class="ghost">AA</button>
+        <button id="t-clear-bg" class="ghost">no BG</button>
+      </div>
     </section>
 
-    <section class="panel" id="panel-colors">
-      <h3>پالت‌های سریع</h3>
+    <section class="panel" id="panel-props">
+      <h3>Transform &amp; Effects</h3>
+      <div class="grid3">
+        <label>Opacity % <input type="number" id="p-opacity" value="100" min="0" max="100"></label>
+        <label>Skew X <input type="number" id="p-skewx" value="0" step="1"></label>
+        <label>Skew Y <input type="number" id="p-skewy" value="0" step="1"></label>
+      </div>
+      <div class="grid3">
+        <label>Corner radius <input type="number" id="p-rx" value="0" min="0"></label>
+        <label>Stroke width <input type="number" id="p-strokew2" value="0" min="0" max="60"></label>
+        <label>Stroke color <input type="color" id="p-stroke2" value="#1d1a16"></label>
+      </div>
+      <div class="row">
+        <button id="btn-flip-h2">Flip H</button>
+        <button id="btn-flip-v2">Flip V</button>
+        <button id="btn-lock" title="Lock/unlock selection">Lock</button>
+        <button id="btn-hide" title="Hide/show selection">Hide</button>
+      </div>
+      <h4>Image adjustments <span class="hint-inline">(selected image)</span></h4>
+      <div class="grid3" id="img-controls">
+        <label>Brightness <input type="range" id="im-bright" min="0" max="200" value="100"></label>
+        <label>Contrast <input type="range" id="im-contrast" min="0" max="200" value="100"></label>
+        <label>Saturation <input type="range" id="im-sat" min="0" max="200" value="100"></label>
+        <label>Hue <input type="range" id="im-hue" min="0" max="360" value="0"></label>
+        <label>Blur <input type="range" id="im-blur" min="0" max="20" value="0"></label>
+        <label>Sharpen <input type="range" id="im-sharp" min="0" max="100" value="0"></label>
+      </div>
+      <div class="row">
+        <button id="im-gray">Grayscale</button>
+        <button id="im-sepia">Sepia</button>
+        <button id="im-invert">Invert</button>
+        <button id="im-crop">Crop to frame</button>
+        <button id="im-replace">Replace…</button>
+        <button id="im-reset">Reset</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-color">
+      <h3>Color &amp; Gradient</h3>
       <div class="swatches" id="swatches"></div>
+      <div class="row">
+        <button id="btn-recents-toggle">Recent</button>
+        <button id="btn-palettes">Palettes</button>
+        <button id="btn-gradient">Gradient…</button>
+        <button id="btn-eyedrop">Eyedropper</button>
+      </div>
+      <div id="recents-box" class="swatches" hidden></div>
+      <div id="palette-box" hidden>
+        <select id="palette-select"></select>
+        <div class="swatches" id="palette-swatches"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-doc">
+      <h3>Document</h3>
+      <div class="row">
+        <button id="btn-new2">New…</button>
+        <button id="btn-open2">Open…</button>
+        <button id="btn-save2">Save</button>
+        <button id="btn-saveas">Save As…</button>
+      </div>
+      <p class="hint">Projects are saved as <code>.pgd.json</code> — fully editable, images embedded.</p>
     </section>
   </aside>
 </main>
 
-<!-- ============ modals ============ -->
-<dialog id="dlg-doc" class="studio-dialog">
-  <h2>سند جدید</h2>
-  <div class="grid2">
-    <label>پیش‌تنظیم <select id="doc-preset">
-      <option value="1080x1350">اینستاگرام عمودی ۱۰۸۰×۱۳۵۰</option>
-      <option value="1080x1080">اینستاگرام مربع ۱۰۸۰×۱۰۸۰</option>
-      <option value="1080x1920">استوری/ریلز ۱۰۸۰×۱۹۲۰</option>
-      <option value="1280x720">کاور یوتیوب ۱۲۸۰×۷۲۰</option>
-      <option value="1920x1080">بنر وب ۱۹۲۰×۱۰۸۰</option>
-      <option value="2480x3508">A4 عمودی (۳۰۰dpi)</option>
-      <option value="3699x5201">A3 عمودی (۳۰۰dpi + خون‌ریزی)</option>
-      <option value="custom">سفارشی…</option>
-    </select></label>
-    <label>پهنا <input type="number" id="doc-w" value="1080"></label>
-    <label>بلندی <input type="number" id="doc-h" value="1350"></label>
-    <label>پس‌زمینه <input type="color" id="doc-bg" value="#ffffff"></label>
+<!-- ============ dialogs ============ -->
+<div id="start-screen" class="start-screen">
+  <div class="start-card">
+    <img class="start-logo" src="/resources/assets/icons/tabler/brush.svg" alt="">
+    <h1>Manual Studio</h1>
+    <p class="tagline">A local, offline, non-AI graphic design editor.<br>
+       Persian typography works inside the canvas — the interface stays English/LTR.</p>
+    <div class="start-actions">
+      <button id="start-new" class="primary">New blank canvas</button>
+      <button id="start-open">Open project…</button>
+      <button id="start-image">Open image…</button>
+      <button id="start-formats">Choose poster format…</button>
+      <button id="start-sample">Open sample design</button>
+      <button id="start-learn">Learn basic tools</button>
+    </div>
+    <p class="hint">Everything runs on your machine. Nothing is uploaded, ever.</p>
   </div>
-  <footer><button id="doc-cancel">انصراف</button><button id="doc-ok" class="primary">ایجاد</button></footer>
+</div>
+
+<dialog id="dlg-doc" class="studio-dialog">
+  <h2>New document</h2>
+  <div class="grid2">
+    <label>Poster format <select id="doc-preset">
+      <option value="1080x1350">Instagram portrait · 1080×1350</option>
+      <option value="1080x1080">Instagram square · 1080×1080</option>
+      <option value="1080x1920">Story / Reel · 1080×1920</option>
+      <option value="1280x720">YouTube thumbnail · 1280×720</option>
+      <option value="1920x1080">Web banner · 1920×1080</option>
+      <option value="2480x3508">A4 portrait · 300 dpi</option>
+      <option value="3699x5201">A3 portrait · 300 dpi + bleed</option>
+      <option value="4200x5910">A2 portrait · 300 dpi</option>
+      <option value="custom">Custom…</option>
+    </select></label>
+    <label>Width <input type="number" id="doc-w" value="1080"></label>
+    <label>Height <input type="number" id="doc-h" value="1350"></label>
+    <label>Background <input type="color" id="doc-bg" value="#ffffff"></label>
+  </div>
+  <footer><button id="doc-cancel">Cancel</button><button id="doc-ok" class="primary">Create</button></footer>
 </dialog>
 
 <dialog id="dlg-export" class="studio-dialog">
-  <h2>خروجی</h2>
+  <h2>Export</h2>
   <div class="grid2">
-    <label>قالب <select id="ex-format">
-      <option value="png">PNG</option><option value="jpg">JPG</option>
-      <option value="webp">WebP</option><option value="svg">SVG (ویرایش‌پذیر)</option>
-      <option value="pdf">PDF</option></select></label>
-    <label>مقیاس <select id="ex-scale">
-      <option value="1">۱×</option><option value="2" selected>۲×</option><option value="3">۳×</option>
+    <label>Format <select id="ex-format">
+      <option value="png">PNG (lossless)</option>
+      <option value="jpg">JPG</option>
+      <option value="webp">WebP</option>
+      <option value="svg">SVG (editable)</option>
+      <option value="pdf">PDF (raster image page)</option>
     </select></label>
+    <label>Scale <select id="ex-scale">
+      <option value="1">1×</option><option value="2" selected>2×</option><option value="3">3×</option>
+    </select></label>
+    <label>Area <select id="ex-area">
+      <option value="canvas">Whole canvas</option>
+      <option value="selection">Selection only</option>
+    </select></label>
+    <label>Transparent background <input type="checkbox" id="ex-transparent"></label>
   </div>
-  <p class="hint">PDF خروجی تصویری است (کاغذی از بوم) — برای متن‌بحرانی چاپ حرفه‌ای از خروجی‌های SVG/HTML ایجنت استفاده کنید. رنگ خروجی RGB است و CMYK نامیده نمی‌شود.</p>
-  <footer><button id="ex-cancel">انصراف</button><button id="ex-ok" class="primary">خروجی بگیر</button></footer>
+  <p class="hint" id="ex-note">PNG/JPG/WebP/PDF export raster images at the chosen scale. SVG keeps text and shapes editable. A vector-preserving PDF pipeline is on the roadmap (docs/EXPORT_GUIDE.md) — colors are RGB, never labeled CMYK.</p>
+  <footer><button id="ex-cancel">Cancel</button><button id="ex-ok" class="primary">Export</button></footer>
 </dialog>
 
 <dialog id="dlg-patterns" class="studio-dialog wide">
-  <h2>مولدهای الگو</h2>
+  <h2>Pattern generators</h2>
   <div class="gen-grid">
     <div class="gen-params">
-      <label>نوع <select id="gen-type">
-        <option value="topographic">توپوگرافیک</option><option value="mandala">ماندالا</option>
-        <option value="rosette">شمسه</option><option value="spirograph">اسپیروگراف</option>
-        <option value="guilloche">گیوشه</option><option value="blobs">لکه‌های ارگانیک</option>
-        <option value="waves">موج</option><option value="halftone">هافتون</option>
-        <option value="grid">شبکه</option><option value="tessellation">تسلاسیون شش‌ضلعی</option>
-        <option value="lattice">مشبک</option><option value="woven">بافت‌و‌تکت</option>
-        <option value="stars">ستاره‌ها</option>
-      </select></label>
+      <label>Type <select id="gen-type"></select></label>
       <div class="grid2">
-        <label>بذر <input type="number" id="gen-seed" value="7"></label>
-        <label>چگالی <input type="number" id="gen-density" value="0.5" step="0.1" min="0.1" max="1"></label>
-        <label>فاصله <input type="number" id="gen-spacing" value="40" step="4"></label>
-        <label>پیچیدگی <input type="number" id="gen-complexity" value="6" min="1" max="14"></label>
-        <label>رنگ <input type="color" id="gen-color" value="#16264C"></label>
-        <label>تأکید <input type="color" id="gen-accent" value="#D9A441"></label>
+        <label>Seed <input type="number" id="gen-seed" value="7"></label>
+        <label>Density <input type="number" id="gen-density" value="0.5" step="0.1" min="0.1" max="1"></label>
+        <label>Spacing <input type="number" id="gen-spacing" value="40" step="4"></label>
+        <label>Complexity <input type="number" id="gen-complexity" value="6" min="1" max="14"></label>
+        <label>Color <input type="color" id="gen-color" value="#16264C"></label>
+        <label>Accent <input type="color" id="gen-accent" value="#E8C46B"></label>
       </div>
       <div class="row">
-        <button id="gen-roll">بذر تازه</button>
-        <button id="gen-insert" class="primary">درج در بوم</button>
+        <button id="gen-roll">New seed</button>
+        <button id="gen-insert" class="primary">Insert on canvas</button>
       </div>
+      <p class="hint">Every SVG embeds its parameters (data-pattern) — exactly reproducible. Islamic-geometry presets are <b>algorithmic Girih-inspired patterns</b>, not historically verified artwork.</p>
     </div>
-    <iframe id="gen-preview" title="پیش‌نمایش الگو"></iframe>
+    <iframe id="gen-preview" title="Pattern preview"></iframe>
   </div>
 </dialog>
 
 <dialog id="dlg-assets" class="studio-dialog wide">
-  <h2>کتابخانه دارایی <span class="tag">۲۸۱ مورد — مجوز و ارجاع هر مورد در metadata</span></h2>
-  <input type="search" id="asset-search" placeholder="جستجو: گل، star، wave، feather …">
+  <h2>Asset library <span class="tag" id="asset-count"></span></h2>
+  <input type="search" id="asset-search" placeholder="Search: گل، برگ، star, wave, feather, frame …">
   <div class="asset-cats" id="asset-cats"></div>
   <div class="asset-grid" id="asset-grid"></div>
+  <p class="hint" id="asset-info">License and attribution are shown for every asset; raster inserts are marked as raster.</p>
 </dialog>
 
 <dialog id="dlg-fonts" class="studio-dialog wide">
-  <h2>مدیر فونت <span class="tag">فهرست محلی — هیچ فونتی جایی آپلود نمی‌شود</span></h2>
-  <input type="search" id="font-search" placeholder="جستجوی قلم…">
+  <h2>Font manager <span class="tag">local fonts — nothing is uploaded</span></h2>
+  <input type="search" id="font-search" placeholder="Search fonts…">
   <div id="font-list" class="font-list"></div>
-  <p class="hint">فونت‌های کاربر: فایل را در resources/fonts/incoming/ بگذارید و
-     <code>python3 agent/scripts/fonts/import_font.py resources/fonts/incoming/</code> را اجرا کنید؛
-     سپس <code>tools/build_fonts_json.py</code> و بازکردن دوباره استودیو.</p>
+  <p class="hint">Add your own fonts: drop files into <code>resources/fonts/incoming/</code>, run
+     <code>py -3 agent/scripts/fonts/import_font.py resources/fonts/incoming/</code>, then
+     <code>py -3 tools/build_fonts_json.py</code> and reload. Fonts stay USER_SUPPLIED until their license is verified.</p>
 </dialog>
 
 <dialog id="dlg-raster" class="studio-dialog wide">
-  <h2>ویرایشگر رستور — miniPaint <span class="tag">محلی، آفلاین، MIT</span></h2>
+  <h2>Raster editor — miniPaint <span class="tag">local, offline, MIT</span></h2>
   <div class="raster-bar">
-    <button id="mp-send">ارسال تصویر انتخاب‌شده به miniPaint</button>
-    <button id="mp-return" class="primary">بازگرداندن نتیجه به بوم</button>
+    <button id="mp-send">Send selected image to miniPaint</button>
+    <button id="mp-return" class="primary">Bring result back to canvas</button>
     <span id="mp-status" class="hint"></span>
+    <span id="mp-focus" class="focus-badge" hidden>miniPaint has keyboard focus</span>
   </div>
   <iframe id="mp-frame" title="miniPaint" src="vendor/minipaint/index.html"></iframe>
 </dialog>
 
 <dialog id="dlg-vector" class="studio-dialog wide">
-  <h2>ویرایشگر برداری — SVG-Edit <span class="tag">محلی، آفلاین، MIT</span></h2>
+  <h2>Vector editor — SVG-Edit <span class="tag">local, offline, MIT</span></h2>
   <div class="raster-bar">
-    <button id="sv-send">ارسال به SVG-Edit</button>
-    <button id="sv-return" class="primary">بازگرداندن به بوم</button>
+    <button id="sv-send">Send SVG to SVG-Edit</button>
+    <button id="sv-return" class="primary">Bring SVG back to canvas</button>
     <span id="sv-status" class="hint"></span>
+    <span id="sv-focus" class="focus-badge" hidden>SVG-Edit has keyboard focus</span>
   </div>
   <iframe id="sv-frame" title="SVG-Edit" src="vendor/svgedit/editor/iife-index.html"></iframe>
+</dialog>
+
+<dialog id="dlg-gradient" class="studio-dialog">
+  <h2>Gradient fill</h2>
+  <div class="grid2">
+    <label>From <input type="color" id="grad-from" value="#16264C"></label>
+    <label>To <input type="color" id="grad-to" value="#E8C46B"></label>
+    <label>Angle <input type="number" id="grad-angle" value="45"></label>
+    <label>Apply to <select id="grad-target">
+      <option value="fill">Fill</option><option value="stroke">Stroke</option></select></label>
+  </div>
+  <footer><button id="grad-cancel">Cancel</button><button id="grad-ok" class="primary">Apply</button></footer>
+</dialog>
+
+<dialog id="dlg-prefs" class="studio-dialog">
+  <h2>Preferences</h2>
+  <div class="grid2">
+    <label>Autosave (localStorage) <input type="checkbox" id="pref-autosave" checked></label>
+    <label>Interface language <select id="pref-lang">
+      <option value="en" selected>English (this build)</option>
+      <option value="fa" disabled>Persian — planned (NEXT_ITERATION)</option>
+    </select></label>
+  </div>
+  <p class="hint">A localization layer exists in the code; a full Persian UI ships in a later iteration.</p>
+  <footer><button id="prefs-close" class="primary">Close</button></footer>
+</dialog>
+
+<dialog id="dlg-about" class="studio-dialog">
+  <h2>About</h2>
+  <p><b>Manual Studio</b> — part of the open-source <i>persian-graphic-designer</i> project.</p>
+  <p class="hint">Local-first, offline, non-AI by design. The Agent product (separate) never connects here.
+     Canvas: fabric.js · Raster: miniPaint (MIT) · Vector: SVG-Edit (MIT) · PDF: jsPDF (MIT).</p>
+  <footer><button id="about-close" class="primary">Close</button></footer>
+</dialog>
+
+<dialog id="dlg-help" class="studio-dialog">
+  <h2>Basic tools</h2>
+  <table class="keys">
+    <tr><td>V / Esc</td><td>Select tool</td></tr><tr><td>T</td><td>Text (click canvas)</td></tr>
+    <tr><td>R / O / L</td><td>Rectangle / Ellipse / Line</td></tr>
+    <tr><td>Ctrl+D</td><td>Duplicate</td><td>Ctrl+G</td><td>Group</td></tr>
+    <tr><td>Ctrl+Shift+G</td><td>Ungroup</td><td>Del</td><td>Delete</td></tr>
+    <tr><td>Ctrl+Z / Ctrl+Shift+Z</td><td>Undo / Redo</td></tr>
+    <tr><td>Arrows</td><td>Nudge selection (Shift = 10px)</td></tr>
+    <tr><td>Ctrl+wheel</td><td>Zoom</td><td>Right-click</td><td>Context menu</td></tr>
+  </table>
+  <footer><button id="help-close" class="primary">Got it</button></footer>
 </dialog>
 
 <div id="toast" class="toast" hidden></div>
