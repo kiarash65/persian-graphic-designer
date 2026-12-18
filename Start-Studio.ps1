@@ -1,4 +1,4 @@
-# Start-Studio.ps1 — launch the Manual Studio on Windows (PowerShell 5.1+).
+# Start-Studio.ps1 - launch the Manual Studio on Windows (PowerShell 5.1+).
 # Works from the repository root OR from manual-studio/. No admin required.
 #
 #   .\Start-Studio.ps1                 (from root)
@@ -85,7 +85,7 @@ $url = "http://127.0.0.1:$Port/manual-studio/"
 $serverProc = $null
 
 Write-Host ""
-Write-Host "persian-graphic-designer — Manual Studio" -ForegroundColor Cyan
+Write-Host "persian-graphic-designer - Manual Studio" -ForegroundColor Cyan
 Write-Host "Repository root: $root"
 Write-Host "Offline and non-AI: no LLM, no API keys, no telemetry." -ForegroundColor DarkGray
 Write-Host ""

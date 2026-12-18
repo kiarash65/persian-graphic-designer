@@ -1,4 +1,4 @@
-# serve.ps1 — built-in PowerShell 5.1 static server (fallback when neither
+# serve.ps1 - built-in PowerShell 5.1 static server (fallback when neither
 # Node.js nor Python is installed). Loopback-only, UTF-8, traversal-safe.
 #
 #   .\tools\serve.ps1 [-Port 8077] [-Root <repo>] [-OpenBrowser]

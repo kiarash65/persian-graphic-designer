@@ -1,4 +1,4 @@
-# Start-Studio.ps1 (manual-studio copy) — delegates to the repository-root
+# Start-Studio.ps1 (manual-studio copy) - delegates to the repository-root
 # launcher so BOTH of these work identically:
 #   PS C:\...\persian-graphic-designer\>            .\Start-Studio.ps1
 #   PS C:\...\persian-graphic-designer\manual-studio\> .\Start-Studio.ps1

@@ -1,4 +1,4 @@
-# check-environment.ps1 — honest environment report (PASS/WARNING/FAIL/ACTION).
+# check-environment.ps1 - honest environment report (PASS/WARNING/FAIL/ACTION).
 # PowerShell 5.1 compatible. Never claims a dependency exists when it does not.
 $ErrorActionPreference = "Continue"
 function Line($status, $msg) {
