@@ -36,7 +36,7 @@ PERSIAN = [0x067E, 0x0686, 0x0698, 0x06AF, 0x06A9, 0x06CC, 0x0622, 0x0621, 0x060
 
 
 def main() -> int:
-    catalog = yaml.safe_load(open(CAT))
+    catalog = yaml.safe_load(open(CAT, encoding="utf-8"))
     failures = []
     checked = 0
     for e in catalog:

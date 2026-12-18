@@ -15,7 +15,9 @@ def run(*args, env_file=None):
     env = None
     if env_file:
         import os
-        env = dict(os.environ, ANTHIALGORITHM_HISTORY=str(env_file))
+        env = dict(os.environ, ANTIALGORITHM_HISTORY=str(env_file))  # must match
+        # the name history.py reads; the old ANTHIALGORITHM_* typo silently
+        # disabled tmp-file isolation and polluted the real history file
     return subprocess.run([PY, str(AA / args[0]), *args[1:]],
                           capture_output=True, text=True, cwd=str(AA), env=env)
 

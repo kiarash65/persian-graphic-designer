@@ -2,6 +2,7 @@
 # Exit code: 0 = every step passed, 1 = at least one step failed (consumed by
 # test-all.ps1 and by CI; a failing step can no longer be swallowed).
 $ErrorActionPreference = "Continue"
+$env:PYTHONUTF8 = "1"  # Windows consoles: UTF-8 file/stdio defaults
 $root = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
 Set-Location $root
 function Get-Py {
