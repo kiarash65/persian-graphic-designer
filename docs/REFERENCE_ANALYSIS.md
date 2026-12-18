@@ -30,9 +30,9 @@
 | [farsi-fonts/IRFonts](https://github.com/farsi-fonts/IRFonts) | SCICT-standardized set (IRZar, IRTitr, IRNazanin…) | per-font OFL (38 files in `licences/`) | valuable pointer, but many faces duplicate renamed commercial classics — treated with caution, not bundled |
 | [dastyar-io/dastkhat-font](https://github.com/dastyar-io/dastkhat-font) | Persian+Latin UI font built on Vazirmatn | OFL-1.1 | bundling candidate via dataset zips |
 | [saeed1339/Paya-font](https://github.com/saeed1339/Paya-font) | Persian/Arabic family on DejaVu+Vazir template | OFL-1.1 | TTFs at repo root, low activity |
-| [aminabedi68/Estedad](https://github.com/aminabedi68/Estedad) | Persian sans, 9 weights + variable | OFL-1.1 | static TTFs at `resources/fonts/ttf/` on branch `master` (direct downloads) |
+| [aminabedi68/Estedad](https://github.com/aminabedi68/Estedad) | Persian sans, 9 weights + variable | OFL-1.1 | static TTFs at upstream `resources/fonts/ttf/` on branch `master` (direct downloads) |
 | [aminabedi68/Mikhak](https://github.com/aminabedi68/Mikhak) | semi-handwriting Arabic-Latin, 9 weights | OFL-1.1 | same structure; DS1/DS2 dot-style variants |
-| [rastikerdar/vazirmatn](https://github.com/rastikerdar/vazirmatn) | the default Persian UI font (3.4k★) | OFL-1.1 (`OFL.txt`) | static TTFs at `resources/fonts/ttf/` |
+| [rastikerdar/vazirmatn](https://github.com/rastikerdar/vazirmatn) | the default Persian UI font (3.4k★) | OFL-1.1 (`OFL.txt`) | static TTFs at upstream `resources/fonts/ttf/` |
 | font-store (org) | IranNastaliq + X-legacy faces | OFL LICENSE verified in `font-IranNastaliq` | IranNastaliq redistributable under that repo's OFL; XB faces redistributable as the OFL/GPL versions shipped in APF zips (fontiran.com commercial versions must NOT be redistributed) |
 
 ## C. Synthesis — what we adopted, redesigned or rejected

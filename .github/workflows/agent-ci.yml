@@ -1,0 +1,77 @@
+# Agent CI — Persian Graphic Designer (product A)
+# Real quality gate: unit + fonts + AntiAlgorithm + rendered RTL + visual gate
+# + font catalog validation + poster QA over all 30 gallery posters.
+name: agent-ci
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agent-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install fonttools pyyaml pillow playwright pytest
+
+      - name: Install Chromium (offline rendering)
+        run: python -m playwright install chromium --with-deps
+
+      - name: Unit tests (checker logic, assets, pairing)
+        run: python -m pytest tests/agent/unit -q
+
+      - name: Font catalog unit tests
+        run: python -m pytest tests/agent/fonts -q
+
+      - name: AntiAlgorithm tests (--only, --seed, roughening)
+        run: python -m pytest tests/agent/antialgorithm -q
+
+      - name: Font catalog validation (585 files / 95 families)
+        run: python agent/scripts/fonts/validate_fonts.py
+
+      - name: Rendered RTL bidi cases (12, real Chromium render)
+        run: python tests/agent/rtl/render_rtl_cases.py
+
+      - name: Visual gate over agent samples + gallery
+        run: python tests/agent/visual/run_visual_checks.py
+
+      - name: Poster QA over all 30 gallery posters
+        run: python tests/agent/posters/poster_qa.py
+
+      - name: Output structure sanity (30 posters, reports present)
+        run: |
+          test "$(ls -d examples/gallery/poster-* | wc -l)" -eq 30
+          for p in examples/gallery/poster-*/; do
+            test -f "$p/poster.png" || { echo "missing $p/poster.png"; exit 1; }
+            test -f "$p/qa-report.json" || { echo "missing $p/qa-report.json"; exit 1; }
+          done
+          test -f tests/agent/reports/last-visual-check.json || true
+
+      - name: Upload QA reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-qa-reports
+          path: |
+            tests/agent/reports/
+            tests/agent/rtl/reports/
+            tests/agent/visual/reports/
+          if-no-files-found: ignore
+          retention-days: 14

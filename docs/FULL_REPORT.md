@@ -31,7 +31,8 @@ git push -u origin repair/windows-studio-quality
 
 | کامیت | پیام | وضعیت |
 | --- | --- | --- |
-| [`0af48a4`](https://github.com/kiarash65/persian-graphic-designer/commit/0af48a4) | docs: consolidated FULL_REPORT.md — every report/poster/design/test linked with exact GitHub URLs (branch links resolve after push) | 🟡 روی برنچ repair |
+| [`5281cbb`](https://github.com/kiarash65/persian-graphic-designer/commit/5281cbb) | merge: integrate v3 repair branch into main | 🟡 روی برنچ repair |
+| [`a7a6c44`](https://github.com/kiarash65/persian-graphic-designer/commit/a7a6c44) | docs: consolidated FULL_REPORT.md — every report/poster/design/test linked with exact GitHub URLs (223 branch links verified against the working tree) | 🟡 روی برنچ repair |
 | [`4fbeacc`](https://github.com/kiarash65/persian-graphic-designer/commit/4fbeacc) | feat(M7-M9): 30-poster gallery + 10 manual Studio designs + honest v3 reports + local-only testing | 🟡 روی برنچ repair |
 | [`c81b26c`](https://github.com/kiarash65/persian-graphic-designer/commit/c81b26c) | fix(M5+M6): font importer license gate; AntiAlgorithm --only isolation, reproducible --seed, Bezier roughening + local AA test suite | 🟡 روی برنچ repair |
 | [`cea03af`](https://github.com/kiarash65/persian-graphic-designer/commit/cea03af) | feat(M2-M4): Manual Studio professional rebuild — English/LTR UI, 18/18 GUI tests green | 🟡 روی برنچ repair |
@@ -42,7 +43,6 @@ git push -u origin repair/windows-studio-quality
 | [`ca1f69f`](https://github.com/kiarash65/persian-graphic-designer/commit/ca1f69f) | feat(Part C): shared non-AI resources — 12 Latin companion fonts + 281 curated assets | 🟡 روی برنچ repair |
 | [`9c95fc9`](https://github.com/kiarash65/persian-graphic-designer/commit/9c95fc9) | refactor: two-product monorepo — agent/, resources/, examples/agent-generated, tests/agent | 🟡 روی برنچ repair |
 | [`d06daf4`](https://github.com/kiarash65/persian-graphic-designer/commit/d06daf4) | docs: EN+FA documentation, reference analysis, feature origin map, font catalog | 🟡 روی برنچ repair |
-| [`b231a11`](https://github.com/kiarash65/persian-graphic-designer/commit/b231a11) | feat: engine tooling, QA suite and 10 finished sample designs | 🟡 روی برنچ repair |
 
 ## ۲) شروع سریع (ویندوز)
 
@@ -73,7 +73,7 @@ git push -u origin repair/windows-studio-quality
 | `docs/ASSET_LIBRARY.md` | کتابخانه‌ی دارایی‌ها (281 آیتم، دوزبانه) | 🟡 https://github.com/kiarash65/persian-graphic-designer/blob/repair/windows-studio-quality/docs/ASSET_LIBRARY.md |
 | `docs/ASSET_LICENSES.md` | ماتریس لایسنس‌ها و آن‌هایی که دانلود نشدند | 🟡 https://github.com/kiarash65/persian-graphic-designer/blob/repair/windows-studio-quality/docs/ASSET_LICENSES.md |
 | `docs/ARTWORK_GALLERY.md` | لینک به گالری | 🟡 https://github.com/kiarash65/persian-graphic-designer/blob/repair/windows-studio-quality/docs/ARTWORK_GALLERY.md |
-| `docs/ATTRIBUTION.md` | ارجاع AntiAlgorithm به evocative adaptation | ⚪ در این نسخه نیست |
+| `docs/ATTRIBUTION.md` | ارجاع AntiAlgorithm به evocative adaptation | 🟡 https://github.com/kiarash65/persian-graphic-designer/blob/repair/windows-studio-quality/docs/ATTRIBUTION.md |
 | `docs/FONT_INSTALLATION.md` | نصب/افزودن فونت | 🟡 https://github.com/kiarash65/persian-graphic-designer/blob/repair/windows-studio-quality/docs/FONT_INSTALLATION.md |
 | `docs/CUSTOM_FONTS.md` | گردش‌کار فونت کاربر (USER_SUPPLIED تا اثبات لایسنس) | 🟡 https://github.com/kiarash65/persian-graphic-designer/blob/repair/windows-studio-quality/docs/CUSTOM_FONTS.md |
 | `CHANGELOG.md` | تاریخچه‌ی تغییرات نسخه‌ها | 🟡 https://github.com/kiarash65/persian-graphic-designer/blob/repair/windows-studio-quality/CHANGELOG.md |

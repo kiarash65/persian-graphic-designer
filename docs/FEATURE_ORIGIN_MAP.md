@@ -16,13 +16,13 @@ checked during research (see REFERENCE_ANALYSIS.md).
 | Real-pixel contrast + overlap QA | `agent/scripts/validate/check_design.py` | posterskill (measurement QA), MohamedBayan (region QA, dpi floor) | pixel-sampled contrast incl. decorative layers; ancestor-aware overlap |
 | Persian orthography checker | `agent/scripts/validate/check_orthography.py` | ali2000hos/persian-writing (`fa_lint.py` concept) | design-copy focus: ZWNJ, ی/ک, digits, punctuation, thousands separator «٬», shared «!» codepoint |
 | Register/tone + anti-AI-tell rules | `skills/persian-writing` | ali2000hos/persian-writing (register taxonomy) | adapted to graphic copy (headlines, CTA) |
-| RTL structural principles | `skills/rtl-design` | Baghlani/rtl-design | + rendered 12-case stress suite (`tests/rtl/render_rtl_cases.py`) |
+| RTL structural principles | `skills/rtl-design` | Baghlani/rtl-design | + rendered 12-case stress suite (`tests/agent/rtl/render_rtl_cases.py`) |
 | Bidi islands (`<bdi>`, isolate) | template + rtl-design skill | Baghlani/rtl-design, W3C/i18n practice | enforced by `validate_rtl.py` per-text-node scan |
 | Font discovery from APF dataset | `agent/scripts/fonts/discover_and_download.py` | alr-rashidi/Awesome-Persian-Fonts `data/fonts.json` | license-gated bundling, fontTools validation, Persian coverage check, dedupe by sha256 |
 | Full static weights (Vazirmatn/Estedad/Mikhak) | same script (DIRECT list) | official repos (rastikerdar, aminabedi68) | branch/path fixes verified live (master, fonts/ttf) |
-| Per-family license shipping | `resources/resources/fonts/licenses/**`, `fill_license_texts.py` | OFL/Google Fonts practice | canonical SPDX texts + provenance headers for dataset zips lacking license files |
-| Font catalog schema | `resources/resources/fonts/catalog/fonts.yaml` | APF metadata, google/fonts METADATA | + coverage results, hashes, license_status classes |
-| Specimen gallery | `resources/resources/fonts/specimens/gallery.html` | FontBaz preview site, google/fonts specimens | same test strings for all families, filter UI, license badges |
+| Per-family license shipping | `resources/fonts/licenses/**`, `fill_license_texts.py` | OFL/Google Fonts practice | canonical SPDX texts + provenance headers for dataset zips lacking license files |
+| Font catalog schema | `resources/fonts/catalog/fonts.yaml` | APF metadata, google/fonts METADATA | + coverage results, hashes, license_status classes |
+| Specimen gallery | `resources/fonts/specimens/gallery.html` | FontBaz preview site, google/fonts specimens | same test strings for all families, filter UI, license badges |
 | Pairing engine | `agent/scripts/fonts/pairing.py` | typography practice (no direct source) | category-distance scoring + Persian-coverage compatibility |
 | User font import workflow | `agent/scripts/fonts/import_font.py` (font:add) | brief requirement | USER_SUPPLIED status, trash-not-delete removal, git-ignored local dir |
 | Brand profiles | `brands/*.yaml` | ArnavPuri design-context | YAML schema + contrast-verified pairs + sample marked fictional |

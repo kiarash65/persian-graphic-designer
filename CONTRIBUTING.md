@@ -9,8 +9,8 @@ keep both when it changes user-facing behavior).
 git clone https://github.com/kiarash65/persian-graphic-designer.git
 cd persian-graphic-designer
 bash scripts/setup.sh
-python -m pytest tests/unit tests/fonts -q
-python tests/visual/run_visual_checks.py
+python -m pytest tests/agent/unit tests/agent/fonts -q
+python tests/agent/visual/run_visual_checks.py
 ```
 
 ## Ground rules
@@ -41,9 +41,9 @@ Awesome-Persian-Fonts dataset) or import user fonts via
 
 ## Tests
 
-- `tests/unit` — checker logic, assets, pairing
-- `tests/fonts` — catalog integrity, coverage, licenses
-- `tests/rtl` — 12 rendered bidi stress cases + contact sheet
-- `tests/visual` — full QA gate over every example design
+- `tests/agent/unit` — checker logic, assets, pairing
+- `tests/agent/fonts` — catalog integrity, coverage, licenses
+- `tests/agent/rtl` — 12 rendered bidi stress cases + contact sheet
+- `tests/agent/visual` — full QA gate over every example design
 
 CI runs all of them on every push (`.github/workflows/ci.yml`).

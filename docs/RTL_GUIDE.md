@@ -14,7 +14,7 @@ insets on an element resolve against **its own** writing mode. An element with
 `direction: ltr` inside an RTL page treats `inset-inline-end` as the *right*
 edge, not the left. If you set `direction` on a positioned element, use
 `<bdi>` for its content instead and let the element inherit RTL — see
-`examples/04-product-ad/design.html` (the `N°04 — 50ml` badge).
+`examples/agent-generated/04-product-ad/design.html` (the `N°04 — 50ml` badge).
 
 ## Full-width absolute strips in RTL
 
@@ -34,7 +34,7 @@ amount (observed x = −96 in our QA). Correct form:
 | Numbers with direction semantics (٪, +, ×, dates as stored) | `<bdo dir="ltr">+۳۵٪</bdo>` or Persian digits directly |
 | Hash tags with underscores | `<bdi dir="ltr">#پوستر_فارسی</bdi>` |
 
-Classic failures (all covered by `tests/rtl/render_rtl_cases.py`, 12 cases):
+Classic failures (all covered by `tests/agent/rtl/render_rtl_cases.py`, 12 cases):
 
 - Parentheses flip: «(Stable)» becomes «)Stable(» — solved by `<bdi>`.
 - Trailing punctuation jumps to the wrong side after a URL.
@@ -56,7 +56,7 @@ Classic failures (all covered by `tests/rtl/render_rtl_cases.py`, 12 cases):
 
 ```bash
 python3 agent/scripts/validate/validate_rtl.py design.html   # structural checks
-python3 tests/rtl/render_rtl_cases.py                  # 12 rendered cases + contact sheet
+python3 tests/agent/rtl/render_rtl_cases.py                  # 12 rendered cases + contact sheet
 ```
 
 Then read `tests/agent/screenshots/rtl-cases-sheet.jpg` — DOM checks prove structure,

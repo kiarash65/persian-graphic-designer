@@ -1,0 +1,122 @@
+# Manual Studio CI — runs on a real Windows runner with Windows PowerShell 5.1
+# (shell: powershell, NOT pwsh). Exercises the real launcher, the real local
+# server, the PS 5.1 syntax of every repo .ps1, and the full test chain from
+# the real entry point tools/windows/test-all.ps1.
+name: studio-windows-ci
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: studio-windows-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: powershell   # Windows PowerShell 5.1 — the documented target shell
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Environment report (fail on FAIL lines only)
+        run: |
+          $out = & (Join-Path $env:GITHUB_WORKSPACE "tools\windows\check-environment.ps1")
+          $out | ForEach-Object { Write-Host $_ }
+          $fails = $out | Where-Object { $_ -match '\bFAIL\b' }
+          if ($fails) {
+            Write-Host "ENVIRONMENT FAILURES:" -ForegroundColor Red
+            $fails | ForEach-Object { Write-Host "  $_" -ForegroundColor Red }
+            exit 1
+          }
+
+      - name: PowerShell 5.1 syntax gate over every repo .ps1
+        run: |
+          $bad = 0
+          $files = Get-ChildItem -Path $env:GITHUB_WORKSPACE -Recurse -Filter *.ps1 |
+                   Where-Object { $_.FullName -notmatch '\\vendor\\' }
+          foreach ($f in $files) {
+            $tokens = $null; $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile(
+              $f.FullName, [ref]$tokens, [ref]$errors) | Out-Null
+            if ($errors -and $errors.Count -gt 0) {
+              Write-Host "SYNTAX ERRORS in $($f.FullName):" -ForegroundColor Red
+              $errors | ForEach-Object { Write-Host "  $($_.Message)" -ForegroundColor Red }
+              $bad++
+            }
+          }
+          Write-Host "checked $($files.Count) .ps1 files; $bad with syntax errors"
+          if ($bad -gt 0) { exit 1 }
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install fonttools pyyaml pillow playwright pytest
+
+      - name: Install Chromium for Playwright
+        run: python -m playwright install chromium
+
+      - name: Launcher smoke test (Start-Studio.ps1 -NoBrowser, real server up)
+        run: |
+          $p = Start-Process powershell -PassThru -WindowStyle Hidden -ArgumentList @(
+            "-NoProfile", "-ExecutionPolicy", "Bypass",
+            "-File", (Join-Path $env:GITHUB_WORKSPACE "Start-Studio.ps1"), "-NoBrowser")
+          $ready = $false
+          for ($i = 0; $i -lt 60; $i++) {
+            try {
+              $r = Invoke-WebRequest -Uri "http://127.0.0.1:8077/manual-studio/" -UseBasicParsing -TimeoutSec 2
+              if ($r.StatusCode -eq 200) { $ready = $true; break }
+            } catch { Start-Sleep -Milliseconds 500 }
+          }
+          if (-not $ready) {
+            Write-Host "LAUNCHER FAILED: server never answered on 8077" -ForegroundColor Red
+            Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+            exit 1
+          }
+          Write-Host "LAUNCHER OK: http://127.0.0.1:8077/manual-studio/ answered 200"
+          Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+
+      - name: Kill leftover server processes
+        if: always()
+        run: |
+          Get-CimInstance Win32_Process -ErrorAction SilentlyContinue |
+            Where-Object { $_.CommandLine -match 'serve\.(mjs|py|ps1)' } |
+            ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
+
+      - name: Full test chain (tools/windows/test-all.ps1 — agent + studio GUI + posters)
+        run: |
+          & (Join-Path $env:GITHUB_WORKSPACE "tools\windows\test-all.ps1")
+          if ($LASTEXITCODE -ne $null -and $LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: GUI report sanity (all steps must pass, zero console errors)
+        run: |
+          $rep = Join-Path $env:GITHUB_WORKSPACE "tests\manual-studio\reports\gui-report.json"
+          if (-not (Test-Path $rep)) { Write-Host "missing gui-report.json"; exit 1 }
+          $j = Get-Content $rep -Raw | ConvertFrom-Json
+          Write-Host "gui-report: $($j.passed)/$($j.total) passed, console errors: $($j.console_errors)"
+          if ($j.passed -ne $j.total) { exit 1 }
+          if ($j.console_errors -ne 0) { exit 1 }
+
+      - name: Upload Windows test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: studio-windows-qa
+          path: |
+            tests/manual-studio/reports/
+            tests/manual-studio/screenshots/
+            tests/agent/reports/
+          if-no-files-found: ignore
+          retention-days: 14
