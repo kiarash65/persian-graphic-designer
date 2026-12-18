@@ -31,6 +31,7 @@ git push -u origin repair/windows-studio-quality
 
 | کامیت | پیام | وضعیت |
 | --- | --- | --- |
+| [`a6edf0c`](https://github.com/kiarash65/persian-graphic-designer/commit/a6edf0c) | fix+ci: quality-gate repairs, GitHub Actions rebuilt as real quality gates | 🟡 روی برنچ repair |
 | [`5281cbb`](https://github.com/kiarash65/persian-graphic-designer/commit/5281cbb) | merge: integrate v3 repair branch into main | 🟡 روی برنچ repair |
 | [`a7a6c44`](https://github.com/kiarash65/persian-graphic-designer/commit/a7a6c44) | docs: consolidated FULL_REPORT.md — every report/poster/design/test linked with exact GitHub URLs (223 branch links verified against the working tree) | 🟡 روی برنچ repair |
 | [`4fbeacc`](https://github.com/kiarash65/persian-graphic-designer/commit/4fbeacc) | feat(M7-M9): 30-poster gallery + 10 manual Studio designs + honest v3 reports + local-only testing | 🟡 روی برنچ repair |
@@ -42,7 +43,6 @@ git push -u origin repair/windows-studio-quality
 | [`3c5a170`](https://github.com/kiarash65/persian-graphic-designer/commit/3c5a170) | feat(Part B): Manual Studio — independent offline non-AI graphic editor | 🟢 روی main |
 | [`ca1f69f`](https://github.com/kiarash65/persian-graphic-designer/commit/ca1f69f) | feat(Part C): shared non-AI resources — 12 Latin companion fonts + 281 curated assets | 🟡 روی برنچ repair |
 | [`9c95fc9`](https://github.com/kiarash65/persian-graphic-designer/commit/9c95fc9) | refactor: two-product monorepo — agent/, resources/, examples/agent-generated, tests/agent | 🟡 روی برنچ repair |
-| [`d06daf4`](https://github.com/kiarash65/persian-graphic-designer/commit/d06daf4) | docs: EN+FA documentation, reference analysis, feature origin map, font catalog | 🟡 روی برنچ repair |
 
 ## ۲) شروع سریع (ویندوز)
 
