@@ -14,6 +14,13 @@ Run: python3 tests/rtl/render_rtl_cases.py
 """
 import json
 import sys
+
+# Windows consoles default to a legacy codepage (cp1252) that cannot
+# encode the check/cross glyphs below; forcing UTF-8 keeps the output
+# intact on any console (errors=replace prevents hard crashes).
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright

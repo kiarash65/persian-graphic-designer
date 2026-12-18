@@ -8,6 +8,13 @@ test auto-starts one if the port is quiet.
 """
 import json
 import sys
+
+# Windows consoles default to a legacy codepage (cp1252) that cannot
+# encode the check/cross glyphs below; forcing UTF-8 keeps the output
+# intact on any console (errors=replace prevents hard crashes).
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 import time
 from pathlib import Path
 
