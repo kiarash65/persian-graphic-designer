@@ -139,6 +139,31 @@ def check_parity():
     print("5. FA/EN parity checked")
 
 
+def check_workflows():
+    """Semantic YAML check of .github/workflows: real triggers, timeouts, and
+    NO continue-on-error anywhere (a textual grep for that string would match
+    its own source inside quality-gate.yml — actual YAML keys are checked)."""
+    try:
+        import yaml
+    except ImportError:
+        fails.append("workflow check needs pyyaml (pip install pyyaml)")
+        return
+    for f in sorted((ROOT / ".github/workflows").glob("*.yml")):
+        d = yaml.safe_load(f.read_text(encoding="utf-8"))
+        on = d.get(True) or d.get("on") or {}
+        for trig in ("pull_request", "workflow_dispatch"):
+            if trig not in on:
+                fails.append(f"workflow {f.name}: missing trigger {trig}")
+        for jn, jb in d.get("jobs", {}).items():
+            if "timeout-minutes" not in jb:
+                fails.append(f"workflow {f.name} job {jn}: missing timeout-minutes")
+            for st in jb.get("steps", []):
+                if st.get("continue-on-error") is True:
+                    fails.append(f"workflow {f.name} step '{st.get('name')}': "
+                                 "continue-on-error masks failures")
+    print("6. workflow semantics checked (triggers, timeouts, no masked failures)")
+
+
 def main() -> int:
     files = tracked_files()
     check_links()
@@ -146,6 +171,7 @@ def main() -> int:
     check_junk(files)
     check_structure()
     check_parity()
+    check_workflows()
     print(f"\nGATE RESULT: {'GREEN' if not fails else 'RED'} — {len(fails)} failure(s)")
     for f in fails:
         print(" -", f)

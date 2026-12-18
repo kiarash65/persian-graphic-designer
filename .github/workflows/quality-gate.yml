@@ -27,19 +27,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Quality gate (links, secrets, junk, structure, FA/EN parity)
-        run: python tools/qa/quality_gate.py
+      - name: Install pyyaml (semantic workflow check)
+        run: pip install pyyaml
 
-      - name: Workflows sanity (real triggers, no masked failures)
-        run: |
-          for f in .github/workflows/*.yml; do
-            grep -q "pull_request:" "$f" || { echo "missing pull_request trigger in $f"; exit 1; }
-            grep -q "workflow_dispatch" "$f" || { echo "missing workflow_dispatch in $f"; exit 1; }
-            if grep -qE "continue-on-error:\s*true" "$f"; then
-              echo "continue-on-error:true found in $f — failures must not be masked"; exit 1
-            fi
-            if grep -qE "timeout-minutes:" "$f"; then :; else
-              echo "missing timeout in $f"; exit 1
-            fi
-          done
-          echo "workflow sanity OK"
+      - name: Quality gate (links, secrets, junk, structure, parity, workflow semantics)
+        run: python tools/qa/quality_gate.py
