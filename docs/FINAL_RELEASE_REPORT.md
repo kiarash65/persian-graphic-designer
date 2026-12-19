@@ -1,6 +1,6 @@
 # گزارش نهایی انتشار — v3 + تحول استودیو و کلکسیون ۵۰۰ فونت (PR #2)
 
-تاریخ: 2026-12-19 · وضعیت: **PR #2 MERGED** · main نهایی: `4c7f3e891aa2`
+تاریخ: 2026-12-19 · وضعیت: **PR #2 MERGED** · main نهایی: `345aca018957`
 
 > هر نتیجه در این گزارش از خروجی واقعی ابزارها/API گیت‌هاب است؛ هیچ تست اجرا‌نشده PASS اعلام نشده.
 
@@ -12,7 +12,7 @@
 
 - **PR #1 (MERGED, merge commit):** [https://github.com/kiarash65/persian-graphic-designer/pull/1](https://github.com/kiarash65/persian-graphic-designer/pull/1) — method: merge (بدون squash، بدون force-push)
 - شاخه‌ی integration: ۷ کامیت کیفیت روی ادغام کامل repair (۵ کامیت: `d3f26d5→a7a6c44`)
-- merge commit روی main: `4c7f3e891aa2` — [مشاهده](https://github.com/kiarash65/persian-graphic-designer/commit/4c7f3e891aa29d935d0a5da227a4036014a927ed)
+- merge commit روی main: `345aca018957` — [مشاهده](https://github.com/kiarash65/persian-graphic-designer/commit/345aca0189576c01a11f91e3f599d5355c69f9ca)
 
 ## ۳) حجم تغییرات و قابلیت‌های منتقل‌شده
 
@@ -60,7 +60,7 @@
 
 **GitHub Actions روی PR #2 head (`1a927e5`):** هر ۳ SUCCESS در راند اول — agent-ci [run 50496718557](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50496718557) · quality-gate [run 50496718511](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50496718511) · studio-windows-ci [run 50496718543](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50496718543)
 
-**GitHub Actions روی main (`4c7f3e891aa2`):** هر ۳ SUCCESS — agent-ci [run 50349110920](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50349110920) · quality-gate [run 50349110705](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50349110705) · studio-windows-ci [run 50349110696](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50349110696)
+**GitHub Actions روی main پس از ادغام PR #2 (`f24e321`):** هر ۳ SUCCESS — agent-ci [run 50497264610](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50497264610) · quality-gate [run 50497264588](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50497264588) · studio-windows-ci [run 50497264640](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50497264640)
 
 ## ۶) وضعیت Windows PowerShell 5.1
 
@@ -73,7 +73,7 @@
 
 ## ۸) SHA نهایی main و Runهای آن
 
-- main پس از ادغام: `4c7f3e891aa29d935d0a5da227a4036014a927ed` (verified با fetch) — هر ۳ workflow روی همین SHA سبز (لینک‌ها بخش ۵)
+- main پس از ادغام: `345aca0189576c01a11f91e3f599d5355c69f9ca` (verified با fetch) — هر ۳ workflow روی همین SHA سبز (لینک‌ها بخش ۵)
 - کامیت مستندات بعد از این گزارش نیز همان ۳ workflow را اجرا می‌کند؛ سبزی آن در پیام پایانی تأیید می‌شود
 
 ## ۹) مشکلات باقی‌مانده
@@ -91,4 +91,4 @@
 
 ---
 
-*تولید خودکار از git + GitHub API واقعی — 4c7f3e891aa2*
+*تولید خودکار از git + GitHub API واقعی — 345aca018957*
