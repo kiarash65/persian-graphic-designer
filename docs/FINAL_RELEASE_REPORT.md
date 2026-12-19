@@ -1,6 +1,6 @@
-# گزارش نهایی انتشار — v0.2.0: گالری اختصاصی + Release رسمی (PR #4)
+# گزارش نهایی انتشار — v0.3.0: استودیوی دستی v2 (کتابخانه‌ی ۲۳ پلت) + Release رسمی (PR #5)
 
-تاریخ: 2026-12-19 · وضعیت: **PR #4 MERGED + RELEASE v0.2.0 منتشر شد** · main نهایی: `7c3da20f7101`
+تاریخ: 2026-12-19 · وضعیت: **PR #5 MERGED + RELEASE v0.3.0 منتشر شد** · main نهایی: `a44b08c71184`
 
 > هر نتیجه در این گزارش از خروجی واقعی ابزارها/API گیت‌هاب است؛ هیچ تست اجرا‌نشده PASS اعلام نشده.
 
@@ -12,11 +12,11 @@
 
 - **PR #1 (MERGED, merge commit):** [https://github.com/kiarash65/persian-graphic-designer/pull/1](https://github.com/kiarash65/persian-graphic-designer/pull/1) — method: merge (بدون squash، بدون force-push)
 - شاخه‌ی integration: ۷ کامیت کیفیت روی ادغام کامل repair (۵ کامیت: `d3f26d5→a7a6c44`)
-- merge commit روی main: `7c3da20f7101` — [مشاهده](https://github.com/kiarash65/persian-graphic-designer/commit/7c3da20f710169cef4048737091c79eddfe12302)
+- merge commit روی main: `a44b08c71184` — [مشاهده](https://github.com/kiarash65/persian-graphic-designer/commit/a44b08c71184c1d87d25949a4c62b331a41c537c)
 
 ## ۳) حجم تغییرات و قابلیت‌های منتقل‌شده
 
-- `2961 files changed, 77466 insertions(+), 1938 deletions(-)` (main اولیه → main نهایی)
+- `2964 files changed, 78091 insertions(+), 1939 deletions(-)` (main اولیه → main نهایی)
 - گالری: 30 پوستر رندر واقعی + QA ۳۰/۳۰ · طرح‌های دستی: 10 اثر
 - **فونت‌ها: 430 خانواده / 1076 فایل کاتالوگ** (۷۱ OFL/GPL/Apache با فایل مجوز + ۳۳۵ user-supplied با PROVENANCE صادقانه)؛ استودیو 418 خانواده می‌بیند؛ CSS موتور agent: ۶۲۳ قانون
 - **استودیو**: رابط فارسی/RTL کامل، مدیر فونت نسخه ۲ (چیپ دسته + جست‌وجو + اعمال روی انتخاب)، پوستر نمونه فارسی، ۲۱ آیکون واقعی toolbar، دیالوگ نام، coerce امن اعداد — gui_test ۲۰/۲۰ با صفر خطای کنسول
@@ -36,6 +36,7 @@
 | [`6aa1b13`](https://github.com/kiarash65/persian-graphic-designer/commit/6aa1b13) | رفع باگ ریشه‌ای بوم: یک خط CSS لایه‌ی تعامل fabric را مات سفید کرده بود — مدل/خروجی درست، کاربر سفیدِ خالی می‌دید (اثبات با probe پیکسلی) + دیالوگ «قالب‌های آماده» با ۸ سبک |
 | [`8b815c8`](https://github.com/kiarash65/persian-graphic-designer/commit/8b815c8) | گالری شاهکار: ۸ پوستر چندسبک (۱۳–۲۰) با رندر موتور و QA زنده؛ poster_qa ۴۸/۴۸؛ دروازه‌ی بصری ۲۳/۲۳؛ README دوزبانه با گالری |
 | [`672a993`](https://github.com/kiarash65/persian-graphic-designer/commit/672a993) | انتشار v0.2.0: صفحه‌ی گالری اختصاصی examples/GALLERY.md + لینک یک‌کلیکی در دو README + ورودی CHANGELOG |
+| [`0e94ef5`](https://github.com/kiarash65/persian-graphic-designer/commit/0e94ef5) | استودیوی دستی v2: کتابخانه‌ی ۲۳ پلت در ۵ دسته با پیش‌نمایش رندر زنده، snap لبه‌ای، کلیپ‌بورد، ۸ میان‌بر، تراز سریع؛ GUI ۲۱/۲۱ صفر خطا |
 | [`ae87c59`](https://github.com/kiarash65/persian-graphic-designer/commit/ae87c59) | کلکسیون ۵۰۰ فونت: ۳۳۵ خانواده‌ی جدید/۴۹۱ فایل، فقط IranNastaliq تکراری؛ PROVENANCE صادقانه به‌جای EULA قلابی |
 | [`1a927e5`](https://github.com/kiarash65/persian-graphic-designer/commit/1a927e5) | تحول استودیو: ۱۸ آیکون ۴۰۴شده → ۲۱ SVG تازه؛ UI فارسی/RTL کامل؛ مدیر فونت v2؛ پوستر نمونه؛ gui_test ۲۰/۲۰ |
 | [`a6edf0c`](https://github.com/kiarash65/persian-graphic-designer/commit/a6edf0c) | quality-gate repairs + 3 workflowهای جدید + صداقت exit-code در ps1 |
@@ -61,9 +62,9 @@
 | Studio GUI | 18/18، console errors: 0 | **PASS** |
 | Quality gate | GREEN — 0 failure | **PASS** |
 
-**GitHub Actions روی PR #4 head (`672a993`):** هر ۳ SUCCESS در راند اول — agent-ci [run 50504322068](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50504322068) · quality-gate [run 50504321986](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50504321986) · studio-windows-ci [run 50504321979](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50504321979)
+**GitHub Actions روی PR #5 head (`0e94ef5`):** هر ۳ SUCCESS در راند اول — agent-ci [run 50532536864](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50532536864) · quality-gate [run 50532536844](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50532536844) · studio-windows-ci [run 50532536850](https://github.com/kiarash65/persian-graphic-designer/actions/runs/50532536850)
 
-**Release رسمی:** [v0.2.0 — گالری شاهکار + قالب‌های آماده استودیو + رفع باگ بوم](https://github.com/kiarash65/persian-graphic-designer/releases/tag/v0.2.0) — تگ روی merge commit PR #4
+**Release رسمی:** [v0.3.0 — استودیوی دستی v2: کتابخانه‌ی ۲۳ پلت + گردش‌کار سریع‌تر](https://github.com/kiarash65/persian-graphic-designer/releases/tag/v0.3.0) — تگ روی merge commit PR #5
 
 ## ۶) وضعیت Windows PowerShell 5.1
 
@@ -71,12 +72,12 @@
 
 ## ۷) PR
 
-- لینک: [https://github.com/kiarash65/persian-graphic-designer/pull/4](https://github.com/kiarash65/persian-graphic-designer/pull/4) — state: **merged** · merge commit: `7c3da20f7101`
+- لینک: [https://github.com/kiarash65/persian-graphic-designer/pull/5](https://github.com/kiarash65/persian-graphic-designer/pull/5) — state: **merged** · merge commit: `a44b08c71184`
 - PR #1 (ادغام v3 پیشین): [https://github.com/kiarash65/persian-graphic-designer/pull/1](https://github.com/kiarash65/persian-graphic-designer/pull/1) — merged
 
 ## ۸) SHA نهایی main و Runهای آن
 
-- main پس از ادغام: `7c3da20f710169cef4048737091c79eddfe12302` (verified با fetch) — هر ۳ workflow روی همین SHA سبز (لینک‌ها بخش ۵)
+- main پس از ادغام: `a44b08c71184c1d87d25949a4c62b331a41c537c` (verified با fetch) — هر ۳ workflow روی همین SHA سبز (لینک‌ها بخش ۵)
 - کامیت مستندات بعد از این گزارش نیز همان ۳ workflow را اجرا می‌کند؛ سبزی آن در پیام پایانی تأیید می‌شود
 
 ## ۹) مشکلات باقی‌مانده
@@ -94,4 +95,4 @@
 
 ---
 
-*تولید خودکار از git + GitHub API واقعی — 7c3da20f7101*
+*تولید خودکار از git + GitHub API واقعی — a44b08c71184*
