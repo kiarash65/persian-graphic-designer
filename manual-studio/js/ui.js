@@ -3,6 +3,7 @@
 import { Fonts } from './fonts.js';
 import { Assets } from './assets.js';
 import { PATTERN_TYPES } from './generators.js';
+import { StudioTemplates, applyTemplate } from './templates.js';
 
 const $ = id => document.getElementById(id);
 const App = () => window.App;
@@ -125,6 +126,30 @@ function buildMenus() {
 }
 
 function wireDialogs() {
+  // templates dialog
+  function buildTemplateGrid() {
+    const grid = $('tpl-grid');
+    grid.innerHTML = '';
+    for (const tpl of StudioTemplates.list) {
+      const card = document.createElement('div');
+      card.className = 'tpl-card';
+      card.innerHTML = `<b>${tpl.name}</b><span class="tag">${tpl.tag}</span>` +
+        `<p>${tpl.desc}</p>`;
+      const btn = document.createElement('button');
+      btn.className = 'primary';
+      btn.textContent = 'بارگذاری روی بوم';
+      btn.onclick = async () => {
+        $('dlg-templates').close();
+        $('start-screen').classList.add('closed');
+        await applyTemplate(tpl);
+      };
+      card.appendChild(btn);
+      grid.appendChild(card);
+    }
+  }
+  $('btn-templates').onclick = () => { buildTemplateGrid(); $('dlg-templates').showModal(); };
+  $('start-templates').onclick = () => { buildTemplateGrid(); $('dlg-templates').showModal(); };
+
   $('btn-prefs').onclick = () => $('dlg-prefs').showModal();
   $('btn-about').onclick = () => $('dlg-about').showModal();
   $('prefs-close').onclick = () => $('dlg-prefs').close();

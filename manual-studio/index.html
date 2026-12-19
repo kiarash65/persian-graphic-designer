@@ -204,6 +204,7 @@
     <section class="panel" id="panel-doc">
       <h3>سند</h3>
       <div class="row">
+        <button id="btn-templates">قالب‌ها…</button>
         <button id="btn-new2">جدید…</button>
         <button id="btn-open2">باز کردن…</button>
         <button id="btn-save2">ذخیره</button>
@@ -227,6 +228,7 @@
       <button id="start-open">باز کردن پروژه…</button>
       <button id="start-image">باز کردن تصویر…</button>
       <button id="start-formats">انتخاب قالب پوستر…</button>
+      <button id="start-templates">قالب‌های آماده…</button>
       <button id="start-learn">آموزش ابزارها</button>
     </div>
     <p class="hint">همه‌چیز روی دستگاه خودتان اجرا می‌شود. هیچ‌چیز جایی ارسال نمی‌شود.</p>
@@ -252,6 +254,12 @@
     <label>پس‌زمینه <input type="color" id="doc-bg" value="#ffffff"></label>
   </div>
   <footer><button id="doc-cancel">انصراف</button><button id="doc-ok" class="primary">بساز</button></footer>
+</dialog>
+
+<dialog id="dlg-templates" class="studio-dialog wide">
+  <h2>قالب‌های آماده — هشت سبک، همه‌ی لایه‌ها ویرایش‌پذیر</h2>
+  <div class="tpl-grid" id="tpl-grid"></div>
+  <p class="hint">هر قالب یک پوستر کامل ۱۰۸۰×۱۳۵۰ می‌سازد: پس‌زمینه، هندسه، تیتر و متن‌ها جدا جدا. الگوها از مولدهای مخزن می‌آیند؛ فونت‌ها از کاتالوگ مشترک.</p>
 </dialog>
 
 <dialog id="dlg-name" class="studio-dialog">
