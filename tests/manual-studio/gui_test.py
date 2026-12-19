@@ -135,6 +135,19 @@ def main() -> int:
                f"chips={fm['chips']} rows={fm['rows']} applied={fm['applied']}")
         page.keyboard.press("Escape")
 
+        # 5c. ready-made templates: open dialog, load first template
+        page.click("#btn-templates")
+        page.wait_for_timeout(400)
+        cards = page.evaluate("() => document.querySelectorAll('#tpl-grid .tpl-card').length")
+        page.click("#tpl-grid .tpl-card button.primary")
+        page.wait_for_timeout(1200)
+        tpl = page.evaluate("""() => { const os = window.App.canvas.getObjects();
+          return {n: os.length, svg: os.some(o => o.type === 'group'),
+                  fa: os.some(o => /text/.test(o.type) && o.direction === 'rtl')}; }""")
+        record("ready-made templates (8 styles)", "PASS" if (cards >= 8 and tpl["n"] >= 7 and tpl["fa"]) else "FAIL",
+               f"cards={cards} objects={tpl['n']} svgGroup={tpl['svg']} rtlText={tpl['fa']}")
+        page.screenshot(path=str(SHOTS / "09-template-loaded.png"))
+
         # 6. shape + move + resize + rotate + skew + flip
         page.click('[data-tool="rect"]')
         page.wait_for_timeout(300)
@@ -308,7 +321,8 @@ def main() -> int:
         png_out = export("png")
         from PIL import Image
         im = Image.open(png_out)
-        png_ok = im.size == (2160, 3840)
+        exp = page.evaluate("() => [window.App.doc.w * 2, window.App.doc.h * 2]")
+        png_ok = im.size == tuple(exp)   # doc size changed by template load (5c)
         webp_ok = export("webp").stat().st_size > 500
         jpg_ok = export("jpg").stat().st_size > 500
         pdf_ok = export("pdf").stat().st_size > 500

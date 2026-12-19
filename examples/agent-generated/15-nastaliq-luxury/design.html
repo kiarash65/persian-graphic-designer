@@ -1,0 +1,119 @@
+<!doctype html>
+<!-- SAMPLE 15 — Luxury Nastaliq Poster: «هفت‌اورنگ» (1080x1350)
+     Style: contemporary-persian-heritage × luxury editorial. Procedural
+     rosette seed=17 (generate_pattern.py). نمونه — نشست خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>هفت‌اورنگ — پوستر نستعلیق لوکس</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  :root {
+    --emerald: #0E2A1E;
+    --emerald-2: #14382A;
+    --gold: #C9A227;
+    --gold-2: #F2E3B3;
+    --cream: #F6F0DF;
+    --muted: #9DB3A6;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: radial-gradient(1200px 800px at 50% 28%,
+    var(--emerald-2) 0%, var(--emerald) 58%);
+    color: var(--cream); font-family: "B Nazanin"; line-height: 1.9; }
+
+  .canvas { position: relative; width: 100%; height: 100%; }
+
+  /* --- double gold frame + corner ticks --- */
+  .frame { position: absolute; inset: 52px; border: 2px solid #C9A22799;
+    border-radius: 4px; }
+  .frame::after { content: ""; position: absolute; inset: 10px;
+    border: 1px solid #C9A22755; border-radius: 2px; }
+  .tick { position: absolute; width: 26px; height: 26px; }
+  .tick::before, .tick::after { content: ""; position: absolute;
+    background: var(--gold); }
+  .tick::before { width: 100%; height: 2px; }
+  .tick::after { width: 2px; height: 100%; }
+  .t1 { top: 44px; inset-inline-start: 44px; }
+  .t2 { top: 44px; inset-inline-end: 44px; transform: scaleX(-1); }
+  .t3 { bottom: 44px; inset-inline-start: 44px; transform: scaleY(-1); }
+  .t4 { bottom: 44px; inset-inline-end: 44px; transform: scale(-1); }
+
+  /* --- central medallion --- */
+  .medallion { position: absolute; top: 96px; left: 50%; transform: translateX(-50%);
+    width: 470px; opacity: .92; }
+
+  /* --- ornamental band --- */
+  .band { position: absolute; top: 208px; inset-inline: 120px;
+    border-top: 1px solid #C9A22766; }
+  .band b { position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+    background: var(--emerald); color: var(--gold);
+    font-size: 15px; font-weight: 700; padding: 0 22px; letter-spacing: .18em; }
+
+  /* --- nastaliq headline --- */
+  .head { position: absolute; top: 300px; inset-inline: 90px; text-align: center; }
+  .head .nastaliq { font-family: "Gulzar"; font-size: 150px; line-height: 1.55;
+    color: var(--gold-2); text-shadow: 0 3px 24px #00000055; }
+  .head .serif-sub { font-family: "Markazi Text"; font-weight: 600;
+    font-size: 40px; line-height: 1.6; color: var(--cream); margin-top: 22px; }
+  .head .serif-sub b { color: var(--gold); }
+
+  /* --- ornament divider --- */
+  .divider { position: absolute; top: 810px; left: 50%; transform: translateX(-50%);
+    display: flex; align-items: center; gap: 16px; color: var(--gold); }
+  .divider .line { width: 150px; border-top: 1px solid #C9A22777; }
+  .divider .dia { font-size: 15px; }
+
+  /* --- poem excerpt + body --- */
+  .poem { position: absolute; top: 866px; inset-inline: 130px; text-align: center;
+    font-family: "B Nazanin"; font-size: 26px; line-height: 2.15; color: var(--cream); }
+  .poem i { color: var(--muted); font-style: normal; font-size: 19px; }
+
+  /* --- info rows --- */
+  .info { position: absolute; top: 1080px; inset-inline: 150px; }
+  .info .row { display: flex; justify-content: center; gap: 14px;
+    font-size: 20px; font-weight: 600; padding: 7px 0; }
+  .info .row .k { color: var(--gold); font-weight: 800; }
+
+  .footer { position: absolute; bottom: 72px; inset-inline: 110px;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 14.5px; color: var(--muted); }
+  .footer .en { direction: ltr; font-family: "Zira Code"; font-size: 13px;
+    color: #DFC579; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="frame"></div>
+  <div class="tick t1"></div><div class="tick t2"></div>
+  <div class="tick t3"></div><div class="tick t4"></div>
+
+  <div class="medallion"><img src="rosette-gold.svg" alt=""></div>
+  <div class="band"><b>◆ شبه‌نشست ادبی ◆</b></div>
+
+  <div class="head">
+    <div class="nastaliq">هفت‌اورنگ</div>
+    <div class="serif-sub">شبِ شعر و <b>خوشنویسی معاصر</b> — از نستعلیقِ کلاسیک تا خطِ تجربی</div>
+  </div>
+
+  <div class="divider">
+    <span class="line"></span><span class="dia">◆</span><span class="dia">❖</span><span class="dia">◆</span><span class="line"></span>
+  </div>
+
+  <p class="poem">
+    «هر حرف اگر درست بنشیند، مداری است که نور در آن می‌چرخد.»<br>
+    <i>گفت‌وگو با سه خوشنویس و یک قلم‌ساز — همراه با نمایش دست‌نوشته‌ها</i>
+  </p>
+
+  <div class="info">
+    <div class="row"><span class="k">زمان:</span><span>پنجشنبه ۹ خرداد ۱۴۰۴ · ساعت ۱۷</span></div>
+    <div class="row"><span class="k">مکان:</span><span>تالار خاور — فرهنگستان هنر</span></div>
+  </div>
+
+  <div class="footer">
+    <span>نمونه — نشست خیالی؛ قلم‌ها از کاتالوگ متن‌باز مخزن</span>
+    <span class="en">pgd / v3 · sample 15</span>
+  </div>
+</div>
+</body>
+</html>

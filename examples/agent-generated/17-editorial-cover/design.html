@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- SAMPLE 17 — Editorial Magazine Cover: «فصلنامه‌ی طراحی» (1080x1350)
+     Style: editorial-minimal × modern serif grid. نمونه — شماره‌ی خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>فصلنامه‌ی طراحی — جلد ادیتوریال</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  :root {
+    --paper: #FAFAF7;
+    --ink: #1A1A1A;
+    --accent: #E4572E;
+    --accent-text: #C23A17;
+    --grey: #6B6B65;
+    --line: #D9D7D0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--paper); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.75; }
+
+  .canvas { position: relative; width: 100%; height: 100%; }
+
+  /* --- masthead --- */
+  .mast { position: absolute; top: 84px; inset-inline: 90px;
+    border-bottom: 4px solid var(--ink); padding-bottom: 18px;
+    display: flex; justify-content: space-between; align-items: flex-end; }
+  .mast h1 { font-family: "Markazi Text"; font-weight: 700;
+    font-size: 110px; line-height: 1; letter-spacing: -0.01em; }
+  .mast .iss { text-align: end; }
+  .mast .iss .n { font-family: "Zira Code"; font-size: 22px; direction: ltr;
+    color: var(--accent-text); font-weight: 700; }
+  .mast .iss .d { font-size: 15px; color: var(--grey); }
+
+  /* --- cover line --- */
+  .cover { position: absolute; top: 320px; inset-inline: 90px; }
+  .cover .kicker { font-size: 18px; font-weight: 800; color: var(--accent-text);
+    letter-spacing: .06em; margin-bottom: 14px; }
+  .cover h2 { font-family: "Markazi Text"; font-weight: 700;
+    font-size: 92px; line-height: 1.35; max-width: 900px; }
+  .cover h2 .accent { color: var(--accent); }
+
+  /* --- thin rules + feature grid --- */
+  .rule { position: absolute; inset-inline: 90px; border-top: 1.5px solid var(--line); }
+  .r1 { top: 640px; } .r2 { top: 880px; } .r3 { top: 1120px; }
+
+  .features { position: absolute; top: 676px; inset-inline: 90px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0 64px; }
+  .f { display: flex; gap: 16px; align-items: baseline; padding: 16px 0;
+    border-bottom: 1.5px solid var(--line); }
+  .f .no { font-family: "Zira Code"; direction: ltr; font-size: 15px;
+    color: var(--accent-text); font-weight: 700; min-width: 34px; }
+  .f .t { font-size: 21px; font-weight: 700; }
+  .f .d { font-size: 15px; color: var(--grey); margin-top: 2px; }
+
+  /* --- big ghost number --- */
+  .ghost { position: absolute; top: 890px; inset-inline-end: 70px;
+    font-family: "Markazi Text"; font-weight: 700; font-size: 300px;
+    line-height: 1; color: transparent; -webkit-text-stroke: 2px var(--line);
+    z-index: 0; }
+
+  /* --- pull quote --- */
+  .quote { position: absolute; top: 950px; inset-inline-start: 90px;
+    width: 560px; font-family: "Markazi Text"; font-size: 40px; line-height: 1.7;
+    font-weight: 500; }
+  .quote::before { content: "؛"; color: var(--accent); font-size: 60px;
+    line-height: 0; margin-inline-end: 8px; }
+  .quote .who { font-family: "Vazirmatn"; font-size: 15px; color: var(--grey);
+    margin-top: 10px; font-weight: 600; }
+
+  /* --- bottom band --- */
+  .bottom { position: absolute; bottom: 90px; inset-inline: 90px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 15.5px; color: var(--grey); }
+  .bottom .site { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    color: var(--ink); font-weight: 700; letter-spacing: .12em; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="mast">
+    <h1>فصلنامه‌ی طراحی</h1>
+    <div class="iss">
+      <div class="n">ISSUE 09 — SPRING</div>
+      <div class="d">بهار ۱۴۰۴ · دوازدهمین سال انتشار</div>
+    </div>
+  </div>
+
+  <div class="cover">
+    <div class="kicker">■ پرونده‌ی ویژه</div>
+    <h2>ایا حرف‌های کوچک می‌توانند <span class="accent">شهر را تغییر دهند</span>؟</h2>
+  </div>
+
+  <div class="rule r1"></div><div class="rule r2"></div><div class="rule r3"></div>
+
+  <div class="features">
+    <div class="f"><span class="no">01</span><span><span class="t">سینیور سوئیسی در متن فارسی</span><span class="d"> — گفت‌وگو با طراح تایپ</span></span></div>
+    <div class="f"><span class="no">02</span><span><span class="t">فونت‌های متغیر فارسی</span><span class="d"> — راهنمای عملی</span></span></div>
+    <div class="f"><span class="no">03</span><span><span class="t">رنگ در چاپ دوارنگی</span><span class="d"> — از ریسو تا دیتا</span></span></div>
+    <div class="f"><span class="no">04</span><span><span class="t">نمونه‌کار: پوستر جشنواره</span><span class="d"> — بازخوانی سه اثر</span></span></div>
+  </div>
+
+  <div class="ghost">۰۹</div>
+
+  <blockquote class="quote">
+    طراحی، دمیدنِ نظم در چیزهایی است که همه‌شان را دیده‌ایم — اما هیچ‌کس ندیده است.
+    <div class="who">— از صفحه‌ی ۲۴، یادداشت سردبیر</div>
+  </blockquote>
+
+  <div class="bottom">
+    <span>نمونه — نشریه‌ی خیالی؛ جلد با موتور متن‌باز ساخته شده است</span>
+    <span class="site">FASLNAME-DIVARE.IR</span>
+  </div>
+</div>
+</body>
+</html>

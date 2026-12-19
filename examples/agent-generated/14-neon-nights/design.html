@@ -1,0 +1,137 @@
+<!doctype html>
+<!-- SAMPLE 14 — Neon Nights Poster: «شب‌های کد» (1080x1350)
+     Style: dark synthwave × neon wireframe girih. Procedural patterns:
+     tessellation seed=8 (wireframe girih) + stars seed=33
+     (agent/scripts/patterns/generate_pattern.py, data-pattern embedded).
+     نمونه — فستیوال خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>شب‌های کد — پوستر نئون</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  :root {
+    --night: #0B0E1A;
+    --cyan: #00E5FF;
+    --pink: #FF3D9A;
+    --violet: #9C6BFF;
+    --ink: #EAF2FF;
+    --muted: #8FA3C8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--night); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.8; }
+
+  .canvas { position: relative; width: 100%; height: 100%; }
+
+  /* --- ambient glows --- */
+  .glow-a { position: absolute; top: -180px; inset-inline-start: -160px;
+    width: 640px; height: 640px; border-radius: 50%;
+    background: radial-gradient(circle, #9C6BFF55 0%, transparent 65%); }
+  .glow-b { position: absolute; bottom: -160px; inset-inline-end: -140px;
+    width: 560px; height: 560px; border-radius: 50%;
+    background: radial-gradient(circle, #00E5FF44 0%, transparent 65%); }
+
+  /* --- neon frame --- */
+  .frame { position: absolute; inset: 48px;
+    border: 2px solid #00E5FF66; border-radius: 18px;
+    box-shadow: 0 0 26px #00E5FF33, inset 0 0 26px #00E5FF18; }
+
+  /* --- wireframe girih field --- */
+  .girih { position: absolute; top: 48px; inset-inline: 48px; height: 560px;
+    overflow: hidden; border-radius: 16px; opacity: .85;
+    filter: drop-shadow(0 0 9px #00E5FF66); }
+  .girih img { width: 100%; height: auto; display: block; }
+  .girih::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 55%, var(--night) 100%); }
+
+  /* --- title --- */
+  .kicker { position: absolute; top: 130px; inset-inline: 96px;
+    display: flex; justify-content: space-between; align-items: center; }
+  .kicker .fa-chip { font-size: 17px; font-weight: 700; color: var(--night);
+    background: var(--cyan); border-radius: 999px; padding: 6px 20px 3px;
+    box-shadow: 0 0 18px #00E5FF88; }
+  .kicker .en { font-family: "Zira Code"; font-size: 15px; direction: ltr;
+    letter-spacing: .3em; color: var(--pink);
+    text-shadow: 0 0 14px #FF3D9A88; }
+
+  .title { position: absolute; top: 340px; inset-inline: 96px; z-index: 3; }
+  .title h1 { font-family: "Lalezar"; font-weight: 400; font-size: 168px;
+    line-height: 1.06; letter-spacing: .01em;
+    background: linear-gradient(180deg, #EAF2FF 12%, #00E5FF 62%, #9C6BFF 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 0 22px #00E5FF44); }
+  .title .sub { margin-top: 10px; font-size: 26px; font-weight: 600;
+    color: var(--ink); }
+  .title .sub b { color: var(--pink); }
+
+  /* --- program glass card --- */
+  .program { position: absolute; top: 760px; inset-inline: 96px;
+    background: #FFFFFF0D; border: 1px solid #FFFFFF26; border-radius: 16px;
+    padding: 26px 30px 20px; backdrop-filter: blur(4px); }
+  .program h2 { font-size: 19px; font-weight: 800; color: var(--cyan);
+    margin-bottom: 14px; letter-spacing: .02em; }
+  .program .row { display: flex; align-items: baseline; gap: 18px;
+    padding: 9px 0; border-top: 1px dashed #FFFFFF22; }
+  .program .row:first-of-type { border-top: none; }
+  .program .t { font-family: "Zira Code"; font-size: 17px; direction: ltr;
+    color: var(--violet); font-weight: 700; min-width: 128px;
+    text-shadow: 0 0 12px #9C6BFF55; }
+  .program .what { font-size: 19px; font-weight: 600; }
+  .program .who { margin-inline-start: auto; font-size: 15.5px; color: var(--muted); }
+
+  /* --- bottom meta --- */
+  .meta { position: absolute; top: 1120px; inset-inline: 96px;
+    display: flex; gap: 14px; }
+  .meta .chip { flex: 1; border: 1px solid #FFFFFF26; border-radius: 14px;
+    padding: 16px 18px 12px; text-align: center; }
+  .meta .big { font-family: "Lalezar"; font-size: 34px; line-height: 1.4;
+    color: var(--cyan); text-shadow: 0 0 14px #00E5FF55; }
+  .meta .lbl { font-size: 14.5px; color: var(--muted); font-weight: 600; }
+
+  .footer { position: absolute; bottom: 58px; inset-inline: 96px;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 15px; color: var(--muted); }
+  .footer .en { direction: ltr; font-family: "Zira Code"; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="glow-a"></div>
+  <div class="glow-b"></div>
+  <div class="frame"></div>
+  <div class="girih"><img src="wireframe.svg" alt=""></div>
+  <div class="girih" style="top:auto; bottom:48px; height:300px; opacity:.4;">
+    <img src="stars.svg" alt=""></div>
+
+  <div class="kicker">
+    <span class="fa-chip">هفتمین دوره</span>
+    <span class="en">CREATIVE CODING FEST</span>
+  </div>
+
+  <div class="title">
+    <h1>شب‌های کد</h1>
+    <p class="sub">سه‌شب اجرای زنده‌ی <b>هنر الگوریتمی</b> — از گره‌چینی دیجیتال تا نورِ واکنشی</p>
+  </div>
+
+  <div class="program">
+    <h2>برنامه‌ی سه شب</h2>
+    <div class="row"><span class="t">19:00</span><span class="what">گشایش + نصب تعاملی «هندسه‌ی نور»</span><span class="who">سالن اصلی</span></div>
+    <div class="row"><span class="t">20:30</span><span class="what">اجرا: نهنگ‌های صوتی — واکنش صدا و تصویر</span><span class="who">صحنه‌ی باز</span></div>
+    <div class="row"><span class="t">22:00</span><span class="what">مپینگ بر روی نماسِ <bdi>building</bdi> — «شهرِ بذر»</span><span class="who">حیاط مرکزی</span></div>
+  </div>
+
+  <div class="meta">
+    <div class="chip"><div class="big">۲۵ تا ۲۷ اردیبهشت</div><div class="lbl">تاریخ اجراها</div></div>
+    <div class="chip"><div class="big">۱۹:۰۰</div><div class="lbl">آغاز هر شب</div></div>
+    <div class="chip"><div class="big">ورود با ثبت‌نام</div><div class="lbl">ظرفیت محدود</div></div>
+  </div>
+
+  <div class="footer">
+    <span>نمونه — فستیوال خیالی؛ الگوها با اسکریپت مخزن تولید شده‌اند</span>
+    <span class="en">pgd / v3 · sample 14</span>
+  </div>
+</div>
+</body>
+</html>
