@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.2.0 — showcase gallery, ready-made templates, and the canvas fix
+
+- **Fixed the canvas-invisibility root cause**: one CSS line
+  (`.canvas-wrap canvas { background:#fff }`) painted fabric's UPPER
+  (interaction) canvas opaque white — the model, layers and exports were
+  always correct while users saw a blank sheet. Proven with a pixel probe;
+  Studio is now visibly usable (CI screenshots show real content).
+- **Manual Studio — ready-made Persian templates**: a «قالب‌های آماده» dialog
+  with 8 real poster styles (brutalist / neon girih / luxury nastaliq /
+  memphis pop / editorial / isometric / gradient / riso) inserted as fully
+  editable fabric layers from repo fonts + repo pattern SVGs.
+- **Agent — 8 new showcase samples** (13–20), each rendered by the repo
+  engine and passing design/orthography/RTL validators; procedural pattern
+  SVGs with data-pattern provenance and per-sample brief.md.
+- **QA hardening**: poster_qa now live-checks every agent example
+  (48/48), visual gate 23/23, Studio GUI 21/21 with zero console errors.
+- **Font collection**: 430 families / 1,076 files — 71 license-verified
+  OFL/GPL/Apache families + 335 collection families shipping PROVENANCE.txt.
+- **Docs**: bilingual README rebuilt with a showcase gallery; dedicated
+  examples/GALLERY.md page; FINAL_RELEASE_REPORT.md tracks PRs #1–#3.
+
 ## v0.1.0 — two-product baseline
 
 Rebuilt per the two-product brief. Supersedes the earlier agent-only draft tag.
