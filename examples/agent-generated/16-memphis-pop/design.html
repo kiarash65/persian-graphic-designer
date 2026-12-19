@@ -1,0 +1,138 @@
+<!doctype html>
+<!-- SAMPLE 16 — Memphis Pop Poster: «جشنواره‌ی فیلم کوتاه تهران» (1080x1350)
+     Style: memphis-pop × playful geometry. Procedural waves seed=12.
+     نمونه — جشنواره‌ی خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>جشنواره‌ی فیلم کوتاه — پوستر ممفیس</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  :root {
+    --paper: #FDF6EC;
+    --coral: #FF5470;
+    --teal: #00C2A8;
+    --sun: #FFC53D;
+    --navy: #14213D;
+    --ink: #14213D;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--paper); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.7; }
+
+  .canvas { position: relative; width: 100%; height: 100%; }
+
+  /* --- memphis scatter (pure CSS geometry) --- */
+  .sh { position: absolute; }
+  .circle-a { top: 120px; inset-inline-end: 110px; width: 150px; height: 150px;
+    border-radius: 50%; border: 12px solid var(--teal); }
+  .circle-b { top: 520px; inset-inline-start: 76px; width: 64px; height: 64px;
+    border-radius: 50%; background: var(--sun); }
+  .tri-a { top: 240px; inset-inline-start: 120px; width: 0; height: 0;
+    border-inline: 52px solid transparent; border-bottom: 90px solid var(--coral);
+    transform: rotate(14deg); }
+  .tri-b { bottom: 330px; inset-inline-end: 96px; width: 0; height: 0;
+    border-inline: 40px solid transparent; border-top: 66px solid var(--navy);
+    transform: rotate(-10deg); }
+  .sq-a { top: 700px; inset-inline-end: 120px; width: 54px; height: 54px;
+    background: var(--coral); transform: rotate(18deg); }
+  .dots-a { top: 210px; inset-inline-start: 300px; width: 170px; height: 110px;
+    background-image: radial-gradient(var(--navy) 3.5px, transparent 4px);
+    background-size: 26px 26px; opacity: .5; }
+  .zigzag { bottom: 470px; inset-inline-start: 90px; width: 220px; height: 34px;
+    background: linear-gradient(135deg, var(--navy) 25%, transparent 25%) 0 0/22px 22px,
+      linear-gradient(225deg, var(--navy) 25%, transparent 25%) 0 0/22px 22px;
+    transform: rotate(-6deg); opacity: .8; }
+
+  /* --- film strip (top) --- */
+  .strip { position: absolute; top: 56px; inset-inline: 90px; height: 74px;
+    background: var(--navy); border-radius: 10px; overflow: hidden;
+    display: flex; align-items: center; gap: 18px; padding: 0 18px; }
+  .strip .hole { flex: 1; height: 12px; background: var(--paper);
+    border-radius: 3px; opacity: .92; }
+  .strip .cell { width: 64px; height: 48px; border-radius: 4px;
+    background: linear-gradient(135deg, var(--coral), var(--sun));
+    opacity: .95; }
+  .strip .cell.alt { background: linear-gradient(135deg, var(--teal), var(--navy)); }
+
+  /* --- title block --- */
+  .head { position: absolute; top: 190px; inset-inline: 90px; z-index: 3; }
+  .head .over { display: inline-block; font-size: 20px; font-weight: 800;
+    color: var(--paper); background: var(--navy); padding: 7px 24px 4px;
+    border-radius: 999px; transform: rotate(-1.5deg); }
+  .head h1 { font-family: "B Lotus"; font-weight: 400; font-size: 132px;
+    line-height: 1.28; color: var(--ink); margin-top: 18px; }
+  .head h1 .hl { color: var(--coral); }
+  .head .sub { font-size: 24px; font-weight: 600; margin-top: 6px;
+    max-width: 760px; line-height: 2; }
+
+  /* --- waves band --- */
+  .waves { position: absolute; top: 660px; inset-inline: 90px; height: 220px;
+    overflow: hidden; border-radius: 16px; }
+  .waves img { width: 100%; height: auto; display: block; opacity: .95; }
+
+  /* --- ticket + facts --- */
+  .facts { position: absolute; top: 930px; inset-inline: 90px;
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 18px; }
+  .fact { background: #FFFFFF; border: 3px solid var(--ink);
+    border-radius: 14px; padding: 18px 20px 14px;
+    box-shadow: 8px 8px 0 var(--sun); }
+  .fact:nth-child(2) { box-shadow: 8px 8px 0 var(--teal); }
+  .fact:nth-child(3) { box-shadow: 8px 8px 0 var(--coral); }
+  .fact .big { font-family: "Jomhuria"; font-size: 56px; line-height: 1.15;
+    color: var(--ink); }
+  .fact .lbl { font-size: 15px; font-weight: 700; color: var(--navy); opacity: .8; }
+
+  .ticket { position: absolute; top: 1120px; inset-inline: 90px;
+    background: var(--navy); color: var(--paper); border-radius: 16px;
+    display: flex; align-items: center; padding: 0 28px; height: 92px; }
+  .ticket .left { font-family: "Estedad"; font-weight: 800; font-size: 26px; }
+  .ticket .right { margin-inline-start: auto; font-family: "Zira Code";
+    direction: ltr; font-size: 16px; color: var(--sun); font-weight: 700; }
+
+  .footer { position: absolute; bottom: 58px; inset-inline: 90px;
+    display: flex; justify-content: space-between; font-size: 15px;
+    color: #6E6478; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="sh circle-a"></div><div class="sh circle-b"></div>
+  <div class="sh tri-a"></div><div class="sh tri-b"></div>
+  <div class="sh sq-a"></div><div class="sh dots-a"></div>
+  <div class="sh zigzag"></div>
+
+  <div class="strip">
+    <div class="hole"></div><div class="cell"></div><div class="hole"></div>
+    <div class="cell alt"></div><div class="hole"></div>
+    <div class="cell"></div><div class="hole"></div>
+    <div class="cell alt"></div><div class="hole"></div>
+  </div>
+
+  <div class="head">
+    <span class="over">دوره‌ی بیست‌وهفتم</span>
+    <h1>جشنواره‌ی<br>فیلم <span class="hl">کوتاه</span></h1>
+    <p class="sub">چهار روز، شصت فیلم، یک شهر — تهران از نگاه فیلم‌سازان جوان</p>
+  </div>
+
+  <div class="waves"><img src="waves-pop.svg" alt=""></div>
+
+  <div class="facts">
+    <div class="fact"><div class="big">۶۰ فیلم</div><div class="lbl">در سه بخش داستانی/مستند/انیمیشن</div></div>
+    <div class="fact"><div class="big">۴ روز</div><div class="lbl">۹ تا ۱۲ خرداد</div></div>
+    <div class="fact"><div class="big">۳ سالن</div><div class="lbl">خانه‌ی سینما</div></div>
+  </div>
+
+  <div class="ticket">
+    <span class="left">بلیت‌ها از ۱ خرداد — ورود آزاد برای دانشجویان</span>
+    <span class="right">SHORTS.FEST/27 — TEHRAN</span>
+  </div>
+
+  <div class="footer">
+    <span>نمونه — جشنواره‌ی خیالی؛ سبک ممفیس با هندسه‌ی <bdi>CSS</bdi></span>
+    <span style="direction:ltr; font-family:'Zira Code';">pgd / v3 · sample 16</span>
+  </div>
+</div>
+</body>
+</html>

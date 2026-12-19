@@ -1,0 +1,128 @@
+<!doctype html>
+<!-- SAMPLE 13 — Brutalist Typography Poster: «تایپوگرافی امروزِ ایران» (1080x1350)
+     Style: swiss-brutalist × modern type specimen. Pure CSS geometry + one
+     procedural halftone strip (agent/scripts/patterns/generate_pattern.py,
+     halftone seed=21, data-pattern embedded). نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>تایپوگرافی امروزِ ایران — پوستر بروتالیست</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  :root {
+    --paper: #F4F1EA;
+    --ink: #141414;
+    --red: #E63B2E;
+    --blue: #1D4ED8;
+    --grey: #6E6A61;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--paper); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.7; }
+
+  .canvas { position: relative; width: 100%; height: 100%; }
+
+  /* --- grid frame --- */
+  .frame { position: absolute; inset: 48px; border: 3px solid var(--ink); }
+  .rule-top, .rule-mid { position: absolute; inset-inline: 48px;
+    border-top: 3px solid var(--ink); }
+  .rule-top { top: 48px; } .rule-mid { top: 508px; }
+
+  /* (ghost index removed — it collided with the masthead in design check) */
+
+  /* --- masthead --- */
+  .masthead { position: absolute; top: 76px; inset-inline: 96px;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 20px; font-weight: 700; letter-spacing: 0; }
+  .masthead .en { font-family: "Zira Code"; font-size: 15px;
+    direction: ltr; color: var(--blue); font-weight: 700; }
+
+  /* --- stacked headline --- */
+  .head { position: absolute; top: 160px; inset-inline: 96px; z-index: 2; }
+  .head .l1 { font-family: "Estedad"; font-weight: 900;
+    font-size: 148px; line-height: 1.14; letter-spacing: -0.02em; }
+  .head .l2 { font-family: "Estedad"; font-weight: 900;
+    font-size: 148px; line-height: 1.1;
+    color: transparent; -webkit-text-stroke: 4px var(--ink); }
+  .head .l3 { font-family: "Lalezar"; font-size: 96px; line-height: 1.25;
+    color: var(--paper); background: var(--red);
+    display: inline-block; padding: 2px 28px 0; margin-top: 14px;
+    transform: rotate(-2deg); transform-origin: right center; }
+
+  /* --- vertical latin accent --- */
+  .vertical-en { position: absolute; top: 168px; inset-inline-end: 62px;
+    writing-mode: vertical-rl; direction: ltr;
+    font-family: "Zira Code"; font-size: 16px; font-weight: 700;
+    letter-spacing: 0.35em; color: var(--ink); opacity: .75; }
+
+  /* --- statement block --- */
+  .statement { position: absolute; top: 684px; inset-inline-start: 96px;
+    width: 620px; font-size: 22px; line-height: 2.05; font-weight: 500; }
+  .statement b { color: var(--red); }
+
+  /* --- spec table --- */
+  .specs { position: absolute; top: 862px; inset-inline: 96px; z-index: 2; }
+  .specs .row { display: flex; justify-content: space-between; align-items: baseline;
+    border-top: 2px solid var(--ink); padding: 12px 2px 10px; }
+  .specs .row:last-child { border-bottom: 2px solid var(--ink); }
+  .specs .k { font-size: 17px; font-weight: 700; }
+  .specs .v { font-family: "Zira Code"; font-size: 17px; direction: ltr;
+    color: var(--blue); font-weight: 700; }
+
+  /* --- halftone strip + footer --- */
+  .strip { position: absolute; bottom: 116px; inset-inline: 48px; height: 168px;
+    overflow: hidden; opacity: .9; }
+  .strip img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .strip .tag { position: absolute; bottom: 14px; inset-inline-start: 26px;
+    background: var(--ink); color: var(--paper);
+    font-family: "Estedad"; font-weight: 800; font-size: 24px;
+    padding: 6px 22px 2px; }
+
+  .footer { position: absolute; bottom: 62px; inset-inline: 96px;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 15.5px; color: var(--grey); }
+  .footer .fa { font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="frame"></div>
+  <div class="rule-mid"></div>
+  <div class="masthead">
+    <span>بنیاد تایپوگرافی تهران</span>
+    <span class="en">PERSIAN TYPE NOW — VOL.13</span>
+  </div>
+
+  <div class="head">
+    <div class="l1">تایپوگرافی</div>
+    <div class="l2">امروزِ ایران</div>
+    <div class="l3">نمایشگاه سالانه حروف</div>
+  </div>
+
+  <div class="vertical-en">GEOMETRY × SWISS GRID × RTL</div>
+
+  <p class="statement">
+    بیست‌وهفت طراح، نُه فونت آزاد و یک پرسش: <b>حرف فارسی در صفحه‌ی دیجیتال
+    چه می‌شود؟</b> از شبکه‌ی سوئیسی تا خط بروتالیست؛ از نسخه‌های متغیر تا
+    تیترهای صدوپنجاه‌پیکسلی.
+  </p>
+
+  <div class="specs">
+    <div class="row"><span class="k">گشایش</span><span class="v">1404-02-18 · 16:00</span></div>
+    <div class="row"><span class="k">مکان</span><span class="v">GALLERY 21 — TEHRAN</span></div>
+    <div class="row"><span class="k">مدت</span><span class="v">18.02 → 30.03</span></div>
+  </div>
+
+  <div class="strip">
+    <img src="halftone-strip.svg" alt="">
+    <span class="tag">ورود آزاد است</span>
+  </div>
+
+  <div class="footer">
+    <span class="fa">نمونه — رویداد خیالی؛ طرح با موتور متن‌باز رندر شده است</span>
+    <span class="en" style="direction:ltr; font-family:'Zira Code';">pgd / v3 · sample 13</span>
+  </div>
+</div>
+</body>
+</html>

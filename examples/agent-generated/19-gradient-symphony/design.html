@@ -1,0 +1,116 @@
+<!doctype html>
+<!-- SAMPLE 19 — Gradient Symphony Poster: «سیمفونی رنگ» (1080x1350)
+     Style: gradient-abstraction × contemporary art fair. Procedural blobs
+     seed=44 (generate_pattern.py). نمونه — بی‌ینال خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>سیمفونی رنگ — پوستر بی‌ینال</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  :root {
+    --bg: #100D1C;
+    --ink: #F4F1FF;
+    --violet: #7C3AED;
+    --pink: #F472B6;
+    --amber: #FBBF24;
+    --muted: #A79FC4;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--bg); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.8; }
+
+  .canvas { position: relative; width: 100%; height: 100%; }
+
+  /* --- soft blobs field --- */
+  .field { position: absolute; inset: 0; overflow: hidden; }
+  .field img { width: 1080px; height: auto; display: block; opacity: .85;
+    filter: blur(2px) saturate(1.15); }
+  .field::after { content: ""; position: absolute; inset: 0;
+    background: radial-gradient(900px 500px at 50% 62%, transparent 30%,
+      var(--bg) 92%); }
+
+  /* --- top masthead --- */
+  .mast { position: absolute; top: 86px; inset-inline: 90px;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 3; }
+  .mast .bi { font-family: "Zira Code"; direction: ltr; font-size: 15px;
+    letter-spacing: .34em; color: var(--amber); font-weight: 700; }
+  .mast .yr { font-size: 17px; font-weight: 800; color: var(--ink);
+    border: 1.5px solid #FFFFFF44; border-radius: 999px; padding: 6px 20px 3px; }
+
+  /* --- hero title --- */
+  .hero { position: absolute; top: 330px; inset-inline: 90px; z-index: 3; }
+  .hero h1 { font-family: "Estedad"; font-weight: 900; font-size: 150px;
+    line-height: 1.18; letter-spacing: -0.015em;
+    background: linear-gradient(105deg, #F4F1FF 8%, #FBBF24 34%,
+      #F472B6 62%, #7C3AED 90%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero .sub { margin-top: 16px; font-size: 25px; font-weight: 500;
+    max-width: 780px; line-height: 2; color: #E8E2FF; }
+
+  /* --- glass facts --- */
+  .facts { position: absolute; top: 800px; inset-inline: 90px;
+    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; z-index: 3; }
+  .fact { background: #FFFFFF14; border: 1px solid #FFFFFF2E;
+    border-radius: 20px; padding: 26px 26px 18px; backdrop-filter: blur(6px); }
+  .fact .big { font-family: "Estedad"; font-weight: 900; font-size: 54px;
+    line-height: 1.35; }
+  .fact .big .c1 { color: var(--amber); }
+  .fact .big .c2 { color: var(--pink); }
+  .fact .big .c3 { color: #A78BFA; }
+  .fact .l { font-size: 16.5px; font-weight: 600; color: var(--muted);
+    margin-top: 6px; }
+
+  /* --- artists row --- */
+  .artists { position: absolute; top: 1030px; inset-inline: 90px; z-index: 3; }
+  .artists h3 { font-size: 17px; font-weight: 800; color: var(--amber);
+    margin-bottom: 12px; letter-spacing: .04em; }
+  .artists .names { display: flex; flex-wrap: wrap; gap: 12px; }
+  .artists .names span { font-size: 17px; font-weight: 600;
+    background: #FFFFFF12; border: 1px solid #FFFFFF26; border-radius: 999px;
+    padding: 8px 22px 5px; }
+
+  .footer { position: absolute; bottom: 58px; inset-inline: 90px;
+    display: flex; justify-content: space-between; font-size: 15px;
+    color: var(--muted); z-index: 3; }
+  .footer .en { direction: ltr; font-family: "Zira Code"; font-size: 13.5px; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="field"><img src="blobs.svg" alt=""></div>
+
+  <div class="mast">
+    <span class="bi">SYMPOSIUM OF COLOR</span>
+    <span class="yr">۱۴۰۴</span>
+  </div>
+
+  <div class="hero">
+    <h1>سیمفونی رنگ</h1>
+    <p class="sub">چهارمین بی‌ینال هنر انتزاعی تهران — سی اثر، پنج سالن، یک تجربه‌ی
+       شنیداری از رنگ؛ هر سالن یک «موومان» است.</p>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><div class="big"><span class="c1">۳۰</span> اثر</div><div class="l">نقاشی، نور، نصب ویدیویی</div></div>
+    <div class="fact"><div class="big"><span class="c2">۵</span> سالن</div><div class="l">از گالری ۱ تا تالار اکسپریمنتال</div></div>
+    <div class="fact"><div class="big"><span class="c3">۱۲</span> روز</div><div class="l">۱ تا ۱۲ تیر ۱۴۰۴</div></div>
+  </div>
+
+  <div class="artists">
+    <h3>■ هنرمندان برگزیده</h3>
+    <div class="names">
+      <span>آیدا رستگار</span><span>بهمن کیانی</span><span>سپیده نیک‌آیین</span>
+      <span>کارن معتمد</span><span>لیلا فروتن‌مهر</span><span>+ ۱۸ هنرمند دیگر</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>نمونه — بی‌ینال خیالی؛ لکه‌ها با مولد الگوی مخزن ساخته شده‌اند</span>
+    <span class="en">pgd / v3 · sample 19</span>
+  </div>
+</div>
+</body>
+</html>

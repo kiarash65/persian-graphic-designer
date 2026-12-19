@@ -1,0 +1,120 @@
+<!doctype html>
+<!-- SAMPLE 20 — Risograph Two-Ink Poster: «صدای خیابان» (1080x1350)
+     Style: risograph × street-poetry zine. Procedural halftone seed=7 +
+     waves seed=15 (generate_pattern.py). نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>صدای خیابان — پوستر ریزوگراف</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  :root {
+    --paper: #F6F1E7;
+    --coral: #FF4E50;
+    --coral-ink: #D63A3C;
+    --blue: #0038B8;
+    --ink: #1C1714;
+    --muted: #5E564D;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { background: var(--paper); color: var(--ink);
+    font-family: "Vazirmatn"; line-height: 1.8; }
+
+  .canvas { position: relative; width: 100%; height: 100%; }
+
+  /* --- ink pass textures (multiply = riso feel) --- */
+  .texture { position: absolute; inset: 0; mix-blend-mode: multiply; }
+  .texture img { width: 1080px; height: auto; display: block; opacity: .5; }
+  .waves-band { position: absolute; bottom: 130px; inset-inline: 0;
+    height: 330px; overflow: hidden; mix-blend-mode: multiply; opacity: .75; }
+  .waves-band img { width: 100%; height: auto; display: block; }
+
+  /* --- frame --- */
+  .frame { position: absolute; inset: 54px; border: 3px solid var(--blue); }
+
+  /* --- headline stack --- */
+  .head { position: absolute; top: 120px; inset-inline: 110px; z-index: 3; }
+  .head .over { display: flex; align-items: center; gap: 14px;
+    font-size: 18px; font-weight: 800; color: var(--blue); }
+  .head .over::before { content: ""; width: 46px; border-top: 4px solid var(--coral); }
+  .head h1 { font-family: "B Titr"; font-weight: 400; font-size: 156px;
+    line-height: 1.3; color: var(--coral-ink); margin-top: 14px;
+    background: var(--paper);
+    text-shadow: none; }
+  .head h1 .alt { color: var(--blue); background: var(--paper); }
+  .head .sub { font-size: 23px; font-weight: 600; max-width: 760px;
+    line-height: 2.05; margin-top: 10px; }
+
+  /* --- poem block --- */
+  .poem { position: absolute; top: 700px; inset-inline-start: 110px;
+    width: 560px; z-index: 3; background: #FFF7F2;
+    border-inline-start: 8px solid var(--coral);
+    padding: 26px 28px 20px; }
+  .poem .verse { font-family: "B Nazanin"; font-size: 30px; line-height: 2.1;
+    font-weight: 700; }
+  .poem .note { font-size: 15.5px; color: #5E564D; margin-top: 8px; }
+
+  /* --- badges --- */
+  .badges { position: absolute; top: 700px; inset-inline-end: 110px;
+    width: 300px; z-index: 3; display: flex; flex-direction: column; gap: 18px;
+    background: var(--paper); padding: 16px; border-radius: 20px; }
+  .badge { background: var(--paper); border: 3px solid var(--blue); border-radius: 999px;
+    text-align: center; font-weight: 800; font-size: 20px;
+    padding: 14px 10px 9px; color: var(--blue); background: #0038B814; }
+  .badge.solid { background: var(--blue); border-color: var(--blue);
+    color: var(--paper); transform: rotate(-2deg); }
+
+  /* --- bottom info --- */
+  .info { position: absolute; top: 1080px; inset-inline: 110px; z-index: 3;
+    display: flex; justify-content: space-between; align-items: baseline;
+    border-top: 3px solid var(--ink); padding-top: 18px;
+    background: var(--paper); }
+  .info .l { font-size: 18px; font-weight: 700; }
+  .info .l b { color: var(--coral); }
+  .info .n { font-family: "Zira Code"; direction: ltr; font-size: 16px;
+    color: var(--blue); font-weight: 700; }
+
+  .footer { position: absolute; bottom: 66px; inset-inline: 110px;
+    display: flex; justify-content: space-between; font-size: 14.5px;
+    color: #5E564D; z-index: 3; }
+  .footer span { background: var(--paper); padding: 3px 10px; }
+  .footer .en { direction: ltr; font-family: "Zira Code"; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="texture"><img src="halftone-riso.svg" alt=""></div>
+  <div class="waves-band"><img src="waves-riso.svg" alt=""></div>
+  <div class="frame"></div>
+
+  <div class="head">
+    <div class="over">شعرخوانی آزاد · هفته‌ی هر سه‌شنبه</div>
+    <h1>صدای <span class="alt">خیابان</span></h1>
+    <p class="sub">شعرهایی که از سکوتِ کف خیابان بلند می‌شوند — بی‌میکروفون،
+       بی‌سن، با یک صندلی و یک نور</p>
+  </div>
+
+  <div class="poem">
+    <div class="verse">«ما بی‌وقفه صدایمان می‌شود —<br>اگر جایی برای نشستنِ شعر بماند.»</div>
+    <div class="note">از دفترِ سرخ — مجموعه‌ی شعرِ خیابان، قطعه‌ی ۱۲</div>
+  </div>
+
+  <div class="badges">
+    <div class="badge solid">هر سه‌شنبه ۱۸:۳۰</div>
+    <div class="badge">میدان قزوین · ورودی ۲</div>
+    <div class="badge">خوانندگان ناشناس</div>
+  </div>
+
+  <div class="info">
+    <span class="l">سازماندهی: <b>گروه شعرِ محلّه</b> — ورود آزاد، ثبت‌نام بی‌نیاز</span>
+    <span class="n">MEYDAN 34.2N — 18:30</span>
+  </div>
+
+  <div class="footer">
+    <span>نمونه — رویداد خیالی؛ بافت‌ها با مولد الگوی مخزن (چاپ فرضی دو-مرکب)</span>
+    <span class="en">pgd / v3 · sample 20</span>
+  </div>
+</div>
+</body>
+</html>
