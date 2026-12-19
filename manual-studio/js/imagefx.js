@@ -51,12 +51,12 @@ function rebuild() {
 
 function toggle(name) {
   const o = img();
-  if (!o) { window.App.toast('Select an image first'); return; }
+  if (!o) { window.App.toast('اول یک تصویر انتخاب کنید'); return; }
   o.__fxToggles = o.__fxToggles || [];
   const i = o.__fxToggles.indexOf(name);
   if (i >= 0) o.__fxToggles.splice(i, 1); else o.__fxToggles.push(name);
   rebuild();
-  window.App.toast(`${name} ${i >= 0 ? 'off' : 'on'}`);
+  window.App.toast(`${name}: ${i >= 0 ? 'خاموش' : 'روشن'}`);
 }
 
 function reset() {
@@ -74,7 +74,7 @@ function reset() {
 // crop: fabric Image supports cropX/cropY + width/height (source rect)
 function cropToFrame() {
   const o = img();
-  if (!o) { window.App.toast('Select an image first'); return; }
+  if (!o) { window.App.toast('اول یک تصویر انتخاب کنید'); return; }
   const sx = prompt('Crop source X (px in original image):', o.cropX || 0);
   if (sx === null) return;
   const sy = prompt('Crop source Y:', o.cropY || 0);
@@ -88,12 +88,12 @@ function cropToFrame() {
   o.dirty = true;
   window.App.canvas.requestRenderAll();
   window.App.scheduleSnapshot();
-  window.App.toast(`Cropped to ${+sw}×${+sh} (original kept — Reset restores view, Replace swaps file)`);
+  window.App.toast(`برش به ${+sw}×${+sh} (اصل حفظ شد — بازنشانی نمای را برمی‌گرداند)`);
 }
 
 function replaceImage() {
   const o = img();
-  if (!o) { window.App.toast('Select an image first'); return; }
+  if (!o) { window.App.toast('اول یک تصویر انتخاب کنید'); return; }
   const inp = document.createElement('input');
   inp.type = 'file'; inp.accept = 'image/*';
   inp.onchange = () => {
@@ -107,7 +107,7 @@ function replaceImage() {
         o.dirty = true;
         window.App.canvas.requestRenderAll();
         window.App.scheduleSnapshot();
-        window.App.toast('Image replaced (original data retained in session)');
+        window.App.toast('تصویر جایگزین شد (داده‌ی اصل در همین نشست حفظ است)');
       });
     };
     reader.readAsDataURL(f);

@@ -1,17 +1,22 @@
 {
-  "passed": 18,
-  "total": 18,
+  "passed": 20,
+  "total": 20,
   "console_errors": [],
   "steps": [
     {
-      "step": "launch (start screen)",
+      "step": "launch (start screen, Persian UI, icons, template)",
       "status": "PASS",
-      "note": "start screen shown with real actions"
+      "note": "start=True persian=True icons=True templateBtn=True"
     },
     {
       "step": "new document (story preset)",
       "status": "PASS",
       "note": "1080×1920"
+    },
+    {
+      "step": "starter template (Persian poster)",
+      "status": "PASS",
+      "note": "objects=6 rtlText=True"
     },
     {
       "step": "add English text",
@@ -24,9 +29,14 @@
       "note": "{'text': 'پوستر استودیو', 'dir': 'rtl', 'fam': 'Vazirmatn'}"
     },
     {
-      "step": "font switching",
+      "step": "font switching (418-family catalog)",
       "status": "PASS",
-      "note": "fontFamily=Estedad"
+      "note": "fontFamily=Estedad families=418"
+    },
+    {
+      "step": "font manager v2 (chips + apply)",
+      "status": "PASS",
+      "note": "chips=10 rows=60 applied=Lalezar"
     },
     {
       "step": "move/resize/rotate/skew/flip",
@@ -56,7 +66,7 @@
     {
       "step": "asset library fa/en + insert",
       "status": "PASS",
-      "note": "fa→240 en→240 objects=5"
+      "note": "fa→240 en→240 objects=11"
     },
     {
       "step": "pattern generator (girih)",
@@ -76,12 +86,12 @@
     {
       "step": "miniPaint round-trip",
       "status": "PASS",
-      "note": "Result returned to canvas."
+      "note": "نتیجه به بوم بازگشت."
     },
     {
       "step": "SVG-Edit round-trip",
       "status": "PASS",
-      "note": "SVG sent to SVG-Edit."
+      "note": "SVG به SVG-Edit ارسال شد."
     },
     {
       "step": "export SVG/PNG@2x/WebP/JPG/PDF",
@@ -91,7 +101,7 @@
     {
       "step": "save/reopen round-trip",
       "status": "PASS",
-      "note": "saved=8 reopened=8"
+      "note": "saved=14 reopened=14"
     }
   ],
   "screenshots": [

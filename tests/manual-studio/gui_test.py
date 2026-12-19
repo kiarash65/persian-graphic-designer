@@ -61,8 +61,12 @@ def main() -> int:
         page.wait_for_timeout(600)
         start_visible = page.evaluate("() => !document.getElementById('start-screen').classList.contains('closed')")
         page.screenshot(path=str(SHOTS / "01-start-screen.png"))
-        record("launch (start screen)", "PASS" if start_visible else "FAIL",
-               "start screen shown with real actions" if start_visible else "start screen hidden (autosave?)")
+        fa_ui = page.evaluate("() => document.querySelector('.start-card h1').textContent.includes('استودیوی دستی')")
+        icons_ok = page.evaluate("() => [...document.querySelectorAll('#toolrail .tool img')].every(im => im.complete && im.naturalWidth > 0)")
+        tmpl_btn = page.evaluate("() => !!document.getElementById('start-template')")
+        record("launch (start screen, Persian UI, icons, template)",
+               "PASS" if (start_visible and fa_ui and icons_ok and tmpl_btn) else "FAIL",
+               f"start={start_visible} persian={fa_ui} icons={icons_ok} templateBtn={tmpl_btn}")
 
         # 2. new document via start screen → dialog
         if start_visible:
@@ -74,6 +78,11 @@ def main() -> int:
         page.wait_for_timeout(300)
         ok = page.evaluate("() => window.App.doc.h === 1920 && window.App.doc.w === 1080")
         record("new document (story preset)", "PASS" if ok else "FAIL", "1080×1920")
+        page.evaluate("() => window.App.insertStarterTemplate()")
+        page.wait_for_timeout(700)
+        tmpl = page.evaluate("() => { const os = window.App.canvas.getObjects(); return {n: os.length, fa: os.some(o => /text/.test(o.type) && o.direction === 'rtl')}; }")
+        record("starter template (Persian poster)", "PASS" if (tmpl["n"] >= 5 and tmpl["fa"]) else "FAIL",
+               f"objects={tmpl['n']} rtlText={tmpl['fa']}")
         page.screenshot(path=str(SHOTS / "02-new-document.png"))
 
         # 3. English text via keyboard
@@ -103,7 +112,28 @@ def main() -> int:
         page.evaluate("() => window.App.canvas.setActiveObject(window.App.canvas.getObjects().slice(-1)[0])")
         page.select_option("#t-family", "Estedad")
         fam = page.evaluate("() => window.App.canvas.getObjects().slice(-1)[0].fontFamily")
-        record("font switching", "PASS" if fam == "Estedad" else "FAIL", f"fontFamily={fam}")
+        fam_count = page.evaluate("() => window.Fonts ? window.Fonts.families.length : 0")
+        record("font switching (418-family catalog)", "PASS" if (fam == "Estedad" and fam_count >= 400) else "FAIL",
+               f"fontFamily={fam} families={fam_count}")
+
+        # 5b. font manager v2: cats chips, apply button really applies
+        page.evaluate("() => window.UI.openDialog('fonts')")
+        page.wait_for_timeout(500)
+        fm = page.evaluate("""() => {
+          const chips = document.querySelectorAll('#font-cats button').length;
+          const rows = document.querySelectorAll('#font-list .font-row').length;
+          const count = document.getElementById('font-count').textContent;
+          const btn = document.querySelector('#font-list button.apply[data-fam="Lalezar"]');
+          const target = window.App.canvas.getObjects().filter(o => /text/.test(o.type)).slice(-1)[0];
+          window.App.canvas.setActiveObject(target);
+          btn.click();
+          return {chips, rows, count, applied: target.fontFamily};
+        }""")
+        page.wait_for_timeout(300)
+        fm_ok = fm["chips"] >= 5 and fm["rows"] >= 40 and "خانواده" in fm["count"] and fm["applied"] == "Lalezar"
+        record("font manager v2 (chips + apply)", "PASS" if fm_ok else "FAIL",
+               f"chips={fm['chips']} rows={fm['rows']} applied={fm['applied']}")
+        page.keyboard.press("Escape")
 
         # 6. shape + move + resize + rotate + skew + flip
         page.click('[data-tool="rect"]')
@@ -248,7 +278,7 @@ def main() -> int:
         page.wait_for_timeout(1200)
         mp_status = page.text_content("#mp-status")
         page.screenshot(path=str(SHOTS / "06-minipaint.png"))
-        record("miniPaint round-trip", "PASS" if (mp_ready and "returned" in (mp_status or "")) else "FAIL", mp_status)
+        record("miniPaint round-trip", "PASS" if (mp_ready and "بازگشت" in (mp_status or "")) else "FAIL", mp_status)
         page.evaluate("() => document.getElementById('dlg-raster').close()")
 
         # 16. SVG-Edit round-trip
@@ -260,7 +290,7 @@ def main() -> int:
         page.wait_for_timeout(1200)
         sv_status = page.text_content("#sv-status")
         page.screenshot(path=str(SHOTS / "07-svgedit.png"))
-        record("SVG-Edit round-trip", "PASS" if "sent" in (sv_status or "") or "returned" in (sv_status or "") else "FAIL", sv_status)
+        record("SVG-Edit round-trip", "PASS" if ("ارسال شد" in (sv_status or "") or "بازگشت" in (sv_status or "")) else "FAIL", sv_status)
         page.evaluate("() => document.getElementById('dlg-vector').close()")
 
         # 17-21. exports
@@ -287,8 +317,11 @@ def main() -> int:
         page.screenshot(path=str(SHOTS / "08-final-canvas.png"))
 
         # 22. save project → reopen → compare
+        page.click("#btn-save2")
+        page.wait_for_selector("#dlg-name[open]", timeout=5000)
+        page.fill("#name-input", "audit-project")
         with page.expect_download() as dl:
-            page.click("#btn-save2")
+            page.click("#name-ok")
         proj = REPORTS / "project.pgd.json"
         dl.value.save_as(str(proj))
         meta = json.loads(proj.read_text())
