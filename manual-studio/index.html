@@ -43,6 +43,14 @@
     <label>زاویه <input type="number" id="q-angle" class="mini"></label>
   </div>
   <div class="ctx-group">
+    <button class="ghost ico" id="qa-l" title="تراز به لبه‌ی چپ">⇤</button>
+    <button class="ghost ico" id="qa-ch" title="وسط‌چین افقی">⇔</button>
+    <button class="ghost ico" id="qa-r" title="تراز به لبه‌ی راست">⇥</button>
+    <button class="ghost ico" id="qa-t" title="تراز به بالا">⇧</button>
+    <button class="ghost ico" id="qa-cv" title="وسط‌چین عمودی">⇕</button>
+    <button class="ghost ico" id="qa-b" title="تراز به پایین">⇩</button>
+  </div>
+  <div class="ctx-group">
     <input type="color" id="q-fill" value="#1d1a16" title="رنگ رویه">
     <input type="color" id="q-stroke" value="#1d1a16" title="رنگ خط">
     <button id="btn-flip-h" class="ghost" title="قرینه افقی">⇋</button>
@@ -76,13 +84,14 @@
       <div class="guides-overlay" id="guides-overlay" hidden></div>
       <div class="empty-hint" id="empty-hint" hidden>
         <h2>سند خالی است</h2>
-        <p>کلید <b>T</b> را بزنید و روی بوم کلیک کنید تا متن بیفزایید،<br>
-           <b>R</b> برای مستطیل، یا از <b>کتابخانه دارایی‌ها</b> آثر графی بگذارید.<br>
-           متن فارسی مستقیم کار می‌کند — جهت پیش‌فرض RTL است.</p>
+      <p>کلید <b>T</b> را بزنید و روی بوم کلیک کنید تا متن بیفزایید،<br>
+         <b>R</b> برای مستطیل — یا سریع‌تر: از <b>قالب‌های آماده</b> (اولین ابزار نوار کناری) یک پلت کامل بارگذاری کنید.<br>
+         متن فارسی مستقیم کار می‌کند — جهت پیش‌فرض RTL است.</p>
       </div>
     </div>
     <footer class="statusbar">
       <span id="status-doc">1080 × 1350 px</span>
+      <span id="status-count">اشیاء: 0</span>
       <span id="status-sel">چیزی انتخاب نشده</span>
       <span id="status-zoom2">بزرگ‌نمایی 100%</span>
       <span id="status-pos">0, 0</span>
@@ -247,6 +256,8 @@
       <option value="2480x3508">A4 عمودی · 300 dpi</option>
       <option value="3699x5201">A3 عمودی · 300 dpi + حاشیه</option>
       <option value="4200x5910">A2 عمودی · 300 dpi</option>
+      <option value="1050x600">کارت ویزیت · ۹×۵ سانتی‌متر · 300 dpi</option>
+      <option value="1584x396">کاور لینکدین · 1584×396</option>
       <option value="custom">دلخواه…</option>
     </select></label>
     <label>پهنا <input type="number" id="doc-w" value="1080"></label>
@@ -257,9 +268,11 @@
 </dialog>
 
 <dialog id="dlg-templates" class="studio-dialog wide">
-  <h2>قالب‌های آماده — هشت سبک، همه‌ی لایه‌ها ویرایش‌پذیر</h2>
+  <h2>قالب‌های آماده — ۲۳ پلت در ۵ دسته، همه‌ی لایه‌ها ویرایش‌پذیر</h2>
+  <input type="search" id="tpl-search" placeholder="جست‌وجوی قالب: فروش، استوری، نقل‌قول، کارت…">
+  <div class="tpl-cats" id="tpl-cats"></div>
   <div class="tpl-grid" id="tpl-grid"></div>
-  <p class="hint">هر قالب یک پوستر کامل ۱۰۸۰×۱۳۵۰ می‌سازد: پس‌زمینه، هندسه، تیتر و متن‌ها جدا جدا. الگوها از مولدهای مخزن می‌آیند؛ فونت‌ها از کاتالوگ مشترک.</p>
+  <p class="hint">هر قالب اندازه‌ی سند خودش را می‌سازد (پوستر ۱۰۸۰×۱۳۵۰، استوری ۱۰۸۰×۱۹۲۰، کارت ویزیت ۹×۵ سانتی‌متر ۳۰۰dpi، بنر ۱۹۲۰×۱۰۸۰). پیش‌نمایش‌ها رندر واقعی همان قالب‌اند. الگوها از مولدهای مخزن؛ فونت‌ها از کاتالوگ مشترک.</p>
 </dialog>
 
 <dialog id="dlg-name" class="studio-dialog">
@@ -397,6 +410,9 @@
     <tr><td>Ctrl+Z / Ctrl+Shift+Z</td><td>واگرد / ازنو</td></tr>
     <tr><td>جهت‌نما</td><td>حرکت ریز انتخاب (Shift = 10px)</td></tr>
     <tr><td>Ctrl+چرخ ماوس</td><td>بزرگ‌نمایی</td><td>کلیک راست</td><td>منوی زمینه</td></tr>
+    <tr><td>Ctrl+C / X / V</td><td>کپی / برش / جای‌گذاری</td><td>Ctrl+D</td><td>تکثیر سریع</td></tr>
+    <tr><td>Ctrl+0 / Ctrl+1</td><td>جای‌گیری / اندازه‌ی واقعی</td><td>+ / −</td><td>بزرگ/کوچک‌نمایی</td></tr>
+    <tr><td>Ctrl+] / Ctrl+[</td><td>لایه جلوتر / عقب‌تر</td></tr>
   </table>
   <footer><button id="help-close" class="primary">فهمیدم</button></footer>
 </dialog>

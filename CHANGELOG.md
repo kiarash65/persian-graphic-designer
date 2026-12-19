@@ -1,5 +1,29 @@
 # Changelog
 
+## v0.3.0 — Manual Studio v2: 23-plate template library and a faster workflow
+
+- **Template library rebuilt**: 23 ready-made Persian plates in 5 categories —
+  posters (11: the 8 showcase styles + sale/lecture/sport), social square posts
+  (4: quote, product, tip, announcement), story/reels (3: sale countdown,
+  podcast, event-day), business cards (2: classic 9×5cm, modern dark) and
+  web banners (3: YouTube thumbnail, hero banner, LinkedIn cover). Each plate
+  sets its own document size and lands as fully editable fabric layers.
+- **Templates dialog v2**: category chips (۶ chips), live search, and REAL
+  thumbnails — every card is rendered from the template objects on an offscreen
+  canvas, not a mockup. Click anywhere on a card to load it.
+- **UX upgrades**: edge/center snapping with live red snap guides (zoom-aware
+  tolerance), internal clipboard (Ctrl+C/X/V) alongside Ctrl+D duplicate,
+  8 new shortcuts (Ctrl+0 fit, Ctrl+1 100%, +/- zoom, Ctrl+]/[ layer order),
+  quick-align buttons in the context bar, object counter in the status bar,
+  a dedicated «قالب‌های آماده» tool in the side rail and a پرونده-menu entry,
+  business-card (9×5cm 300dpi) and LinkedIn-cover document presets.
+- **Docs**: MANUAL_STUDIO_GUIDE gained a templates/snap/clipboard section;
+  bilingual README studio bullets updated to the 23-plate library.
+- **QA**: full GUI suite still 21/21 with zero console errors; a dedicated
+  probe verifies the dialog (6 chips, 23 cards, 23 live thumbs), category
+  filtering, and that new-category templates set the right document size
+  (card 1050×600 with 9 objects, story 1080×1920 with 17 objects).
+
 ## v0.2.0 — showcase gallery, ready-made templates, and the canvas fix
 
 - **Fixed the canvas-invisibility root cause**: one CSS line

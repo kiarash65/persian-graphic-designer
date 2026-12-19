@@ -77,6 +77,8 @@ App.updateStatus = function () {
   $('status-sel').textContent = o ? `${typeName(o)} انتخاب شده` : 'چیزی انتخاب نشده';
   $('status-zoom2').textContent = `بزرگ‌نمایی ${Math.round(App.state.zoom * 100)}%`;
   $('zoom-label').textContent = `${Math.round(App.state.zoom * 100)}%`;
+  const cnt = $('status-count');
+  if (cnt) cnt.textContent = `اشیاء: ${canvas.getObjects().length}`;
   $('empty-hint').hidden = canvas.getObjects().length > 0;
 };
 
@@ -315,6 +317,23 @@ App.duplicate = function () {
     App.refreshLayers(); scheduleSnapshot();
   });
 };
+App.clipboard = null;
+App.copySel = function () {
+  const o = App.sel(); if (!o) return;
+  o.clone(c => { App.clipboard = c; toast('کپی شد — با Ctrl+V جای‌گذاری کنید'); });
+};
+App.cutSel = function () {
+  const o = App.sel(); if (!o) return;
+  App.copySel(); App.deleteSel();
+};
+App.paste = function () {
+  if (!App.clipboard) { toast('کلیپ‌بورد خالی است — اول با Ctrl+C کپی کنید'); return; }
+  App.clipboard.clone(c => {
+    c.set({ left: (c.left || 0) + 40, top: (c.top || 0) + 40 });
+    canvas.add(c); canvas.setActiveObject(c);
+    App.refreshLayers(); scheduleSnapshot();
+  });
+};
 App.deleteSel = function () {
   const o = App.sel(); if (!o) return;
   canvas.remove(o);
@@ -481,6 +500,8 @@ App.exportAs = function (fmt, scale = 2, area = 'canvas', transparent = false) {
 /* ---------- tools ---------- */
 const TOOLS = [
   { id: 'select', icon: 'pointer', label: 'انتخاب (V)' },
+  { sep: true },
+  { id: 'templates', icon: 'layout-grid', label: 'قالب‌های آماده — ۲۳ پلت' },
   { id: 'rect', icon: 'square', label: 'مستطیل (R)' },
   { id: 'roundrect', icon: 'rounded', label: 'مستطیل گردگوشه' },
   { id: 'circle', icon: 'circle', label: 'دایره (O)' },
@@ -523,7 +544,8 @@ App.setTool = function (tool) {
   App.state.tool = tool;
   document.querySelectorAll('#toolrail .tool').forEach(b =>
     b.classList.toggle('active', b.dataset.tool === tool));
-  $('ctx-tool-label').textContent = { select: 'ابزار انتخاب', rect: 'مستطیل', roundrect: 'مستطیل گرد',
+  $('ctx-tool-label').textContent = { select: 'ابزار انتخاب', templates: 'قالب‌های آماده',
+    rect: 'مستطیل', roundrect: 'مستطیل گرد',
     circle: 'دایره', ellipse: 'بیضی', triangle: 'مثلث', polygon: 'شش‌ضلعی', star: 'ستاره',
     line: 'خط', arrow: 'پیکان', speech: 'حباب گفتار', frame: 'کادر', svgpath: 'مسیر SVG',
     draw: 'قلم آزاد', text: 'متن', image: 'تصویر' }[tool] || tool;
@@ -540,7 +562,7 @@ App.setTool = function (tool) {
     App.addShape(tool);
     App.setTool('select');
   }
-  if (tool === 'raster' || tool === 'vector' || tool === 'patterns' || tool === 'assets' || tool === 'fonts') {
+  if (tool === 'raster' || tool === 'vector' || tool === 'patterns' || tool === 'assets' || tool === 'fonts' || tool === 'templates') {
     window.UI.openDialog(tool);
     App.setTool('select');
   }
@@ -558,14 +580,30 @@ canvas.on('selection:cleared', () => { App.refreshLayers(); App.updateStatus(); 
 
 /* snapping + pan + zoom */
 let spaceDown = false;
+/* نشانه‌گیری هوشمند: لبه و مرکز سند + خط راهنمای زنده */
+let snapLinesActive = false;
+const clearSnapLines = () => {
+  if (!snapLinesActive) return;
+  snapLinesActive = false;
+  window.UI_showSnapLines && window.UI_showSnapLines([]);
+};
 canvas.on('object:moving', e => {
   if (!$('chk-snap').checked) return;
   const o = e.target;
-  const cx = App.doc.w / 2, cy = App.doc.h / 2;
-  const snap = (v, t) => Math.abs(v - t) < 8 ? t : v;
-  o.set({ left: snap(o.left + o.getScaledWidth() / 2, cx) - o.getScaledWidth() / 2,
-          top: snap(o.top + o.getScaledHeight() / 2, cy) - o.getScaledHeight() / 2 });
+  const w = o.getScaledWidth(), h = o.getScaledHeight();
+  const tol = 8 / Math.max(0.2, App.state.zoom);
+  const lines = [];
+  for (const [v, t] of [[o.left, 0], [o.left + w / 2, App.doc.w / 2], [o.left + w, App.doc.w]]) {
+    if (Math.abs(v - t) < tol) { o.set('left', o.left + (t - v)); lines.push({ axis: 'v', pos: t }); break; }
+  }
+  for (const [v, t] of [[o.top, 0], [o.top + h / 2, App.doc.h / 2], [o.top + h, App.doc.h]]) {
+    if (Math.abs(v - t) < tol) { o.set('top', o.top + (t - v)); lines.push({ axis: 'h', pos: t }); break; }
+  }
+  snapLinesActive = lines.length > 0;
+  window.UI_showSnapLines && window.UI_showSnapLines(lines);
 });
+canvas.on('object:modified', clearSnapLines);
+canvas.on('mouse:up', clearSnapLines);
 
 const wrap = $('canvas-wrap');
 wrap.addEventListener('wheel', e => {
@@ -597,6 +635,13 @@ document.addEventListener('keydown', e => {
   if ((e.ctrlKey || e.metaKey) && (e.key === 'y' || (e.key === 'z' && e.shiftKey))) { e.preventDefault(); App.restore(App.state.histIdx + 1); }
   if ((e.ctrlKey || e.metaKey) && e.key === 'g') { e.preventDefault(); e.shiftKey ? App.ungroup() : App.group(); }
   if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); App.saveProject(false); }
+  if ((e.ctrlKey || e.metaKey) && e.key === 'c') { e.preventDefault(); App.copySel(); }
+  if ((e.ctrlKey || e.metaKey) && e.key === 'x') { e.preventDefault(); App.cutSel(); }
+  if ((e.ctrlKey || e.metaKey) && e.key === 'v') { e.preventDefault(); App.paste(); }
+  if ((e.ctrlKey || e.metaKey) && e.key === '0') { e.preventDefault(); App.zoomFit(); }
+  if ((e.ctrlKey || e.metaKey) && e.key === '1') { e.preventDefault(); App.setZoom(1); }
+  if ((e.ctrlKey || e.metaKey) && e.key === ']') { e.preventDefault(); App.order('up'); }
+  if ((e.ctrlKey || e.metaKey) && e.key === '[') { e.preventDefault(); App.order('down'); }
   const k = e.key.toLowerCase();
   if (!e.ctrlKey && !e.metaKey) {
     if (k === 'v' || k === 'escape') App.setTool('select');
@@ -605,6 +650,8 @@ document.addEventListener('keydown', e => {
     if (k === 'o') App.addShape('circle');
     if (k === 'l') App.addShape('line');
     if (k === 'p') App.setTool('draw');
+    if (k === '+' || k === '=') App.setZoom(App.state.zoom * 1.2);
+    if (k === '-') App.setZoom(App.state.zoom * 0.83);
   }
   if (App.sel() && ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) {
     e.preventDefault();
