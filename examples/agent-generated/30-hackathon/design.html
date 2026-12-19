@@ -1,0 +1,107 @@
+<!doctype html>
+<!-- SAMPLE 30 — Tech Hackathon Poster: «هک‌آتهونِ تهران» (1080x1350). Style: neon night — dual radial glow, chess grid, glass schedule card, gradient headline. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>هک‌آتهونِ تهران — پوستر رویداد فناوری</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  .canvas { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+
+  body { background-color: #0B1026;
+    background-image:
+      radial-gradient(700px 520px at 82% 8%, rgba(34,211,238,0.20) 0%, rgba(34,211,238,0) 60%),
+      radial-gradient(760px 560px at 12% 62%, rgba(225,29,143,0.20) 0%, rgba(225,29,143,0) 62%);
+    color: #F1F5FF; font-family: "Vazirmatn"; font-weight: 700; }
+
+  .grid { position: absolute; inset: 0; background:
+      repeating-linear-gradient(0deg, rgba(148,163,255,0.10) 0 1px, transparent 1px 72px),
+      repeating-linear-gradient(90deg, rgba(148,163,255,0.10) 0 1px, transparent 1px 72px); }
+
+  .kicker { position: absolute; top: 64px; inset-inline: 84px;
+    display: flex; justify-content: space-between; align-items: baseline; }
+  .kicker .fa { font-size: 20px; font-weight: 700; color: #22D3EE; }
+  .kicker .en { direction: ltr; font-family: "Zira Code"; font-size: 15px;
+    font-weight: 700; color: #7C86B8; letter-spacing: 0.22em; }
+
+  .t1 { position: absolute; top: 148px; inset-inline-start: 84px;
+    font-family: "Estedad"; font-weight: 900; font-size: 128px;
+    line-height: 1.15; color: #F1F5FF; }
+  .t2 { position: absolute; top: 336px; inset-inline-start: 86px;
+    font-family: "Estedad"; font-weight: 900; font-size: 96px; line-height: 1.2;
+    color: transparent;
+    background: linear-gradient(90deg, #22D3EE, #E11D8F);
+    -webkit-background-clip: text; background-clip: text; }
+
+  .gems { position: absolute; top: 150px; inset-inline-end: 92px; }
+
+  .card { position: absolute; top: 528px; inset-inline-start: 84px; width: 560px;
+    background: #121A38; border: 2px solid rgba(255,255,255,0.22);
+    border-radius: 18px; padding: 26px 30px 22px; }
+  .card h3 { font-family: "Estedad"; font-weight: 900; font-size: 30px;
+    color: #22D3EE; margin-bottom: 14px; }
+  .row { display: flex; align-items: baseline; gap: 14px; padding: 9px 0; }
+  .row .t { direction: ltr; font-family: "Zira Code"; font-weight: 700;
+    font-size: 16px; color: #FF7CC0; min-width: 86px; }
+  .row .d { font-size: 18px; font-weight: 700; color: #F1F5FF; }
+  .row .d small { display: block; font-weight: 700; font-size: 14px;
+    color: #A6B0DF; margin-top: 3px; }
+
+  .prizes { position: absolute; top: 528px; inset-inline-start: 690px; width: 306px; }
+  .prize { background: #0E2233; border: 2px solid rgba(34,211,238,0.5);
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 14px; }
+  .prize .p { font-size: 18px; font-weight: 700; color: #F1F5FF; }
+  .prize .p b { color: #22D3EE; }
+  .prize.alt { background: #20102E; border-color: rgba(225,29,143,0.5); }
+  .prize.alt .p b { color: #F45EA9; }
+
+  .footer { position: absolute; top: 1176px; inset-inline: 0; height: 174px;
+    background: rgba(7,10,26,0.85); border-top: 2px solid rgba(34,211,238,0.45);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 84px; }
+  .footer .fa { font-size: 18px; font-weight: 700; color: #C9D2FF; line-height: 1.8; }
+  .footer .en { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    font-weight: 700; color: #8A94C9; letter-spacing: 0.2em; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="grid"></div>
+  <div class="kicker">
+    <span class="fa">دو روز، چهل‌و‌هشت ساعت، یک محصولِ کارا</span>
+    <span class="en">TEHRAN HACKATHON · WINTER</span>
+  </div>
+  <div class="t1">هک‌آتهونِ تهران</div>
+  <div class="t2">۴۸ ساعتِ ساختن</div>
+  <svg class="gems" width="330" height="330" viewBox="0 0 330 330" aria-hidden="true">
+    <rect x="80" y="80" width="170" height="170" fill="none" stroke="#22D3EE" stroke-width="4" transform="rotate(45 165 165)"/>
+    <rect x="120" y="120" width="90" height="90" fill="rgba(34,211,238,0.16)" stroke="#E11D8F" stroke-width="4" transform="rotate(45 165 165)"/>
+    <rect x="8" y="8" width="46" height="46" fill="none" stroke="#E11D8F" stroke-width="3" transform="rotate(45 31 31)"/>
+    <rect x="276" y="276" width="46" height="46" fill="none" stroke="#22D3EE" stroke-width="3" transform="rotate(45 299 299)"/>
+    <circle cx="300" cy="60" r="7" fill="#F45EA9"/>
+    <circle cx="42" cy="286" r="7" fill="#22D3EE"/>
+  </svg>
+  <div class="card">
+    <h3>برنامه‌ی دو روز</h3>
+    <div class="row"><span class="t">09:00</span><span class="d">ثبت‌نام و تحویلِ بسته<small>صبحانه در محل — تالارِ ساخته</small></span></div>
+    <div class="row"><span class="t">10:30</span><span class="d">معرفیِ مسئله‌ها و تشکیلِ تیم<small>شش مسئله‌ی واقعی از شش سازمانِ میزبان</small></span></div>
+    <div class="row"><span class="t">14:00</span><span class="d">ساختن — شبِ اوّل<small>مِنتورها تا ساعت ۲۲ در تالار می‌مانند</small></span></div>
+    <div class="row"><span class="t">18:00</span><span class="d">ارائه‌ها و داوریِ زنده<small>هر تیم ۷ دقیقه + سه دقیقه پرسش</small></span></div>
+  </div>
+  <div class="prizes">
+    <div class="prize"><div class="p">جایزه‌ی اوّل: <b>۳۰ میلیون تومان</b><small style="display:block;font-size:14px;color:#A6B0DF;margin-top:4px">+ تندیسِ هک‌آتهون</small></div></div>
+    <div class="prize alt"><div class="p">جایزه‌ی دوّم: <b>۱۵ میلیون تومان</b></div></div>
+    <div class="prize"><div class="p">میان‌برِ استارتاپ: <b>دعوت به شتاب‌دهنده</b></div></div>
+  </div>
+  <div class="footer">
+    <span class="fa">به‌همراهِ جامعه‌ی توسعه‌دهندگانِ تهران — ظرفیت: ۱۲۰ نفر، تیم‌های ۳ تا ۴ نفره</span>
+    <span class="en">48H BUILD · 6 TRACKS · 1 WEEKEND</span>
+  </div>
+</div>
+
+</body>
+</html>

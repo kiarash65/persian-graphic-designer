@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- SAMPLE 21 — Jazz Night Poster: «آوازِ کوچه» (1080x1350). Style: dark modern jazz poster — vinyl circles, sound waves, rotated ticket. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>آوازِ کوچه — پوستر شبِ جاز</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  .canvas { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+
+  body { background: #14121B; color: #F6EFE3; font-family: "Vazirmatn"; font-weight: 700; }
+  .kicker { position: absolute; top: 64px; inset-inline: 84px;
+    display: flex; justify-content: space-between; align-items: baseline; }
+  .kicker .fa { font-size: 21px; font-weight: 700; color: #F0A32B; }
+  .kicker .en { direction: ltr; font-family: "Zira Code"; font-size: 15px;
+    font-weight: 700; color: #A9A6C6; letter-spacing: 0.22em; }
+
+  .vinyl { position: absolute; top: 96px; inset-inline-start: 46px; }
+
+  .t1 { position: absolute; top: 168px; inset-inline-start: 84px;
+    font-family: "Lalezar"; font-size: 172px; line-height: 1.06;
+    color: #F6EFE3; }
+  .t2 { position: absolute; top: 402px; inset-inline-start: 86px;
+    font-family: "Estedad"; font-weight: 900; font-size: 96px; line-height: 1.15;
+    color: transparent; -webkit-text-stroke: 3px #F0A32B; }
+
+  .chips { position: absolute; top: 592px; inset-inline-start: 84px;
+    display: flex; gap: 14px; }
+  .chip { border: 2px solid #F0A32B; color: #F6EFE3; padding: 10px 22px 12px;
+    font-size: 20px; font-weight: 700; }
+  .chip b { color: #F0A32B; font-weight: 700; }
+
+  .ticket { position: absolute; top: 712px; inset-inline-start: 84px;
+    width: 780px; background: #F0A32B; color: #14121B;
+    font-family: "Lalezar"; font-size: 36px; line-height: 1.5;
+    padding: 14px 34px 10px; transform: rotate(-2deg);
+    transform-origin: center; box-shadow: 10px 10px 0 #2A2440; }
+
+  .waves { position: absolute; top: 866px; inset-inline-start: 84px; }
+
+  .band { position: absolute; top: 1160px; inset-inline: 0; height: 190px;
+    background: #1D1A28; border-top: 3px solid #F0A32B;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 84px; }
+  .band .fa { font-size: 18px; font-weight: 700; color: #C9C4DB; line-height: 1.8; }
+  .band .en { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    font-weight: 700; color: #9C97BD; letter-spacing: 0.18em; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <svg class="vinyl" width="330" height="330" viewBox="0 0 330 330" aria-hidden="true">
+    <circle cx="165" cy="165" r="160" fill="none" stroke="#2A2440" stroke-width="26"/>
+    <circle cx="165" cy="165" r="120" fill="none" stroke="#332C4C" stroke-width="10"/>
+    <circle cx="165" cy="165" r="92"  fill="none" stroke="#2A2440" stroke-width="14"/>
+    <circle cx="165" cy="165" r="58"  fill="#F0A32B"/>
+    <circle cx="165" cy="165" r="10"  fill="#14121B"/>
+  </svg>
+  <div class="kicker">
+    <span class="fa">سریِ شب‌های موسیقی زنده · فصلِ دوم</span>
+    <span class="en">LIVE MUSIC SERIES — VOL.2</span>
+  </div>
+  <div class="t1">آوازِ کوچه</div>
+  <div class="t2">شبِ جازِ تهران</div>
+  <div class="chips">
+    <span class="chip"><b>شنبه</b> ۲۸ فروردین</span>
+    <span class="chip">ساعت <b>۲۰:۳۰</b></span>
+    <span class="chip"><b>کوچه‌ی هنر</b>، پلاک ۱۲</span>
+  </div>
+  <div class="ticket">سه‌گانه‌ی ساُندروم · بیاتِ اصفهان · بداهه‌نوازی تا نیمه‌شب</div>
+  <svg class="waves" width="912" height="240" viewBox="0 0 912 240" aria-hidden="true">
+    <path d="M0 120 Q114 40 228 120 T456 120 T684 120 T912 120" fill="none" stroke="#332C4C" stroke-width="8"/>
+    <path d="M0 120 Q114 200 228 120 T456 120 T684 120 T912 120" fill="none" stroke="#F0A32B" stroke-width="8"/>
+    <path d="M0 60  Q76 0  152 60  T304 60  T456 60  T608 60 T760 60 T912 60" fill="none" stroke="#2A2440" stroke-width="6"/>
+    <path d="M0 180 Q76 240 152 180 T304 180 T456 180 T608 180 T760 180 T912 180" fill="none" stroke="#2A2440" stroke-width="6"/>
+  </svg>
+  <div class="band">
+    <span class="fa">تالارِ کوچه — گنجایش ۱۲۰ نفر · بلیت‌ها از ابتدای هفته در محل توزیع می‌شود</span>
+    <span class="en">KUCHE JAZZ · TEHRAN 1405</span>
+  </div>
+</div>
+
+</body>
+</html>

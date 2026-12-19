@@ -1,0 +1,103 @@
+<!doctype html>
+<!-- SAMPLE 24 — Football Derby Poster: «شبِ دربیِ پایتخت» (1080x1350). Style: modern sport — pitch stripes, giant Estedad headline, SVG ball, score card. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>شبِ دربیِ پایتخت — پوستر مسابقه</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  .canvas { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+
+  body { background-color: #0C6C35;
+    background-image: repeating-linear-gradient(90deg, #0E7A3C 0 130px, #0C6C35 130px 260px);
+    color: #F7F3E8; font-family: "Vazirmatn"; font-weight: 700; }
+  .kicker { position: absolute; top: 64px; inset-inline: 84px;
+    display: flex; justify-content: space-between; align-items: baseline; }
+  .kicker .fa { font-size: 24px; font-weight: 700; color: #F2C94C; }
+  .kicker .en { direction: ltr; font-family: "Zira Code"; font-size: 15px;
+    font-weight: 700; color: #BFE3C6; letter-spacing: 0.22em; }
+
+  .t1 { position: absolute; top: 152px; inset-inline-start: 84px;
+    font-family: "Estedad"; font-weight: 900; font-size: 168px;
+    line-height: 1.1; color: #F7F3E8; }
+  .t2 { position: absolute; top: 388px; inset-inline-start: 86px;
+    font-family: "Estedad"; font-weight: 900; font-size: 132px; line-height: 1.1;
+    color: transparent; -webkit-text-stroke: 4px #F2C94C; }
+  .tag { position: absolute; top: 596px; inset-inline-start: 84px;
+    background: #C42B1C; color: #F7F3E8; font-family: "Lalezar";
+    font-size: 44px; padding: 6px 30px 2px; transform: rotate(-1.5deg);
+    box-shadow: 8px 8px 0 rgba(0,0,0,0.35); }
+
+  .ball { position: absolute; top: 148px; inset-inline-end: 96px; }
+  .speed { position: absolute; top: 210px; inset-inline-end: 320px; }
+
+  .score { position: absolute; top: 756px; inset-inline-start: 84px; width: 912px;
+    background: #07321B; border: 3px solid #F2C94C;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 28px 40px; }
+  .score .team { font-family: "Estedad"; font-weight: 900; font-size: 40px;
+    color: #F7F3E8; }
+  .score .team small { display: block; font-family: "Vazirmatn"; font-weight: 700;
+    font-size: 17px; color: #BFE3C6; margin-top: 8px; }
+  .score .num { direction: ltr; font-family: "Zira Code"; font-weight: 700;
+    font-size: 84px; color: #F2C94C; line-height: 1; }
+
+  .info { position: absolute; top: 1004px; inset-inline-start: 84px;
+    display: flex; gap: 14px; }
+  .pill { border: 2px solid #F7F3E8; color: #F7F3E8; padding: 10px 22px 12px;
+    font-size: 19px; font-weight: 700; }
+  .pill b { color: #F2C94C; }
+
+  .band { position: absolute; top: 1146px; inset-inline: 0; height: 204px;
+    background: #07321B; border-top: 3px solid #F2C94C;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 84px; }
+  .band .fa { font-size: 18px; font-weight: 700; color: #BFE3C6; line-height: 1.8; }
+  .band .en { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    font-weight: 700; color: #7BA887; letter-spacing: 0.2em; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="kicker">
+    <span class="fa">هفته‌ی سی‌وچهارم لیستِ شهر — شبِ جدالِ سرخ و آبی</span>
+    <span class="en">CITY LEAGUE · MATCHDAY 34</span>
+  </div>
+  <div class="t1">شبِ دربیِ</div>
+  <div class="t2">پایتخت</div>
+  <div class="tag">سرخ‌ها × آبی‌ها — یک شب، یک شهر</div>
+  <svg class="ball" width="260" height="260" viewBox="0 0 260 260" aria-hidden="true">
+    <circle cx="130" cy="130" r="122" fill="#F7F3E8"/>
+    <circle cx="130" cy="130" r="122" fill="none" stroke="#07321B" stroke-width="6"/>
+    <polygon points="130,72 186,114 164,180 96,180 74,114" fill="#07321B"/>
+    <polygon points="130,20 158,44 130,72 102,44" fill="#0C6C35"/>
+    <circle cx="60" cy="80" r="16" fill="#0C6C35"/><circle cx="200" cy="80" r="16" fill="#0C6C35"/>
+    <circle cx="80" cy="212" r="16" fill="#0C6C35"/><circle cx="180" cy="212" r="16" fill="#0C6C35"/>
+  </svg>
+  <svg class="speed" width="420" height="140" viewBox="0 0 420 140" aria-hidden="true">
+    <rect x="0" y="10" width="420" height="14" fill="#F2C94C" opacity="0.85" transform="skewY(-6)"/>
+    <rect x="40" y="62" width="380" height="14" fill="#F7F3E8" opacity="0.6" transform="skewY(-6)"/>
+    <rect x="0" y="114" width="300" height="14" fill="#C42B1C" opacity="0.8" transform="skewY(-6)"/>
+  </svg>
+  <div class="score">
+    <span class="team">سرخ‌های جنوب<small>صدرنشینِ فصل — بردِ آخرین دیدار</small></span>
+    <span class="num">3 — 2</span>
+    <span class="team">آبی‌های شمال<small>پیگیرِ صدر — بردِ دو هفته‌ی پیاپی</small></span>
+  </div>
+  <div class="info">
+    <span class="pill"><b>جمعه</b> ساعت ۲۱:۰۰</span>
+    <span class="pill">ورزشگاهِ شهید کاظمی</span>
+    <span class="pill">دروازه‌ها از ساعت <b>۱۷</b></span>
+  </div>
+  <div class="band">
+    <span class="fa">پخشِ زنده از رادیوی شهر — میزبانِ پیش‌بازی: کافه‌ی نیمه‌ی دوم، ساعت ۱۸:۳۰</span>
+    <span class="en">MATCHDAY 34 · KAZAMI STADIUM</span>
+  </div>
+</div>
+
+</body>
+</html>

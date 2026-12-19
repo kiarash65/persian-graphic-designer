@@ -1,0 +1,104 @@
+<!doctype html>
+<!-- SAMPLE 23 — Retro Cinema Festival: «سینما پارس» (1080x1350). Style: 1960s cinema — sunburst rays, cream disc, vertical film strip, halftone band. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>سینما پارس — پوستر جشنواره‌ی فیلم کلاسیک</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  .canvas { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+
+  body { background: #F2E7D0; color: #221B12; font-family: "Vazirmatn"; }
+  .rays { position: absolute; inset: 0; }
+  .disc { position: absolute; top: 66px; inset-inline-start: 240px;
+    width: 600px; height: 600px; border-radius: 50%; background: #F2E7D0;
+    border: 6px solid #221B12; }
+  .strip { position: absolute; top: 0; inset-inline-end: 0; width: 116px; height: 1350px;
+    background:
+      repeating-linear-gradient(0deg, #221B12 0 34px, #F2E7D0 34px 58px 0 34px),
+      #1B1510; }
+  .strip-core { position: absolute; top: 0; inset-inline-end: 26px; width: 64px; height: 1350px;
+    background: repeating-linear-gradient(0deg, #1B1510 0 44px, transparent 44px 78px); }
+
+  .kicker { position: absolute; top: 112px; inset-inline-start: 84px;
+    font-family: "Zira Code"; direction: ltr; font-size: 16px; font-weight: 700;
+    color: #8A5A18; letter-spacing: 0.2em; }
+  .t1 { position: absolute; top: 190px; inset-inline: 0; text-align: center;
+    font-family: "B Titr"; font-size: 132px; line-height: 1.35; color: #A93B2A; }
+  .sub { position: absolute; top: 452px; inset-inline-start: 170px; width: 600px;
+    background: #A93B2A; color: #F6E9CF; font-family: "B Lotus";
+    font-size: 31px; font-weight: 700; text-align: center;
+    padding: 16px 10px 18px; }
+
+  .cards { position: absolute; top: 610px; inset-inline-start: 84px;
+    display: flex; gap: 18px; }
+  .card { width: 252px; background: #F9F2E2; border: 3px solid #221B12;
+    box-shadow: 8px 8px 0 #221B12; }
+  .card .head { background: #221B12; color: #F2E7D0; font-family: "B Titr";
+    font-size: 26px; text-align: center; padding: 12px 8px 10px; }
+  .card .body { padding: 14px 16px 16px; font-size: 16px; line-height: 1.9;
+    color: #221B12; }
+  .card .yr { font-family: "Zira Code"; direction: ltr; font-weight: 700;
+    font-size: 14px; color: #8A5A18; }
+
+  .dots { position: absolute; top: 1018px; inset-inline-start: 84px; width: 620px; height: 130px;
+    background-image: radial-gradient(circle, #241B10 2.4px, transparent 2.8px);
+    background-size: 15px 15px; }
+  .note { position: absolute; top: 1030px; inset-inline-start: 740px; width: 256px;
+    font-size: 17px; line-height: 2; color: #221B12; }
+  .note b { color: #A93B2A; }
+
+  .footer { position: absolute; top: 1236px; inset-inline: 84px;
+    border-top: 3px solid #221B12; padding-top: 16px;
+    display: flex; justify-content: space-between; align-items: baseline; }
+  .footer .fa { font-size: 17px; font-weight: 700; color: #221B12; }
+  .footer .en { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    font-weight: 700; color: #8A5A18; letter-spacing: 0.18em; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <svg class="rays" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+    <g fill="#D99A2B" opacity="0.85">
+      <polygon points="540,360 180,-40 300,-40"/><polygon points="540,360 420,-40 540,-40"/>
+      <polygon points="540,360 660,-40 780,-40"/><polygon points="540,360 900,-40 1020,-40"/>
+      <polygon points="540,360 -40,120 -40,260"/><polygon points="540,360 1120,120 1120,260"/>
+    </g>
+    <g fill="#A93B2A" opacity="0.8">
+      <polygon points="540,360 60,-40 180,-40"/><polygon points="540,360 540,-40 660,-40"/>
+      <polygon points="540,360 780,-40 900,-40"/>
+      <polygon points="540,360 -40,260 -40,420"/><polygon points="540,360 1120,260 1120,420"/>
+    </g>
+  </svg>
+  <div class="disc"></div>
+  <div class="strip"></div>
+  <div class="strip-core"></div>
+  <div class="kicker">PARS CINEMA — CLASSIC WEEK</div>
+  <div class="t1">سینما پارس</div>
+  <div class="sub">دو هفته‌ی فیلمِ کلاسیکِ ایران — نسخه‌های ۳۵ میلی‌متری</div>
+  <div class="cards">
+    <div class="card"><div class="head">سایه‌ها بر دیوار</div>
+      <div class="body">نوبتِ نمایش: هر روز ساعت ۱۷<br>سالنِ بزرگ — صندلیِ شماره‌دار<br>
+      <span class="yr">EST. 1972 — RESTORED</span></div></div>
+    <div class="card"><div class="head">کوکِ شهر</div>
+      <div class="body">نوبتِ نمایش: هر روز ساعت ۱۹<br>سالنِ کوچک — پخشِ با زیرنویس<br>
+      <span class="yr">EST. 1968 — ARCHIVE CUT</span></div></div>
+    <div class="card"><div class="head">آخرین قطار</div>
+      <div class="body">نوبتِ نمایش: جمعه‌ها ساعت ۲۱<br>پرده‌ی نقره‌ایِ دوّم — با معرفیِ منتقد<br>
+      <span class="yr">EST. 1979 — DIRECTOR'S COPY</span></div></div>
+  </div>
+  <div class="dots"></div>
+  <p class="note"><b>سینما پارس</b> پس از دو سال تعطیلی با پروژکتورِ کربنی دوباره باز می‌شود؛
+  نخستین برنامه: مرورِ فیلم‌های نئورئالِ شهر.</p>
+  <div class="footer">
+    <span class="fa">خیابانِ لاله‌زارِ نو، کوچه‌ی رحیمی — بلیت‌ها در محل</span>
+    <span class="en">35MM · DOUBLE BILL EVERY FRIDAY</span>
+  </div>
+</div>
+
+</body>
+</html>

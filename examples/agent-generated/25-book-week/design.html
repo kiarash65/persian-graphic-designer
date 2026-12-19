@@ -1,0 +1,94 @@
+<!doctype html>
+<!-- SAMPLE 25 — Book Week Poster: «هفته‌ی کتاب و نشر» (1080x1350). Style: warm editorial — burgundy nastaliq band, stats row, real-looking bookshelf of vertical spines. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>هفته‌ی کتاب و نشر — پوستر رویداد فرهنگی</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  .canvas { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+
+  body { background: #F5EFE2; color: #2C2115; font-family: "Vazirmatn"; }
+
+  .top { position: absolute; top: 0; inset-inline: 0; height: 300px;
+    background: #6E1F2C; }
+  .top .t1 { position: absolute; top: 56px; inset-inline-start: 84px;
+    font-family: "Gulzar"; font-size: 92px; line-height: 1.75; color: #F5EFE2; }
+  .top .kicker { position: absolute; top: 236px; inset-inline-end: 84px;
+    direction: ltr; text-align: end; font-family: "Zira Code"; font-size: 15px;
+    font-weight: 700; color: #E8C27C; letter-spacing: 0.22em; line-height: 1.7; }
+
+  .stats { position: absolute; top: 356px; inset-inline: 84px;
+    display: flex; gap: 16px; }
+  .stat { flex: 1; border: 2px solid #6E1F2C; background: #FBF6EA;
+    padding: 18px 20px 16px; text-align: center; }
+  .stat .n { font-family: "Markazi Text"; font-weight: 700; font-size: 52px;
+    color: #6E1F2C; line-height: 1.2; }
+  .stat .l { font-size: 16px; font-weight: 700; color: #5C4A32; margin-top: 4px; }
+
+  .lede { position: absolute; top: 560px; inset-inline-start: 84px; width: 912px;
+    font-size: 20px; line-height: 2.1; color: #2C2115; }
+  .lede b { color: #6E1F2C; }
+
+  .shelf { position: absolute; top: 730px; inset-inline: 64px; height: 470px;
+    display: flex; align-items: flex-end; gap: 12px; }
+  .book { writing-mode: vertical-rl; text-align: center;
+    font-size: 20px; font-weight: 700; color: #F5EFE2;
+    padding: 22px 0 26px; border-inline-start: 4px solid rgba(245,239,226,0.35); }
+  .b1 { background: #31555A; height: 430px; }
+  .b2 { background: #6E1F2C; height: 400px; }
+  .b3 { background: #2C3E5C; height: 445px; }
+  .b4 { background: #C99A2E; height: 380px; color: #2C2115; }
+  .b5 { background: #54427A; height: 420px; }
+  .b6 { background: #3E5E31; height: 405px; }
+  .b7 { background: #A93B2A; height: 435px; }
+  .b8 { background: #2C2115; height: 390px; }
+
+  .plank { position: absolute; top: 1200px; inset-inline: 64px; height: 16px;
+    background: #3A2C1B; box-shadow: 0 10px 0 rgba(58,44,27,0.25); }
+
+  .foot { position: absolute; top: 1244px; inset-inline: 84px;
+    display: flex; justify-content: space-between; align-items: baseline; }
+  .foot .fa { font-size: 17px; font-weight: 700; color: #2C2115; }
+  .foot .en { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    font-weight: 700; color: #6E1F2C; letter-spacing: 0.2em; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="top">
+    <div class="t1">هفته‌ی کتاب و نشر</div>
+    <div class="kicker">BOOK WEEK<br>NISHT — 1405</div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="n">۸۶</div><div class="l">ناشرِ مهمان</div></div>
+    <div class="stat"><div class="n">۳۲</div><div class="l">نشستِ نقد و گفت‌وگو</div></div>
+    <div class="stat"><div class="n">۱۲۰</div><div class="l">عنوانِ تازه‌نشر</div></div>
+    <div class="stat"><div class="n">۷</div><div class="l">روزِ برنامه</div></div>
+  </div>
+  <p class="lede"><b>بهارِ کتابِ شهر</b> امسال با میزبانیِ چهار محله برگزار می‌شود:
+  ردیف‌های کتاب، میزهای امضا، کارگاه‌های نیم‌روزیِ ویرایش و ترجمه، و شب‌های بلندِ
+  بلندخوانی برای کودکان. ورود به همه‌ی نشست‌ها آزاد است.</p>
+  <div class="shelf">
+    <div class="book b1">شهرِ خاموش</div>
+    <div class="book b2">برگِ برگ</div>
+    <div class="book b3">نامه‌ای به دریا</div>
+    <div class="book b4">ماه در آب</div>
+    <div class="book b5">خانه‌ی دوست</div>
+    <div class="book b6">راهِ ابریشم</div>
+    <div class="book b7">کاغذ و مرکب</div>
+    <div class="book b8">پایانِ باغ</div>
+  </div>
+  <div class="plank"></div>
+  <div class="foot">
+    <span class="fa">نمایشگاهِ سرپوشیده‌ی شهر — تالارِ اوّل و دوم — از ساعت ۹ تا ۲۱</span>
+    <span class="en">FA BOOK WEEK · HALL 1–2</span>
+  </div>
+</div>
+
+</body>
+</html>

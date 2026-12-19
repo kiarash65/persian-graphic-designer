@@ -1,0 +1,89 @@
+<!doctype html>
+<!-- SAMPLE 27 — Poetry Café Poster: «کافه‌ی شعر» (1080x1350). Style: dark teal chalk — line-drawn coffee cup, Hafez first ghazal in Gulzar, Blaka accent. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>کافه‌ی شعر — پوستر رویداد ادبی</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  .canvas { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+
+  body { background: #0F2E2A; color: #EFE7D4; font-family: "Vazirmatn"; font-weight: 700; }
+
+  .kicker { position: absolute; top: 64px; inset-inline: 84px;
+    display: flex; justify-content: space-between; align-items: baseline; }
+  .kicker .fa { font-size: 20px; font-weight: 700; color: #E8A33D; }
+  .kicker .en { direction: ltr; font-family: "Zira Code"; font-size: 15px;
+    font-weight: 700; color: #A8CFC0; letter-spacing: 0.22em; }
+
+  .cup { position: absolute; top: 128px; inset-inline-end: 84px; }
+
+  .t1 { position: absolute; top: 176px; inset-inline-start: 84px;
+    font-family: "Lalezar"; font-size: 150px; line-height: 1.1; color: #EFE7D4; }
+  .t2 { position: absolute; top: 400px; inset-inline-start: 86px;
+    font-family: "Blaka"; font-size: 74px; color: #E8A33D; line-height: 1.4; }
+
+  .verse { position: absolute; top: 580px; inset-inline-start: 120px; width: 780px;
+    text-align: center; font-family: "Gulzar"; font-size: 52px; line-height: 2.05;
+    color: #EFE7D4; }
+  .verse .who { display: block; font-family: "Vazirmatn"; font-weight: 700;
+    font-size: 19px; color: #E8A33D; margin-top: 6px; }
+
+  .chips { position: absolute; top: 948px; inset-inline-start: 120px;
+    display: flex; gap: 14px; }
+  .chip { border: 2px solid #EFE7D4; color: #EFE7D4; padding: 10px 22px 12px;
+    font-size: 19px; font-weight: 700; }
+  .chip b { color: #E8A33D; }
+
+  .lines { position: absolute; top: 1044px; inset-inline-start: 84px; }
+
+  .band { position: absolute; top: 1164px; inset-inline: 0; height: 186px;
+    background: #0A211E; border-top: 3px solid #E8A33D;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 84px; }
+  .band .fa { font-size: 18px; font-weight: 700; color: #C9D8CE; line-height: 1.8; }
+  .band .en { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    font-weight: 700; color: #93BBA9; letter-spacing: 0.2em; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="kicker">
+    <span class="fa">هر پنجشنبه — خوانش و نقدِ شعرِ نو</span>
+    <span class="en">POETRY CAFÉ · THURSDAYS</span>
+  </div>
+  <svg class="cup" width="250" height="250" viewBox="0 0 250 250" aria-hidden="true">
+    <circle cx="125" cy="150" r="86" fill="#163D37" stroke="#EFE7D4" stroke-width="5"/>
+    <circle cx="125" cy="150" r="58" fill="#0F2E2A"/>
+    <circle cx="125" cy="150" r="34" fill="#5A3A22"/>
+    <path d="M211 122 q46 10 0 56" fill="none" stroke="#EFE7D4" stroke-width="7"/>
+    <path d="M92 56 q16 -22 0 -44" fill="none" stroke="#7FA99B" stroke-width="6"/>
+    <path d="M126 60 q18 -24 0 -48" fill="none" stroke="#E8A33D" stroke-width="6"/>
+    <path d="M160 56 q16 -22 0 -44" fill="none" stroke="#7FA99B" stroke-width="6"/>
+  </svg>
+  <div class="t1">کافه‌ی شعر</div>
+  <div class="t2">قهوه، سکوت، و دو بیتِ خوب</div>
+  <div class="verse">الا یا ایها الساقی ادر کأساً و ناولها<br>
+    که عشق آسان‌نمود اوّل ولی افتاد مشکل‌ها
+    <span class="who">— حافظ، غزلِ اوّل</span></div>
+  <div class="chips">
+    <span class="chip"><b>پنجشنبه</b> ساعت ۱۹:۳۰</span>
+    <span class="chip">کافه‌ی دیوارِ سوم</span>
+    <span class="chip">ورود با ثبتِ نامِ رایگان</span>
+  </div>
+  <svg class="lines" width="912" height="100" viewBox="0 0 912 100" aria-hidden="true">
+    <path d="M0 50 Q114 10 228 50 T456 50 T684 50 T912 50" fill="none" stroke="#1E4A43" stroke-width="4"/>
+    <path d="M0 78 Q114 44 228 78 T456 78 T684 78 T912 78" fill="none" stroke="#1E4A43" stroke-width="4"/>
+  </svg>
+  <div class="band">
+    <span class="fa">دو دورِ خوانش، یک دورِ نقدِ باز — و قهوه‌ی دمی که تمام‌شده کم می‌آید</span>
+    <span class="en">BREW · READ · REPEAT</span>
+  </div>
+</div>
+
+</body>
+</html>

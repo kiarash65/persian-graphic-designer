@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- SAMPLE 29 — Vintage Travel Poster: «کویرِ لوت» (1080x1350). Style: mid-century travel — big sun with rings, five layered dune waves, dashed caravan line. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>کویرِ لوت — پوستر سفر رترو</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  .canvas { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+
+  body { background-color: #E8B36B;
+    background-image: linear-gradient(180deg, #F6D9A0 0%, #F0C387 46%, rgba(232,179,107,0) 46%, rgba(232,179,107,0) 100%);
+    color: #3A2A18; font-family: "Vazirmatn"; font-weight: 700; }
+
+  .sun { position: absolute; top: 108px; inset-inline-start: 0; }
+
+  .kicker { position: absolute; top: 70px; inset-inline: 84px;
+    display: flex; justify-content: space-between; align-items: baseline; }
+  .kicker .fa { font-size: 20px; font-weight: 700; color: #5C360D; }
+  .kicker .en { direction: ltr; font-family: "Bebas Neue"; font-size: 20px;
+    color: #5C360D; letter-spacing: 0.3em; }
+
+  .t1 { position: absolute; top: 176px; inset-inline: 0; text-align: center;
+    font-family: "Lalezar"; font-size: 156px; line-height: 1.15; color: #4A2E12; }
+  .t2 { position: absolute; top: 396px; inset-inline: 0; text-align: center;
+    font-family: "Markazi Text"; font-weight: 700; font-size: 38px; color: #7A4A1E; }
+
+  .badge { position: absolute; top: 470px; inset-inline-start: 0; }
+
+  .dunes { position: absolute; top: 620px; inset-inline-start: 0; }
+
+  .info { position: absolute; top: 1010px; inset-inline-start: 84px;
+    display: flex; gap: 14px; }
+  .chip { border: 2px solid #4A2E12; color: #4A2E12; background: rgba(246,217,160,0.9);
+    padding: 10px 22px 12px; font-size: 19px; font-weight: 700; }
+  .chip b { color: #A93B2A; }
+
+  .footer { position: absolute; top: 1206px; inset-inline: 0; height: 144px;
+    background: #5A3A1B; display: flex; align-items: center;
+    justify-content: space-between; padding: 0 84px; }
+  .footer .fa { font-size: 18px; font-weight: 700; color: #F6D9A0; }
+  .footer .en { direction: ltr; font-family: "Bebas Neue"; font-size: 18px;
+    color: #D9B98A; letter-spacing: 0.26em; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="kicker">
+    <span class="fa">سفرنامه‌ی تصویری — کویرهای ایران، دفترِ اوّل</span>
+    <span class="en">DESERTS OF IRAN · VOL.1</span>
+  </div>
+  <svg class="sun" width="1080" height="500" viewBox="0 0 1080 500" aria-hidden="true">
+    <circle cx="540" cy="250" r="150" fill="#E4572E"/>
+    <circle cx="540" cy="250" r="186" fill="none" stroke="#E4572E" stroke-width="5" opacity="0.6"/>
+    <circle cx="540" cy="250" r="222" fill="none" stroke="#E4572E" stroke-width="3" opacity="0.35"/>
+    <circle cx="790" cy="120" r="10" fill="#C96A2B" opacity="0.5"/>
+    <circle cx="300" cy="96" r="7" fill="#C96A2B" opacity="0.5"/>
+    <circle cx="860" cy="330" r="8" fill="#C96A2B" opacity="0.5"/>
+  </svg>
+  <div class="t1">کویرِ لوت</div>
+  <div class="t2">پنج‌روزه با کاروان — از کلوت‌ها تا گنبد‌های ماسه‌ای</div>
+  <svg class="badge" width="1080" height="130" viewBox="0 0 1080 130" aria-hidden="true">
+    <circle cx="180" cy="65" r="54" fill="none" stroke="#7A4A1E" stroke-width="4"/>
+    <circle cx="180" cy="65" r="44" fill="none" stroke="#7A4A1E" stroke-width="2" opacity="0.6"/>
+    <line x1="260" y1="65" x2="900" y2="65" stroke="#7A4A1E" stroke-width="3" stroke-dasharray="10 8"/>
+    <circle cx="920" cy="65" r="9" fill="#A93B2A"/>
+    <circle cx="160" cy="65" r="9" fill="#A93B2A"/>
+  </svg>
+  <svg class="dunes" width="1080" height="730" viewBox="0 0 1080 730" aria-hidden="true">
+    <path d="M0 90 Q 270 -40 540 90 T 1080 90 V730 H0 Z" fill="#D9A05B"/>
+    <path d="M0 220 Q 300 80 600 210 T 1080 170 V730 H0 Z" fill="#C08A4A"/>
+    <path d="M0 360 Q 340 220 680 350 T 1080 320 V730 H0 Z" fill="#A8753E"/>
+    <path d="M0 520 Q 300 400 640 510 T 1080 480 V730 H0 Z" fill="#8F5F33"/>
+    <path d="M0 640 Q 360 560 720 640 T 1080 620 V730 H0 Z" fill="#7A4E28"/>
+  </svg>
+  <div class="info">
+    <span class="chip"><b>آبان‌ماه</b> — خنک‌ترین دمِ کویر</span>
+    <span class="chip">قافله‌ی <b>۸</b> نفره</span>
+    <span class="chip">شبِ دوم: اسمان‌بینی در رِگ</span>
+  </div>
+  <div class="footer">
+    <span class="fa">ثبت‌نام در دفترِ سفرنامه — تجهیزاتِ شبِ سرما شاملِ برنامه است</span>
+    <span class="en">DASHT-E LUT · KALOUTS & KAMAREH</span>
+  </div>
+</div>
+
+</body>
+</html>

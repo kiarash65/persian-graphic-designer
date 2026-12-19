@@ -1,0 +1,107 @@
+<!doctype html>
+<!-- SAMPLE 28 — Grand Bazaar Week: «بازارِ بزرگِ تهران» (1080x1350). Style: warm map-poster — dotted walking route, three stop cards, eight-point girih band. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>بازارِ بزرگِ تهران — پوستر رویداد شهری</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  .canvas { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+
+  body { background-color: #F1E3C8;
+    background-image: linear-gradient(180deg, rgba(241,227,200,0) 0%, rgba(241,227,200,0) 100%);
+    color: #22355C; font-family: "Vazirmatn"; font-weight: 700; }
+
+  .kicker { position: absolute; top: 60px; inset-inline: 84px;
+    display: flex; justify-content: space-between; align-items: baseline; }
+  .kicker .fa { font-size: 20px; font-weight: 700; color: #A5321F; }
+  .kicker .en { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    font-weight: 700; color: #6B4E12; letter-spacing: 0.22em; }
+
+  .t1 { position: absolute; top: 128px; inset-inline: 0; text-align: center;
+    font-family: "B Titr"; font-size: 124px; line-height: 1.4; color: #22355C; }
+  .sub { position: absolute; top: 372px; inset-inline-start: 190px; width: 700px;
+    background: #B44434; color: #F7E9C9; font-family: "B Lotus"; font-weight: 700;
+    font-size: 30px; text-align: center; padding: 14px 10px 16px; }
+
+  .route { position: absolute; top: 496px; inset-inline-start: 84px; }
+
+  .stops { position: absolute; top: 520px; inset-inline: 84px;
+    display: flex; justify-content: space-between; }
+  .stop { width: 280px; background: #FBF3DC; border: 3px solid #22355C;
+    text-align: center; padding: 16px 12px 18px; box-shadow: 6px 6px 0 #22355C; }
+  .stop .n { font-family: "B Titr"; font-size: 30px; color: #B44434; }
+  .stop .d { font-size: 15px; font-weight: 700; color: #22355C; margin-top: 8px;
+    line-height: 1.8; }
+
+  .girih { position: absolute; top: 796px; inset-inline-start: 64px; }
+
+  .info { position: absolute; top: 1052px; inset-inline-start: 84px;
+    display: flex; gap: 14px; }
+  .chip { border: 2px solid #22355C; color: #22355C; background: #FBF3DC;
+    padding: 10px 22px 12px; font-size: 19px; font-weight: 700; }
+  .chip b { color: #B44434; }
+
+  .footer { position: absolute; top: 1188px; inset-inline: 0; height: 162px;
+    background: #22355C; display: flex; align-items: center;
+    justify-content: space-between; padding: 0 84px; }
+  .footer .fa { font-size: 18px; font-weight: 700; color: #F7E9C9; line-height: 1.8; }
+  .footer .en { direction: ltr; font-family: "Zira Code"; font-size: 14px;
+    font-weight: 700; color: #C7D1EE; letter-spacing: 0.2em; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="kicker">
+    <span class="fa">جشنِ بازگشتِ راسته‌ها — هفته‌ی اوّلِ مهر</span>
+    <span class="en">GRAND BAZAAR WEEK</span>
+  </div>
+  <div class="t1">بازارِ بزرگِ تهران</div>
+  <div class="sub">سه راسته، یک مسیرِ پیاده — با نقشه‌ی کمکیِ سرِ دروازه</div>
+  <svg class="route" width="912" height="120" viewBox="0 0 912 120" aria-hidden="true">
+    <path d="M60 84 C 220 10, 380 130, 500 60 S 780 20, 852 84" fill="none"
+      stroke="#B44434" stroke-width="5" stroke-dasharray="2 16" stroke-linecap="round"/>
+    <circle cx="60" cy="84" r="12" fill="#22355C"/>
+    <circle cx="456" cy="64" r="12" fill="#22355C"/>
+    <circle cx="852" cy="84" r="12" fill="#22355C"/>
+  </svg>
+  <div class="stops">
+    <div class="stop"><div class="n">راسته‌ی پارچه‌فروش‌ها</div>
+      <div class="d">غرفه‌های ترمه و چادرشب<br>ساعتِ ویژه: ۱۰ تا ۱۸</div></div>
+    <div class="stop"><div class="n">سرایِ ملک</div>
+      <div class="d">حاطیِ کاشی‌کاری‌شده + چایِ هیزمی<br>نمایشِ عکسِ دهه‌ی ۵۰</div></div>
+    <div class="stop"><div class="n">تیمچه‌ی حاجب‌الدوله</div>
+      <div class="d">روایتِ ساختمان در نیم‌ساعت<br>هر ساعت از ۱۱ تا ۱۷</div></div>
+  </div>
+  <svg class="girih" width="952" height="220" viewBox="0 0 952 220" aria-hidden="true">
+    <g fill="#22355C">
+      <polygon points="80,30 108,58 138,58 138,88 108,88 80,118 52,88 22,88 22,58 52,58" opacity="0.9"/>
+      <polygon points="330,30 358,58 388,58 388,88 358,88 330,118 302,88 272,88 272,58 302,58" opacity="0.9"/>
+      <polygon points="580,30 608,58 638,58 638,88 608,88 580,118 552,88 522,88 522,58 552,58" opacity="0.9"/>
+      <polygon points="830,30 858,58 888,58 888,88 858,88 830,118 802,88 772,88 772,58 802,58" opacity="0.9"/>
+    </g>
+    <g fill="#B44434">
+      <polygon points="205,110 233,138 263,138 263,168 233,168 205,198 177,168 147,168 147,138 177,138"/>
+      <polygon points="455,110 483,138 513,138 513,168 483,168 455,198 427,168 397,168 397,138 427,138"/>
+      <polygon points="705,110 733,138 763,138 763,168 733,168 705,198 677,168 647,168 647,138 677,138"/>
+    </g>
+    <line x1="0" y1="8" x2="952" y2="8" stroke="#8A6A1F" stroke-width="3"/>
+    <line x1="0" y1="212" x2="952" y2="212" stroke="#8A6A1F" stroke-width="3"/>
+  </svg>
+  <div class="info">
+    <span class="chip"><b>شنبه تا جمعه</b> — هفته‌ی اوّلِ مهر</span>
+    <span class="chip">مدارِ گردشی: از <b>دروازه‌ی مرّار</b> شروع می‌شود</span>
+    <span class="chip">ورود آزاد است</span>
+  </div>
+  <div class="footer">
+    <span class="fa">کارتِ مسیر را از دفترِ اطلاعاتِ بازار بگیرید — مُهرِ هر سرا یک امتیاز</span>
+    <span class="en">WALK THE RASTEHA · TEHRAN BAZAAR</span>
+  </div>
+</div>
+
+</body>
+</html>
