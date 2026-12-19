@@ -18,6 +18,7 @@ const App = window.App = {
   doc: { w: 1080, h: 1350, bg: '#ffffff', name: 'untitled' },
   state: { tool: 'select', zoom: 1, history: [], histIdx: -1, restoring: false, projectName: null },
 };
+window.Fonts = Fonts;   // برای تست‌ها و اشکال‌زدایی؛ ماژول‌های دیگر از import استفاده می‌کنند
 
 const canvas = App.canvas = new F.Canvas('c', {
   backgroundColor: App.doc.bg, preserveObjectStacking: true, controlsAboveOverlay: true,
@@ -73,16 +74,16 @@ App.autosave = function () {
 App.updateStatus = function () {
   $('status-doc').textContent = `${App.doc.w} × ${App.doc.h} px`;
   const o = App.sel();
-  $('status-sel').textContent = o ? `${typeName(o)} selected` : 'no selection';
-  $('status-zoom2').textContent = `zoom ${Math.round(App.state.zoom * 100)}%`;
+  $('status-sel').textContent = o ? `${typeName(o)} انتخاب شده` : 'چیزی انتخاب نشده';
+  $('status-zoom2').textContent = `بزرگ‌نمایی ${Math.round(App.state.zoom * 100)}%`;
   $('zoom-label').textContent = `${Math.round(App.state.zoom * 100)}%`;
   $('empty-hint').hidden = canvas.getObjects().length > 0;
 };
 
 function typeName(o) {
-  const names = { textbox: 'Text', 'i-text': 'Text', text: 'Text', image: 'Image',
-    path: 'Path', group: 'Group', rect: 'Rectangle', circle: 'Circle',
-    ellipse: 'Ellipse', triangle: 'Triangle', line: 'Line', polygon: 'Polygon' };
+  const names = { textbox: 'متن', 'i-text': 'متن', text: 'متن', image: 'تصویر',
+    path: 'مسیر', group: 'گروه', rect: 'مستطیل', circle: 'دایره',
+    ellipse: 'بیضی', triangle: 'مثلث', line: 'خط', polygon: 'چندضلعی' };
   return o.friendlyName || names[o.type] || o.type;
 }
 App.typeName = typeName;
@@ -120,11 +121,15 @@ App.newDoc = function (w, h, bg) {
   App.resizeCanvas();
   App.snapshot();
   App.refreshLayers();
-  toast(`New document ${w}×${h}`);
+  toast(`سند جدید ${w}×${h}`);
 };
 
-App.saveProject = function (asNew) {
-  const name = asNew ? (prompt('Project name:', App.state.projectName || 'poster') || 'poster') : (App.state.projectName || 'poster');
+App.saveProject = async function (asNew) {
+  let name = App.state.projectName;
+  if (asNew || !name) {
+    name = await window.askProjectName(name);   // دیالوگ واقعی به‌جای prompt() مسدودکننده
+    if (!name) return;                          // کاربر انصراف داد
+  }
   App.state.projectName = name;
   const project = {
     format: 'pgd-project', version: 2, name,
@@ -135,14 +140,14 @@ App.saveProject = function (asNew) {
   a.href = URL.createObjectURL(blob);
   a.download = `${name}.pgd.json`;
   a.click();
-  toast(`Project saved: ${name}.pgd.json`);
+  toast(`پروژه ذخیره شد: ${name}.pgd.json`);
 };
 
 App.openProjectFile = function (file) {
   file.text().then(txt => {
     let p;
-    try { p = JSON.parse(txt); } catch { toast('Invalid project file'); return; }
-    if (p.format !== 'pgd-project') { toast('Not a .pgd.json project'); return; }
+    try { p = JSON.parse(txt); } catch { toast('فایل پروژه نامعتبر است'); return; }
+    if (p.format !== 'pgd-project') { toast('این یک پروژه‌ی .pgd.json نیست'); return; }
     App.doc = p.doc;
     App.state.projectName = p.name || null;
     App.state.restoring = true;
@@ -150,9 +155,38 @@ App.openProjectFile = function (file) {
       App.resizeCanvas();
       App.state.restoring = false;
       App.snapshot(); App.refreshLayers(); App.updateStatus();
-      toast(`Project opened — ${canvas.getObjects().length} objects`);
+      toast(`پروژه باز شد — ${canvas.getObjects().length} شیء`);
     });
   });
+};
+
+/* پوستر نمونه فارسی — قالب شروع واقعی (همه‌ی اشیا ویرایش‌پذیر) */
+App.insertStarterTemplate = function () {
+  const W = App.doc.w, H = App.doc.h;
+  const bg = new F.Gradient({
+    type: 'linear', gradientUnits: 'percentage',
+    coords: { x1: 0, y1: 0, x2: 0.25, y2: 1 },
+    colorStops: [{ offset: 0, color: '#16264C' }, { offset: 1, color: '#0c1530' }],
+  });
+  const backdrop = new F.Rect({ left: 0, top: 0, width: W, height: H, fill: bg, selectable: true });
+  const frame = new F.Rect({ left: W * 0.055, top: H * 0.045, width: W * 0.89, height: H * 0.91,
+    fill: 'rgba(0,0,0,0)', stroke: '#E8C46B', strokeWidth: 3, rx: 4, ry: 4 });
+  const title = new F.Textbox('جشنواره\nفیلم کوتاه', {
+    left: W * 0.12, top: H * 0.14, width: W * 0.76, direction: 'rtl', textAlign: 'right',
+    fontFamily: 'Lalezar', fontSize: Math.round(W * 0.135), lineHeight: 1.12, fill: '#f6efdd' });
+  const rule = new F.Rect({ left: W * 0.12, top: H * 0.55, width: W * 0.28, height: 10,
+    fill: '#E8C46B', rx: 5, ry: 5 });
+  const sub = new F.Textbox('دوره‌ی هفتم · ده‌های هنری تهران', {
+    left: W * 0.12, top: H * 0.60, width: W * 0.76, direction: 'rtl', textAlign: 'right',
+    fontFamily: 'Vazirmatn', fontSize: Math.round(W * 0.042), lineHeight: 1.5, fill: '#c9d4ea' });
+  const badge = new F.Textbox('مهلت ثبت اثر: ۳۱ خرداد ۱۴۰۵', {
+    left: W * 0.12, top: H * 0.80, width: W * 0.6, direction: 'rtl', textAlign: 'right',
+    fontFamily: 'Vazirmatn', fontSize: Math.round(W * 0.033), fill: '#E8C46B',
+    textBackgroundColor: 'rgba(12,21,48,.6)', lineHeight: 1.8 });
+  canvas.add(backdrop, frame, title, rule, sub, badge);
+  canvas.requestRenderAll();
+  App.snapshot(); App.refreshLayers(); App.updateStatus(); App.zoomFit();
+  toast('پوستر نمونه اضافه شد — هر لایه جداگانه ویرایش‌پذیر است');
 };
 
 /* ---------- shapes / text / images ---------- */
@@ -215,7 +249,7 @@ App.addShape = function (kind, opts = {}) {
       break;
     }
     case 'svgpath': {
-      const dAttr = prompt('SVG path d attribute:', 'M 0 0 L 100 0 L 50 100 Z');
+      const dAttr = prompt('مقدار d مسیر SVG:', 'M 0 0 L 100 0 L 50 100 Z');
       if (!dAttr) return null;
       obj = new F.Path(dAttr, { ...d, ...opts });
       break;
@@ -231,7 +265,7 @@ App.addShape = function (kind, opts = {}) {
 
 App.addText = function (text, opts = {}) {
   const fam = $('t-family').value || 'Vazirmatn';
-  const t = new F.Textbox(text || 'Your text here', {
+  const t = new F.Textbox(text || 'متن شما اینجا', {
     left: App.doc.w * 0.15, top: App.doc.h * 0.3, width: App.doc.w * 0.7,
     fontFamily: fam, fontSize: +$('t-size').value, lineHeight: +$('t-lh').value,
     textAlign: $('t-align').value, direction: $('t-direction').value,
@@ -267,7 +301,7 @@ App.addImageFromURL = function (url, opts = {}) {
 App.addImageFile = function (file) {
   const reader = new FileReader();
   reader.onload = e => App.addImageFromURL(e.target.result)
-    .then(() => toast('Image added'));
+    .then(() => toast('تصویر اضافه شد'));
   reader.readAsDataURL(file);
 };
 
@@ -294,7 +328,7 @@ App.group = function () {
     sel.forEach(o => canvas.remove(o));
     canvas.add(g); canvas.setActiveObject(g);
     App.refreshLayers(); scheduleSnapshot();
-  } else toast('Select more than one object');
+  } else toast('بیش از یک شیء انتخاب کنید');
 };
 App.ungroup = function () {
   const o = App.sel();
@@ -303,7 +337,7 @@ App.ungroup = function () {
     o.getObjects().forEach(x => canvas.add(x));
     canvas.remove(o);
     App.refreshLayers(); scheduleSnapshot();
-  } else toast('Select a group first');
+  } else toast('اول یک گروه انتخاب کنید');
 };
 App.flip = function (axis) {
   const o = App.sel(); if (!o) return;
@@ -326,7 +360,7 @@ App.alignTo = function (mode, target = 'canvas') {
 };
 App.distribute = function (axis) {
   const objs = canvas.getActiveObjects();
-  if (objs.length < 3) { toast('Select 3+ objects to distribute'); return; }
+  if (objs.length < 3) { toast('برای توزیع، ۳ شیء یا بیشتر انتخاب کنید'); return; }
   const key = axis === 'h' ? 'left' : 'top';
   const size = axis === 'h' ? 'getScaledWidth' : 'getScaledHeight';
   const sorted = objs.slice().sort((a, b) => a[key] - b[key]);
@@ -375,15 +409,15 @@ App.insertSVG = function (svg, name, maxWf = 0.4) {
         if (!objects || !objects.length) {
           // defs-only SVG (e.g. PatternFills): insert rasterized + honest toast
           App.addImageFromURL('data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(svg))))
-            .then(img => { toast(`${name} inserted as raster (defs-only SVG)`); resolve(img); });
+            .then(img => { toast(`${name} به‌صورت رستری درج شد (SVG فقط-defs)`); resolve(img); });
           return;
         }
-        const group = F.util.groupSVGElements(objects, options);
-        if (group.width > App.doc.w * maxWf) group.scaleToWidth(App.doc.w * maxWf);
-        group.set({ left: App.doc.w / 2 - group.getScaledWidth() / 2, top: App.doc.h * 0.25 });
-        canvas.add(group); canvas.setActiveObject(group);
-        canvas.requestRenderAll(); scheduleSnapshot();
-        resolve(group);
+      const group = F.util.groupSVGElements(objects, options);
+      if (group.width > App.doc.w * maxWf) group.scaleToWidth(App.doc.w * maxWf);
+      group.set({ left: App.doc.w / 2 - group.getScaledWidth() / 2, top: App.doc.h * 0.25 });
+      canvas.add(group); canvas.setActiveObject(group);
+      canvas.requestRenderAll(); scheduleSnapshot();
+      resolve(group);
       } catch (e) { reject(e); }
     }, null, { crossOrigin: 'anonymous' });
   });
@@ -397,9 +431,9 @@ App.insertAsset = function (a) {
     .then(() => {
       const dlg = document.getElementById('dlg-assets');
       if (dlg && dlg.open) dlg.close();
-      App.toast(`${a.name_fa || a.name_en} inserted — ${a.license}`);
+      App.toast(`${a.name_fa || a.name_en} درج شد — ${a.license}`);
     })
-    .catch(e => App.toast('Insert failed: ' + e.message));
+    .catch(e => App.toast('درج ناموفق: ' + e.message));
 };
 
 /* ---------- export ---------- */
@@ -410,7 +444,7 @@ App.exportAs = function (fmt, scale = 2, area = 'canvas', transparent = false) {
   let filename = `${App.state.projectName || 'poster'}`;
   if (area === 'selection') {
     const o = App.sel();
-    if (!o) { canvas.setZoom(z0); App.applyZoom(); toast('Nothing selected'); return; }
+    if (!o) { canvas.setZoom(z0); App.applyZoom(); toast('چیزی انتخاب نشده'); return; }
     const w = Math.round(o.getScaledWidth()), h = Math.round(o.getScaledHeight());
     const data = o.toDataURL({ multiplier: scale, format: 'png' });
     canvas.setZoom(z0); App.applyZoom();
@@ -446,29 +480,29 @@ App.exportAs = function (fmt, scale = 2, area = 'canvas', transparent = false) {
 
 /* ---------- tools ---------- */
 const TOOLS = [
-  { id: 'select', icon: 'pointer', label: 'Select (V)' },
-  { id: 'rect', icon: 'square', label: 'Rectangle (R)' },
-  { id: 'roundrect', icon: 'rounded', label: 'Rounded rectangle' },
-  { id: 'circle', icon: 'circle', label: 'Circle (O)' },
-  { id: 'ellipse', icon: 'ellipse', label: 'Ellipse' },
-  { id: 'triangle', icon: 'triangle', label: 'Triangle' },
-  { id: 'polygon', icon: 'hexagon', label: 'Polygon (6)' },
-  { id: 'star', icon: 'star', label: 'Star' },
-  { id: 'line', icon: 'line', label: 'Line (L)' },
-  { id: 'arrow', icon: 'arrow', label: 'Arrow' },
-  { id: 'speech', icon: 'bubble', label: 'Speech bubble' },
-  { id: 'frame', icon: 'frame', label: 'Decorative frame' },
-  { id: 'svgpath', icon: 'path', label: 'Custom SVG path' },
-  { id: 'draw', icon: 'pencil', label: 'Freehand (P)' },
+  { id: 'select', icon: 'pointer', label: 'انتخاب (V)' },
+  { id: 'rect', icon: 'square', label: 'مستطیل (R)' },
+  { id: 'roundrect', icon: 'rounded', label: 'مستطیل گردگوشه' },
+  { id: 'circle', icon: 'circle', label: 'دایره (O)' },
+  { id: 'ellipse', icon: 'ellipse', label: 'بیضی' },
+  { id: 'triangle', icon: 'triangle', label: 'مثلث' },
+  { id: 'polygon', icon: 'hexagon', label: 'شش‌ضلعی' },
+  { id: 'star', icon: 'star', label: 'ستاره' },
+  { id: 'line', icon: 'line', label: 'خط (L)' },
+  { id: 'arrow', icon: 'arrow', label: 'پیکان' },
+  { id: 'speech', icon: 'bubble', label: 'حباب گفتار' },
+  { id: 'frame', icon: 'frame', label: 'کادر تزئینی' },
+  { id: 'svgpath', icon: 'path', label: 'مسیر دلخواه SVG' },
+  { id: 'draw', icon: 'pencil', label: 'قلم آزاد (P)' },
   { sep: true },
-  { id: 'text', icon: 'text', label: 'Text (T)' },
-  { id: 'image', icon: 'photo', label: 'Image (I)' },
+  { id: 'text', icon: 'text', label: 'متن (T)' },
+  { id: 'image', icon: 'photo', label: 'تصویر (I)' },
   { sep: true },
-  { id: 'raster', icon: 'filters', label: 'Raster editor (miniPaint)' },
-  { id: 'vector', icon: 'scissors', label: 'Vector editor (SVG-Edit)' },
-  { id: 'patterns', icon: 'patterns', label: 'Pattern generators' },
-  { id: 'assets', icon: 'shapes', label: 'Asset library' },
-  { id: 'fonts', icon: 'fonts', label: 'Font manager' },
+  { id: 'raster', icon: 'filters', label: 'ویرایشگر رستری (miniPaint)' },
+  { id: 'vector', icon: 'scissors', label: 'ویرایشگر برداری (SVG-Edit)' },
+  { id: 'patterns', icon: 'patterns', label: 'مولدهای الگو' },
+  { id: 'assets', icon: 'shapes', label: 'کتابخانه دارایی' },
+  { id: 'fonts', icon: 'fonts', label: 'مدیر فونت' },
 ];
 
 App.buildToolbar = function () {
@@ -489,10 +523,10 @@ App.setTool = function (tool) {
   App.state.tool = tool;
   document.querySelectorAll('#toolrail .tool').forEach(b =>
     b.classList.toggle('active', b.dataset.tool === tool));
-  $('ctx-tool-label').textContent = { select: 'Select', rect: 'Rectangle', roundrect: 'Rounded rect',
-    circle: 'Circle', ellipse: 'Ellipse', triangle: 'Triangle', polygon: 'Polygon', star: 'Star',
-    line: 'Line', arrow: 'Arrow', speech: 'Speech bubble', frame: 'Frame', svgpath: 'SVG path',
-    draw: 'Freehand', text: 'Text', image: 'Image' }[tool] || tool;
+  $('ctx-tool-label').textContent = { select: 'ابزار انتخاب', rect: 'مستطیل', roundrect: 'مستطیل گرد',
+    circle: 'دایره', ellipse: 'بیضی', triangle: 'مثلث', polygon: 'شش‌ضلعی', star: 'ستاره',
+    line: 'خط', arrow: 'پیکان', speech: 'حباب گفتار', frame: 'کادر', svgpath: 'مسیر SVG',
+    draw: 'قلم آزاد', text: 'متن', image: 'تصویر' }[tool] || tool;
   canvas.isDrawingMode = tool === 'draw';
   if (tool === 'draw') {
     canvas.freeDrawingBrush = new F.PencilBrush(canvas);
@@ -637,7 +671,7 @@ App.toHex = toHex;
   App.snapshot();
   App.refreshLayers();
   App.updateStatus();
-  // restore autosave session (documents the autosave feature; user can Start fresh)
+  // restore autosave session — with an HONEST notice + easy fresh start
   let restored = false;
   try {
     const auto = localStorage.getItem('pgd-autosave');
@@ -650,6 +684,7 @@ App.toHex = toHex;
           App.resizeCanvas(); App.state.restoring = false;
           App.snapshot(); App.refreshLayers(); App.updateStatus();
           restored = true;
+          toast('نشست قبلی بازیابی شد — برای شروع تازه: پنل سند ← جدید', 5000);
         });
       }
     }

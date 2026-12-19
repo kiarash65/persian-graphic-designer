@@ -1,5 +1,5 @@
 {
- "count": 83,
+ "count": 418,
  "families": [
   {
    "id": "vazirmatn",
@@ -5187,6 +5187,7463 @@
      "axes": [
       "wght"
      ]
+    }
+   ]
+  },
+  {
+   "id": "a06yaqout",
+   "name": "A06Yaqout",
+   "fa": "یاقوت",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/a06yaqout/A06Y.TTF",
+     "url": "/resources/fonts/open/display/a06yaqout/A06Y.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/a06yaqout/A06YB.TTF",
+     "url": "/resources/fonts/open/display/a06yaqout/A06YB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-arabic-style",
+   "name": "B Arabic Style",
+   "fa": "ب استایل عربی",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-arabic-style/BArabics.ttf",
+     "url": "/resources/fonts/open/display/b-arabic-style/BArabics.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-arshia",
+   "name": "B Arshia",
+   "fa": "ب آرشیا",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-arshia/BArshia.ttf",
+     "url": "/resources/fonts/open/display/b-arshia/BArshia.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-aseman",
+   "name": "B Aseman",
+   "fa": "ب آسمان",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-aseman/BAseman.ttf",
+     "url": "/resources/fonts/open/display/b-aseman/BAseman.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-aseman/BAsemanI.ttf",
+     "url": "/resources/fonts/open/display/b-aseman/BAsemanI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-badr",
+   "name": "B Badr",
+   "fa": "ب بدر",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-badr/BBadr.ttf",
+     "url": "/resources/fonts/open/display/b-badr/BBadr.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-badr/BBadrBd.ttf",
+     "url": "/resources/fonts/open/display/b-badr/BBadrBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-baran",
+   "name": "B Baran",
+   "fa": "ب باران",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-baran/BBaran.ttf",
+     "url": "/resources/fonts/open/display/b-baran/BBaran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-baran/BBaranI.ttf",
+     "url": "/resources/fonts/open/display/b-baran/BBaranI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-baran-outline",
+   "name": "B Baran Outline",
+   "fa": "B Baran Outline",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-baran-outline/BBaranO.ttf",
+     "url": "/resources/fonts/open/display/b-baran-outline/BBaranO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-baran-outline/BBaranOI.ttf",
+     "url": "/resources/fonts/open/display/b-baran-outline/BBaranOI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-bardiya",
+   "name": "B Bardiya",
+   "fa": "B Bardiya",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-bardiya/BBardiya.ttf",
+     "url": "/resources/fonts/open/display/b-bardiya/BBardiya.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-bardiya/BBardyBd.ttf",
+     "url": "/resources/fonts/open/display/b-bardiya/BBardyBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-compset",
+   "name": "B Compset",
+   "fa": "ب کمپست",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-compset/BCompsBd.ttf",
+     "url": "/resources/fonts/open/display/b-compset/BCompsBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-compset/BCompset.ttf",
+     "url": "/resources/fonts/open/display/b-compset/BCompset.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-davat",
+   "name": "B Davat",
+   "fa": "ب دوات",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-davat/BDavat.ttf",
+     "url": "/resources/fonts/open/display/b-davat/BDavat.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-elham",
+   "name": "B Elham",
+   "fa": "ب الهام",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-elham/BElham.ttf",
+     "url": "/resources/fonts/open/display/b-elham/BElham.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-elm",
+   "name": "B Elm",
+   "fa": "ب علم",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-elm/BElm.ttf",
+     "url": "/resources/fonts/open/display/b-elm/BElm.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-elm/BElmI.ttf",
+     "url": "/resources/fonts/open/display/b-elm/BElmI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-elm-border",
+   "name": "B Elm Border",
+   "fa": "ب علم بوردر",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-elm-border/BElmB.ttf",
+     "url": "/resources/fonts/open/display/b-elm-border/BElmB.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-esfehan",
+   "name": "B Esfehan",
+   "fa": "ب اصفهان",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-esfehan/BEsfhnBd.ttf",
+     "url": "/resources/fonts/open/display/b-esfehan/BEsfhnBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-fantezy",
+   "name": "B Fantezy",
+   "fa": "ب فانتزی",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-fantezy/BFantezy.ttf",
+     "url": "/resources/fonts/open/display/b-fantezy/BFantezy.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-farnaz",
+   "name": "B Farnaz",
+   "fa": "ب فرناز",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-farnaz/BFarnaz.ttf",
+     "url": "/resources/fonts/open/display/b-farnaz/BFarnaz.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-ferdosi",
+   "name": "B Ferdosi",
+   "fa": "ب فردوسی",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-ferdosi/BFerdosi.ttf",
+     "url": "/resources/fonts/open/display/b-ferdosi/BFerdosi.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-hamid",
+   "name": "B Hamid",
+   "fa": "ب حمید",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-hamid/BHamid.ttf",
+     "url": "/resources/fonts/open/display/b-hamid/BHamid.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-helal",
+   "name": "B Helal",
+   "fa": "ب هلال",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-helal/BHelal.ttf",
+     "url": "/resources/fonts/open/display/b-helal/BHelal.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-homa",
+   "name": "B Homa",
+   "fa": "ب هما",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-homa/BHoma.ttf",
+     "url": "/resources/fonts/open/display/b-homa/BHoma.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-jadid",
+   "name": "B Jadid",
+   "fa": "ب جدید",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-jadid/BJadidBd.ttf",
+     "url": "/resources/fonts/open/display/b-jadid/BJadidBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-kaj",
+   "name": "B Kaj",
+   "fa": "ب کج",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-kaj/BKaj.ttf",
+     "url": "/resources/fonts/open/display/b-kaj/BKaj.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-kamran",
+   "name": "B Kamran",
+   "fa": "ب کامران",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-kamran/BKamran.ttf",
+     "url": "/resources/fonts/open/display/b-kamran/BKamran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-kamran/BKamrnBd.ttf",
+     "url": "/resources/fonts/open/display/b-kamran/BKamrnBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-kamran-outline",
+   "name": "B Kamran Outline",
+   "fa": "ب کامران اوت‌لاین",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-kamran-outline/BKamranO.ttf",
+     "url": "/resources/fonts/open/display/b-kamran-outline/BKamranO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-karim",
+   "name": "B Karim",
+   "fa": "ب کریم",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-karim/BKarim.ttf",
+     "url": "/resources/fonts/open/display/b-karim/BKarim.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-karim/BKarimBd.ttf",
+     "url": "/resources/fonts/open/display/b-karim/BKarimBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-kidnap",
+   "name": "B Kidnap",
+   "fa": "B Kidnap",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-kidnap/BKidnap.ttf",
+     "url": "/resources/fonts/open/display/b-kidnap/BKidnap.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-koodak",
+   "name": "B Koodak",
+   "fa": "ب کودک",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-koodak/BKoodkBd.ttf",
+     "url": "/resources/fonts/open/display/b-koodak/BKoodkBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-koodak-outline",
+   "name": "B Koodak Outline",
+   "fa": "ب کودک اوت‌لاین",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-koodak-outline/BKoodakO.ttf",
+     "url": "/resources/fonts/open/display/b-koodak-outline/BKoodakO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-lotus",
+   "name": "B Lotus",
+   "fa": "ب لوتوس",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-lotus/BLotus.ttf",
+     "url": "/resources/fonts/open/display/b-lotus/BLotus.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-lotus/BLotusBd.ttf",
+     "url": "/resources/fonts/open/display/b-lotus/BLotusBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-mah",
+   "name": "B Mah",
+   "fa": "ب ماه",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-mah/BMah.ttf",
+     "url": "/resources/fonts/open/display/b-mah/BMah.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-majid-shadow",
+   "name": "B Majid Shadow",
+   "fa": "ب مجید سایه",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-majid-shadow/BMajidS.ttf",
+     "url": "/resources/fonts/open/display/b-majid-shadow/BMajidS.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-mashhad",
+   "name": "B Mashhad",
+   "fa": "ب مشهد",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-mashhad/BMasdBdI.ttf",
+     "url": "/resources/fonts/open/display/b-mashhad/BMasdBdI.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/b-mashhad/BMashdBd.ttf",
+     "url": "/resources/fonts/open/display/b-mashhad/BMashdBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-mashhad/BMashhad.ttf",
+     "url": "/resources/fonts/open/display/b-mashhad/BMashhad.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-mashhad/BMashhdI.ttf",
+     "url": "/resources/fonts/open/display/b-mashhad/BMashhdI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-mehr",
+   "name": "B Mehr",
+   "fa": "ب مهر",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-mehr/BMehrBd.ttf",
+     "url": "/resources/fonts/open/display/b-mehr/BMehrBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-mitra",
+   "name": "B Mitra",
+   "fa": "ب میترا",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-mitra/BMitra.ttf",
+     "url": "/resources/fonts/open/display/b-mitra/BMitra.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-mitra/BMitraBd.ttf",
+     "url": "/resources/fonts/open/display/b-mitra/BMitraBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-narenj",
+   "name": "B Narenj",
+   "fa": "ب نارنج",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-narenj/BNarenj.ttf",
+     "url": "/resources/fonts/open/display/b-narenj/BNarenj.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-nasim",
+   "name": "B Nasim",
+   "fa": "ب نسیم",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-nasim/BNasimBd.ttf",
+     "url": "/resources/fonts/open/display/b-nasim/BNasimBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-nazanin",
+   "name": "B Nazanin",
+   "fa": "ب نازنین",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-nazanin/BNazanin.ttf",
+     "url": "/resources/fonts/open/display/b-nazanin/BNazanin.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-nazanin/BNaznnBd.ttf",
+     "url": "/resources/fonts/open/display/b-nazanin/BNaznnBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-nazanin-outline",
+   "name": "B Nazanin Outline",
+   "fa": "ب نازنین اوت‌لاین",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-nazanin-outline/BNazannO.ttf",
+     "url": "/resources/fonts/open/display/b-nazanin-outline/BNazannO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-niki-border",
+   "name": "B Niki Border",
+   "fa": "B Niki Border",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-niki-border/BNikiB.ttf",
+     "url": "/resources/fonts/open/display/b-niki-border/BNikiB.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-niki-border/BNikiBI.ttf",
+     "url": "/resources/fonts/open/display/b-niki-border/BNikiBI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-niki-outline",
+   "name": "B Niki Outline",
+   "fa": "ب نیکی اوت‌لاین",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-niki-outline/BNikiO.ttf",
+     "url": "/resources/fonts/open/display/b-niki-outline/BNikiO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-niki-outline/BNikiOI.ttf",
+     "url": "/resources/fonts/open/display/b-niki-outline/BNikiOI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-niki-shadow",
+   "name": "B Niki Shadow",
+   "fa": "B Niki Shadow",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-niki-shadow/BNikiS.ttf",
+     "url": "/resources/fonts/open/display/b-niki-shadow/BNikiS.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-niki-shadow/BNikiSI.ttf",
+     "url": "/resources/fonts/open/display/b-niki-shadow/BNikiSI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-nikoo",
+   "name": "B Nikoo",
+   "fa": "ب نیکو",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-nikoo/BNikoo.ttf",
+     "url": "/resources/fonts/open/display/b-nikoo/BNikoo.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-nikoo/BNikooI.ttf",
+     "url": "/resources/fonts/open/display/b-nikoo/BNikooI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-rose",
+   "name": "B Rose",
+   "fa": "B Rose",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-rose/BRose.ttf",
+     "url": "/resources/fonts/open/display/b-rose/BRose.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-roya",
+   "name": "B Roya",
+   "fa": "ب رویا",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-roya/BRoya.ttf",
+     "url": "/resources/fonts/open/display/b-roya/BRoya.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-roya/BRoyaBd.ttf",
+     "url": "/resources/fonts/open/display/b-roya/BRoyaBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-sahar",
+   "name": "B Sahar",
+   "fa": "ب سحر",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-sahar/BSahar.ttf",
+     "url": "/resources/fonts/open/display/b-sahar/BSahar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-sara",
+   "name": "B Sara",
+   "fa": "ب سارا",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-sara/BSara.ttf",
+     "url": "/resources/fonts/open/display/b-sara/BSara.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-sepideh",
+   "name": "B Sepideh",
+   "fa": "ب سپیده",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-sepideh/BSepideh.ttf",
+     "url": "/resources/fonts/open/display/b-sepideh/BSepideh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-sepideh-outline",
+   "name": "B Sepideh Outline",
+   "fa": "ب سپیده اوت‌لاین",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-sepideh-outline/BSepidhO.ttf",
+     "url": "/resources/fonts/open/display/b-sepideh-outline/BSepidhO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-setareh",
+   "name": "B Setareh",
+   "fa": "ب ستاره",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-setareh/BSetareh.ttf",
+     "url": "/resources/fonts/open/display/b-setareh/BSetareh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-setareh/BStarBd.ttf",
+     "url": "/resources/fonts/open/display/b-setareh/BStarBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-shadi",
+   "name": "B Shadi",
+   "fa": "ب شادی",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-shadi/BShadi.ttf",
+     "url": "/resources/fonts/open/display/b-shadi/BShadi.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-shiraz",
+   "name": "B Shiraz",
+   "fa": "ب شیراز",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-shiraz/BShiraz.ttf",
+     "url": "/resources/fonts/open/display/b-shiraz/BShiraz.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-shiraz/BShirazI.ttf",
+     "url": "/resources/fonts/open/display/b-shiraz/BShirazI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-sina",
+   "name": "B Sina",
+   "fa": "ب سینا",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-sina/BSINABD.TTF",
+     "url": "/resources/fonts/open/display/b-sina/BSINABD.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-tabassom",
+   "name": "B Tabassom",
+   "fa": "ب تبسم",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-tabassom/BTabssom.ttf",
+     "url": "/resources/fonts/open/display/b-tabassom/BTabssom.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-tawfig-outline",
+   "name": "B Tawfig Outline",
+   "fa": "B Tawfig Outline",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-tawfig-outline/BTawfigO.ttf",
+     "url": "/resources/fonts/open/display/b-tawfig-outline/BTawfigO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-tehran",
+   "name": "B Tehran",
+   "fa": "ب تهران",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-tehran/BTehran.ttf",
+     "url": "/resources/fonts/open/display/b-tehran/BTehran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-tehran/BTehranI.ttf",
+     "url": "/resources/fonts/open/display/b-tehran/BTehranI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-titr",
+   "name": "B Titr",
+   "fa": "ب تیتر",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-titr/BTitrBd.ttf",
+     "url": "/resources/fonts/open/display/b-titr/BTitrBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-traffic",
+   "name": "B Traffic",
+   "fa": "B Traffic",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-traffic/BTrafcBd.ttf",
+     "url": "/resources/fonts/open/display/b-traffic/BTrafcBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-traffic/BTraffic.ttf",
+     "url": "/resources/fonts/open/display/b-traffic/BTraffic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-yagut",
+   "name": "B Yagut",
+   "fa": "B Yagut",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-yagut/BYagut.ttf",
+     "url": "/resources/fonts/open/display/b-yagut/BYagut.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-yagut/BYagutBd.ttf",
+     "url": "/resources/fonts/open/display/b-yagut/BYagutBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-yekan",
+   "name": "B Yekan",
+   "fa": "ب یکان",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-yekan/BYekan.ttf",
+     "url": "/resources/fonts/open/display/b-yekan/BYekan.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-zaman",
+   "name": "B Zaman",
+   "fa": "B Zaman",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-zaman/BZaman.ttf",
+     "url": "/resources/fonts/open/display/b-zaman/BZaman.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "b-zar",
+   "name": "B Zar",
+   "fa": "ب زر",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/b-zar/BZar.ttf",
+     "url": "/resources/fonts/open/display/b-zar/BZar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/b-zar/BZarBd.ttf",
+     "url": "/resources/fonts/open/display/b-zar/BZarBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-amin",
+   "name": "F_amin",
+   "fa": "F_amin",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-amin/F_amin.ttf",
+     "url": "/resources/fonts/open/display/f-amin/F_amin.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-asal",
+   "name": "F_asal",
+   "fa": "F_asal",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-asal/F_asal.ttf",
+     "url": "/resources/fonts/open/display/f-asal/F_asal.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-basmeh",
+   "name": "F_basmeh",
+   "fa": "F_basmeh",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-basmeh/F_basmeh.ttf",
+     "url": "/resources/fonts/open/display/f-basmeh/F_basmeh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-behesht",
+   "name": "F_behesht",
+   "fa": "F_behesht",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-behesht/F_behesht.ttf",
+     "url": "/resources/fonts/open/display/f-behesht/F_behesht.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-dolat",
+   "name": "F_dolat",
+   "fa": "F_dolat",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-dolat/F_dolat.ttf",
+     "url": "/resources/fonts/open/display/f-dolat/F_dolat.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-doran",
+   "name": "F_doran",
+   "fa": "F_doran",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-doran/F_doran.ttf",
+     "url": "/resources/fonts/open/display/f-doran/F_doran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-esteghlal",
+   "name": "F_esteghlal",
+   "fa": "F_esteghlal",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-esteghlal/F_esteghlal.ttf",
+     "url": "/resources/fonts/open/display/f-esteghlal/F_esteghlal.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-firooz-xbold",
+   "name": "F_firooz xBold",
+   "fa": "F_firooz xBold",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-firooz-xbold/F_firooz xBold.ttf",
+     "url": "/resources/fonts/open/display/f-firooz-xbold/F_firooz xBold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-hamed",
+   "name": "F_hamed",
+   "fa": "F_hamed",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-hamed/F_hamed.ttf",
+     "url": "/resources/fonts/open/display/f-hamed/F_hamed.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-hend",
+   "name": "F_hend",
+   "fa": "F_hend",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-hend/F_hend.ttf",
+     "url": "/resources/fonts/open/display/f-hend/F_hend.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-heshmat",
+   "name": "F_heshmat",
+   "fa": "F_heshmat",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-heshmat/F_heshmat.ttf",
+     "url": "/resources/fonts/open/display/f-heshmat/F_heshmat.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-hoori",
+   "name": "F_hoori",
+   "fa": "F_hoori",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-hoori/F_hoori.ttf",
+     "url": "/resources/fonts/open/display/f-hoori/F_hoori.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-hoori-cut",
+   "name": "F_hoori Cut",
+   "fa": "F_hoori Cut",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-hoori-cut/F_hoori Cut.ttf",
+     "url": "/resources/fonts/open/display/f-hoori-cut/F_hoori Cut.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-hoori-pich",
+   "name": "F_hoori Pich",
+   "fa": "F_hoori Pich",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-hoori-pich/F_hoori Pich.ttf",
+     "url": "/resources/fonts/open/display/f-hoori-pich/F_hoori Pich.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-khaled",
+   "name": "F_khaled",
+   "fa": "F_khaled",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-khaled/F_khaled.ttf",
+     "url": "/resources/fonts/open/display/f-khaled/F_khaled.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-khalij",
+   "name": "F_khalij",
+   "fa": "F_khalij",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-khalij/F_khalij.ttf",
+     "url": "/resources/fonts/open/display/f-khalij/F_khalij.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-kohneh2-outline",
+   "name": "F_kohneh2 Outline",
+   "fa": "F_kohneh2 Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-kohneh2-outline/F_kohneh2 Outline.ttf",
+     "url": "/resources/fonts/open/display/f-kohneh2-outline/F_kohneh2 Outline.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-kuba",
+   "name": "F_kuba",
+   "fa": "F_kuba",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-kuba/F_kuba.ttf",
+     "url": "/resources/fonts/open/display/f-kuba/F_kuba.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-larzeh",
+   "name": "F_larzeh",
+   "fa": "F_larzeh",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-larzeh/F_larzeh.ttf",
+     "url": "/resources/fonts/open/display/f-larzeh/F_larzeh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-larzeh-xbold",
+   "name": "F_larzeh xBold",
+   "fa": "F_larzeh xBold",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-larzeh-xbold/F_larzeh xBold.ttf",
+     "url": "/resources/fonts/open/display/f-larzeh-xbold/F_larzeh xBold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-mahboob",
+   "name": "F_mahboob",
+   "fa": "F_mahboob",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-mahboob/F_mahboob.ttf",
+     "url": "/resources/fonts/open/display/f-mahboob/F_mahboob.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-majd",
+   "name": "F_majd",
+   "fa": "F_majd",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-majd/F_majd.ttf",
+     "url": "/resources/fonts/open/display/f-majd/F_majd.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-majik",
+   "name": "F_majik",
+   "fa": "F_majik",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-majik/F_majik.ttf",
+     "url": "/resources/fonts/open/display/f-majik/F_majik.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-mehrab",
+   "name": "F_mehrab",
+   "fa": "F_mehrab",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-mehrab/F_mehrab.ttf",
+     "url": "/resources/fonts/open/display/f-mehrab/F_mehrab.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-mehran",
+   "name": "F_mehran",
+   "fa": "F_mehran",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-mehran/F_mehran.ttf",
+     "url": "/resources/fonts/open/display/f-mehran/F_mehran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-metal-shade",
+   "name": "F_metal Shade",
+   "fa": "F_metal Shade",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-metal-shade/F_metal Shade.ttf",
+     "url": "/resources/fonts/open/display/f-metal-shade/F_metal Shade.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-mokhtar",
+   "name": "F_mokhtar",
+   "fa": "F_mokhtar",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-mokhtar/F_mokhtar.ttf",
+     "url": "/resources/fonts/open/display/f-mokhtar/F_mokhtar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-mordad",
+   "name": "F_mordad",
+   "fa": "F_mordad",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-mordad/F_mordad.ttf",
+     "url": "/resources/fonts/open/display/f-mordad/F_mordad.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-motadel",
+   "name": "F_motadel",
+   "fa": "F_motadel",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-motadel/F_motadel.ttf",
+     "url": "/resources/fonts/open/display/f-motadel/F_motadel.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-noor",
+   "name": "F_noor",
+   "fa": "F_noor",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-noor/F_noor.ttf",
+     "url": "/resources/fonts/open/display/f-noor/F_noor.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-ohod",
+   "name": "F_ohod",
+   "fa": "F_ohod",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-ohod/F_ohod.ttf",
+     "url": "/resources/fonts/open/display/f-ohod/F_ohod.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-olgoo",
+   "name": "F_olgoo",
+   "fa": "F_olgoo",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-olgoo/F_olgoo.ttf",
+     "url": "/resources/fonts/open/display/f-olgoo/F_olgoo.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-raees",
+   "name": "F_raees",
+   "fa": "F_raees",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-raees/F_raees.ttf",
+     "url": "/resources/fonts/open/display/f-raees/F_raees.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-rahman",
+   "name": "F_rahman",
+   "fa": "F_rahman",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-rahman/F_rahman.ttf",
+     "url": "/resources/fonts/open/display/f-rahman/F_rahman.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-sadeh-bold",
+   "name": "F_sadeh Bold",
+   "fa": "F_sadeh Bold",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-sadeh-bold/F_sadeh Bold.ttf",
+     "url": "/resources/fonts/open/display/f-sadeh-bold/F_sadeh Bold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-sahar",
+   "name": "F_sahar",
+   "fa": "F_sahar",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-sahar/F_sahar.ttf",
+     "url": "/resources/fonts/open/display/f-sahar/F_sahar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-salem",
+   "name": "F_salem",
+   "fa": "F_salem",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-salem/F_salem.ttf",
+     "url": "/resources/fonts/open/display/f-salem/F_salem.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-salim",
+   "name": "F_salim",
+   "fa": "F_salim",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-salim/F_salim.ttf",
+     "url": "/resources/fonts/open/display/f-salim/F_salim.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-sari",
+   "name": "F_sari",
+   "fa": "F_sari",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-sari/F_sari.ttf",
+     "url": "/resources/fonts/open/display/f-sari/F_sari.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-sedigheh",
+   "name": "F_sedigheh",
+   "fa": "F_sedigheh",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-sedigheh/F_sedigheh.ttf",
+     "url": "/resources/fonts/open/display/f-sedigheh/F_sedigheh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-shadi",
+   "name": "F_shadi",
+   "fa": "F_shadi",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-shadi/F_shadi.ttf",
+     "url": "/resources/fonts/open/display/f-shadi/F_shadi.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-shemshak",
+   "name": "F_shemshak",
+   "fa": "F_shemshak",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-shemshak/F_shemshak.ttf",
+     "url": "/resources/fonts/open/display/f-shemshak/F_shemshak.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-susan",
+   "name": "F_susan",
+   "fa": "F_susan",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-susan/F_susan.ttf",
+     "url": "/resources/fonts/open/display/f-susan/F_susan.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-tablighat",
+   "name": "F_tablighat",
+   "fa": "F_tablighat",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-tablighat/F_tablighat.ttf",
+     "url": "/resources/fonts/open/display/f-tablighat/F_tablighat.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-tanab",
+   "name": "F_tanab",
+   "fa": "F_tanab",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-tanab/F_tanab.ttf",
+     "url": "/resources/fonts/open/display/f-tanab/F_tanab.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-teknik",
+   "name": "F_teknik",
+   "fa": "F_teknik",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-teknik/F_teknik.ttf",
+     "url": "/resources/fonts/open/display/f-teknik/F_teknik.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-terablos",
+   "name": "F_terablos",
+   "fa": "F_terablos",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-terablos/F_terablos.ttf",
+     "url": "/resources/fonts/open/display/f-terablos/F_terablos.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-thulth3",
+   "name": "F_thulth3",
+   "fa": "F_thulth3",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-thulth3/F_thulth3.ttf",
+     "url": "/resources/fonts/open/display/f-thulth3/F_thulth3.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-top",
+   "name": "F_top",
+   "fa": "F_top",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-top/F_top.ttf",
+     "url": "/resources/fonts/open/display/f-top/F_top.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-top-xbold",
+   "name": "F_top xBold",
+   "fa": "F_top xBold",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-top-xbold/F_top xBold.ttf",
+     "url": "/resources/fonts/open/display/f-top-xbold/F_top xBold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-vafa",
+   "name": "F_vafa",
+   "fa": "F_vafa",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-vafa/F_vafa.ttf",
+     "url": "/resources/fonts/open/display/f-vafa/F_vafa.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-zomorod",
+   "name": "F_zomorod",
+   "fa": "F_zomorod",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-zomorod/F_zomorod.ttf",
+     "url": "/resources/fonts/open/display/f-zomorod/F_zomorod.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-zomorod-bold",
+   "name": "F_zomorod Bold",
+   "fa": "F_zomorod Bold",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-zomorod-bold/F_zomorod Bold.ttf",
+     "url": "/resources/fonts/open/display/f-zomorod-bold/F_zomorod Bold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "f-zomorod-xbold",
+   "name": "F_zomorod xBold",
+   "fa": "F_zomorod xBold",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/f-zomorod-xbold/F_zomorod xBold.ttf",
+     "url": "/resources/fonts/open/display/f-zomorod-xbold/F_zomorod xBold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-arabic-style",
+   "name": "IPT Arabic Style",
+   "fa": "IPT Arabic Style",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-arabic-style/IArabics.ttf",
+     "url": "/resources/fonts/open/display/ipt-arabic-style/IArabics.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-arshia",
+   "name": "IPT Arshia",
+   "fa": "IPT Arshia",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-arshia/IArshia.ttf",
+     "url": "/resources/fonts/open/display/ipt-arshia/IArshia.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-badr",
+   "name": "IPT Badr",
+   "fa": "IPT Badr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-badr/IBadr.ttf",
+     "url": "/resources/fonts/open/display/ipt-badr/IBadr.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-badr/IBadrBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-badr/IBadrBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-baran",
+   "name": "IPT Baran",
+   "fa": "IPT Baran",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-baran/IBaran.ttf",
+     "url": "/resources/fonts/open/display/ipt-baran/IBaran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-baran/IBaranI.ttf",
+     "url": "/resources/fonts/open/display/ipt-baran/IBaranI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-baran-outline",
+   "name": "IPT Baran Outline",
+   "fa": "IPT Baran Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-baran-outline/IBaranO.ttf",
+     "url": "/resources/fonts/open/display/ipt-baran-outline/IBaranO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-baran-outline/IBaranOI.ttf",
+     "url": "/resources/fonts/open/display/ipt-baran-outline/IBaranOI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-compset",
+   "name": "IPT Compset",
+   "fa": "IPT Compset",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-compset/ICompsBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-compset/ICompsBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-compset/ICompset.ttf",
+     "url": "/resources/fonts/open/display/ipt-compset/ICompset.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-davat",
+   "name": "IPT Davat",
+   "fa": "IPT Davat",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-davat/IDavat.ttf",
+     "url": "/resources/fonts/open/display/ipt-davat/IDavat.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-elham",
+   "name": "IPT Elham",
+   "fa": "IPT Elham",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-elham/IElham.ttf",
+     "url": "/resources/fonts/open/display/ipt-elham/IElham.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-esfehan",
+   "name": "IPT Esfehan",
+   "fa": "IPT Esfehan",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-esfehan/IEsfhnBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-esfehan/IEsfhnBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-fantezy",
+   "name": "IPT Fantezy",
+   "fa": "IPT Fantezy",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-fantezy/IFantezy.ttf",
+     "url": "/resources/fonts/open/display/ipt-fantezy/IFantezy.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-farnaz",
+   "name": "IPT Farnaz",
+   "fa": "IPT Farnaz",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-farnaz/IFarnaz.ttf",
+     "url": "/resources/fonts/open/display/ipt-farnaz/IFarnaz.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-ferdosi",
+   "name": "IPT Ferdosi",
+   "fa": "IPT Ferdosi",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-ferdosi/IFerdosi.ttf",
+     "url": "/resources/fonts/open/display/ipt-ferdosi/IFerdosi.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-hamid",
+   "name": "IPT Hamid",
+   "fa": "IPT Hamid",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-hamid/IHamid.ttf",
+     "url": "/resources/fonts/open/display/ipt-hamid/IHamid.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-homa",
+   "name": "IPT Homa",
+   "fa": "IPT Homa",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-homa/IHoma.ttf",
+     "url": "/resources/fonts/open/display/ipt-homa/IHoma.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-jadid",
+   "name": "IPT Jadid",
+   "fa": "IPT Jadid",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-jadid/IJadidBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-jadid/IJadidBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-kaj",
+   "name": "IPT Kaj",
+   "fa": "IPT Kaj",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-kaj/IKaj.ttf",
+     "url": "/resources/fonts/open/display/ipt-kaj/IKaj.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-kamran",
+   "name": "IPT Kamran",
+   "fa": "IPT Kamran",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-kamran/IKamran.ttf",
+     "url": "/resources/fonts/open/display/ipt-kamran/IKamran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-kamran/IKamrnBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-kamran/IKamrnBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-kamran-outline",
+   "name": "IPT Kamran Outline",
+   "fa": "IPT Kamran Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-kamran-outline/IKamranO.ttf",
+     "url": "/resources/fonts/open/display/ipt-kamran-outline/IKamranO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-karim",
+   "name": "IPT Karim",
+   "fa": "IPT Karim",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-karim/IKarim.ttf",
+     "url": "/resources/fonts/open/display/ipt-karim/IKarim.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-karim/IKarimBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-karim/IKarimBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-kidnap",
+   "name": "IPT Kidnap",
+   "fa": "IPT Kidnap",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-kidnap/IKidnap.ttf",
+     "url": "/resources/fonts/open/display/ipt-kidnap/IKidnap.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-koodak",
+   "name": "IPT Koodak",
+   "fa": "IPT Koodak",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-koodak/IKoodkBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-koodak/IKoodkBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-koodak-outline",
+   "name": "IPT Koodak Outline",
+   "fa": "IPT Koodak Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-koodak-outline/IKoodakO.ttf",
+     "url": "/resources/fonts/open/display/ipt-koodak-outline/IKoodakO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-lotus",
+   "name": "IPT Lotus",
+   "fa": "IPT Lotus",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-lotus/ILotus.ttf",
+     "url": "/resources/fonts/open/display/ipt-lotus/ILotus.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-lotus/ILotusBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-lotus/ILotusBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-mah",
+   "name": "IPT Mah",
+   "fa": "IPT Mah",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-mah/IMah.ttf",
+     "url": "/resources/fonts/open/display/ipt-mah/IMah.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-majid-shadow",
+   "name": "IPT Majid Shadow",
+   "fa": "IPT Majid Shadow",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-majid-shadow/IMajidS.ttf",
+     "url": "/resources/fonts/open/display/ipt-majid-shadow/IMajidS.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-mehr",
+   "name": "IPT Mehr",
+   "fa": "IPT Mehr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-mehr/IMehrBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-mehr/IMehrBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-mitra",
+   "name": "IPT Mitra",
+   "fa": "IPT Mitra",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-mitra/IMitra.ttf",
+     "url": "/resources/fonts/open/display/ipt-mitra/IMitra.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-mitra/IMitraBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-mitra/IMitraBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-nasim",
+   "name": "IPT Nasim",
+   "fa": "IPT Nasim",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-nasim/INasimBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-nasim/INasimBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-nazanin",
+   "name": "IPT Nazanin",
+   "fa": "IPT Nazanin",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-nazanin/INazanin.ttf",
+     "url": "/resources/fonts/open/display/ipt-nazanin/INazanin.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-nazanin/INaznnBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-nazanin/INaznnBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-nazanin-outline",
+   "name": "IPT Nazanin Outline",
+   "fa": "IPT Nazanin Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-nazanin-outline/INazannO.ttf",
+     "url": "/resources/fonts/open/display/ipt-nazanin-outline/INazannO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-niki-border",
+   "name": "IPT Niki Border",
+   "fa": "IPT Niki Border",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-niki-border/INikiB.ttf",
+     "url": "/resources/fonts/open/display/ipt-niki-border/INikiB.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-niki-border/INikiBI.ttf",
+     "url": "/resources/fonts/open/display/ipt-niki-border/INikiBI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-niki-outline",
+   "name": "IPT Niki Outline",
+   "fa": "IPT Niki Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-niki-outline/INikiO.ttf",
+     "url": "/resources/fonts/open/display/ipt-niki-outline/INikiO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-niki-outline/INikiOI.ttf",
+     "url": "/resources/fonts/open/display/ipt-niki-outline/INikiOI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-niki-shadow",
+   "name": "IPT Niki Shadow",
+   "fa": "IPT Niki Shadow",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-niki-shadow/INikiS.ttf",
+     "url": "/resources/fonts/open/display/ipt-niki-shadow/INikiS.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-niki-shadow/INikiSI.ttf",
+     "url": "/resources/fonts/open/display/ipt-niki-shadow/INikiSI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-rose",
+   "name": "IPT Rose",
+   "fa": "IPT Rose",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-rose/IRose.ttf",
+     "url": "/resources/fonts/open/display/ipt-rose/IRose.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-roya",
+   "name": "IPT Roya",
+   "fa": "IPT Roya",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-roya/IRoya.ttf",
+     "url": "/resources/fonts/open/display/ipt-roya/IRoya.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-roya/IRoyaBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-roya/IRoyaBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-sara",
+   "name": "IPT Sara",
+   "fa": "IPT Sara",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-sara/ISara.ttf",
+     "url": "/resources/fonts/open/display/ipt-sara/ISara.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-setareh",
+   "name": "IPT Setareh",
+   "fa": "IPT Setareh",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-setareh/IStarBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-setareh/IStarBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-shiraz",
+   "name": "IPT Shiraz",
+   "fa": "IPT Shiraz",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-shiraz/IShiraz.ttf",
+     "url": "/resources/fonts/open/display/ipt-shiraz/IShiraz.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-shiraz/IShirazI.ttf",
+     "url": "/resources/fonts/open/display/ipt-shiraz/IShirazI.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-sina",
+   "name": "IPT Sina",
+   "fa": "IPT Sina",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-sina/ISinaBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-sina/ISinaBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-tabassom",
+   "name": "IPT Tabassom",
+   "fa": "IPT Tabassom",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-tabassom/ITabssom.ttf",
+     "url": "/resources/fonts/open/display/ipt-tabassom/ITabssom.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-tawfig-outline",
+   "name": "IPT Tawfig Outline",
+   "fa": "IPT Tawfig Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-tawfig-outline/ITawfigO.ttf",
+     "url": "/resources/fonts/open/display/ipt-tawfig-outline/ITawfigO.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-titr",
+   "name": "IPT Titr",
+   "fa": "IPT Titr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-titr/ITitrBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-titr/ITitrBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-traffic",
+   "name": "IPT Traffic",
+   "fa": "IPT Traffic",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-traffic/ITrafcBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-traffic/ITrafcBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-traffic/ITraffic.ttf",
+     "url": "/resources/fonts/open/display/ipt-traffic/ITraffic.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-yagut",
+   "name": "IPT Yagut",
+   "fa": "IPT Yagut",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-yagut/IYagut.ttf",
+     "url": "/resources/fonts/open/display/ipt-yagut/IYagut.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-yagut/IYagutBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-yagut/IYagutBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-yekan",
+   "name": "IPT Yekan",
+   "fa": "IPT Yekan",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-yekan/IYekan.ttf",
+     "url": "/resources/fonts/open/display/ipt-yekan/IYekan.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "ipt-zar",
+   "name": "IPT Zar",
+   "fa": "IPT Zar",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/ipt-zar/IZar.ttf",
+     "url": "/resources/fonts/open/display/ipt-zar/IZar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/ipt-zar/IZarBd.ttf",
+     "url": "/resources/fonts/open/display/ipt-zar/IZarBd.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-beirut",
+   "name": "Mj_Beirut",
+   "fa": "Mj_Beirut",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-beirut/Mj_Beirut.ttf",
+     "url": "/resources/fonts/open/display/mj-beirut/Mj_Beirut.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-beirut-hd",
+   "name": "Mj_Beirut Hd",
+   "fa": "Mj_Beirut Hd",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-beirut-hd/Mj_Beirut Hd.ttf",
+     "url": "/resources/fonts/open/display/mj-beirut-hd/Mj_Beirut Hd.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-beirut-heading",
+   "name": "Mj_Beirut Heading",
+   "fa": "Mj_Beirut Heading",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-beirut-heading/Mj_Beirut Heading.ttf",
+     "url": "/resources/fonts/open/display/mj-beirut-heading/Mj_Beirut Heading.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-beirut-light",
+   "name": "Mj_Beirut Light",
+   "fa": "Mj_Beirut Light",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-beirut-light/Mj_Beirut Light.ttf",
+     "url": "/resources/fonts/open/display/mj-beirut-light/Mj_Beirut Light.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-beirut-lt-x3",
+   "name": "Mj_Beirut Lt X3",
+   "fa": "Mj_Beirut Lt X3",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-beirut-lt-x3/Mj_Beirut Lt X3.ttf",
+     "url": "/resources/fonts/open/display/mj-beirut-lt-x3/Mj_Beirut Lt X3.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-beirut-md",
+   "name": "Mj_Beirut Md",
+   "fa": "Mj_Beirut Md",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-beirut-md/Mj_Beirut Md.ttf",
+     "url": "/resources/fonts/open/display/mj-beirut-md/Mj_Beirut Md.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-bita",
+   "name": "Mj_Bita",
+   "fa": "Mj_Bita",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-bita/Mj_Bita.TTF",
+     "url": "/resources/fonts/open/display/mj-bita/Mj_Bita.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-bita-bold",
+   "name": "Mj_Bita Bold",
+   "fa": "Mj_Bita Bold",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-bita-bold/Mj_Bita Bold.TTF",
+     "url": "/resources/fonts/open/display/mj-bita-bold/Mj_Bita Bold.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-bomba",
+   "name": "Mj_Bomba",
+   "fa": "Mj_Bomba",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-bomba/Mj_Bomba.TTF",
+     "url": "/resources/fonts/open/display/mj-bomba/Mj_Bomba.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-casablanca",
+   "name": "Mj_Casablanca",
+   "fa": "Mj_Casablanca",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-casablanca/Mj_Casablanca.ttf",
+     "url": "/resources/fonts/open/display/mj-casablanca/Mj_Casablanca.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-casablanca-heavy",
+   "name": "Mj_Casablanca Heavy",
+   "fa": "Mj_Casablanca Heavy",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-casablanca-heavy/Mj_Casablanca Heavy.ttf",
+     "url": "/resources/fonts/open/display/mj-casablanca-heavy/Mj_Casablanca Heavy.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-casablanca-light",
+   "name": "Mj_Casablanca Light",
+   "fa": "Mj_Casablanca Light",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-casablanca-light/Mj_Casablanca Light.ttf",
+     "url": "/resources/fonts/open/display/mj-casablanca-light/Mj_Casablanca Light.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-cordoba",
+   "name": "Mj_Cordoba",
+   "fa": "Mj_Cordoba",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-cordoba/Mj_Cordoba.TTF",
+     "url": "/resources/fonts/open/display/mj-cordoba/Mj_Cordoba.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-cordoba-outline",
+   "name": "Mj_Cordoba Outline",
+   "fa": "Mj_Cordoba Outline",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-cordoba-outline/Mj_Cordoba Outline.TTF",
+     "url": "/resources/fonts/open/display/mj-cordoba-outline/Mj_Cordoba Outline.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-dalal",
+   "name": "Mj_Dalal",
+   "fa": "Mj_Dalal",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-dalal/Mj_Dalal.ttf",
+     "url": "/resources/fonts/open/display/mj-dalal/Mj_Dalal.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-dalal-st",
+   "name": "Mj_Dalal St",
+   "fa": "Mj_Dalal St",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-dalal-st/Mj_Dalal St.ttf",
+     "url": "/resources/fonts/open/display/mj-dalal-st/Mj_Dalal St.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-dalal-text",
+   "name": "Mj_Dalal Text",
+   "fa": "Mj_Dalal Text",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-dalal-text/Mj_Dalal Text.ttf",
+     "url": "/resources/fonts/open/display/mj-dalal-text/Mj_Dalal Text.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-digital-arabia",
+   "name": "Mj_Digital Arabia",
+   "fa": "Mj_Digital Arabia",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-digital-arabia/Mj_Digital Arabia.ttf",
+     "url": "/resources/fonts/open/display/mj-digital-arabia/Mj_Digital Arabia.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-digital-arabia-lt",
+   "name": "Mj_Digital Arabia LT",
+   "fa": "Mj_Digital Arabia LT",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-digital-arabia-lt/Mj_Digital Arabia LT.ttf",
+     "url": "/resources/fonts/open/display/mj-digital-arabia-lt/Mj_Digital Arabia LT.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-digital-arabia-xl",
+   "name": "Mj_Digital Arabia XL",
+   "fa": "Mj_Digital Arabia XL",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-digital-arabia-xl/Mj_Digital Arabia XL.ttf",
+     "url": "/resources/fonts/open/display/mj-digital-arabia-xl/Mj_Digital Arabia XL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-egypt",
+   "name": "Mj_Egypt",
+   "fa": "Mj_Egypt",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-egypt/Mj_Egypt.ttf",
+     "url": "/resources/fonts/open/display/mj-egypt/Mj_Egypt.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-freehand",
+   "name": "Mj_Freehand",
+   "fa": "Mj_Freehand",
+   "category": "handwritten",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "handwritten/mj-freehand/Mj_Freehand.ttf",
+     "url": "/resources/fonts/open/handwritten/mj-freehand/Mj_Freehand.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-ghalam-1",
+   "name": "Mj_Ghalam-1",
+   "fa": "Mj_Ghalam-1",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-ghalam-1/Mj_Ghalam-1.TTF",
+     "url": "/resources/fonts/open/display/mj-ghalam-1/Mj_Ghalam-1.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-ghalam-2",
+   "name": "Mj_Ghalam-2",
+   "fa": "Mj_Ghalam-2",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-ghalam-2/Mj_Ghalam-2.TTF",
+     "url": "/resources/fonts/open/display/mj-ghalam-2/Mj_Ghalam-2.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-granada",
+   "name": "Mj_Granada",
+   "fa": "Mj_Granada",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-granada/Mj_Granada.TTF",
+     "url": "/resources/fonts/open/display/mj-granada/Mj_Granada.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-granada-outline",
+   "name": "Mj_Granada Outline",
+   "fa": "Mj_Granada Outline",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-granada-outline/Mj_Granada Outline.TTF",
+     "url": "/resources/fonts/open/display/mj-granada-outline/Mj_Granada Outline.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-granada-shade",
+   "name": "Mj_Granada Shade",
+   "fa": "Mj_Granada Shade",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-granada-shade/Mj_Granada Shade.TTF",
+     "url": "/resources/fonts/open/display/mj-granada-shade/Mj_Granada Shade.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-jamshid",
+   "name": "Mj_Jamshid",
+   "fa": "Mj_Jamshid",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-jamshid/Mj_Jamshid.TTF",
+     "url": "/resources/fonts/open/display/mj-jamshid/Mj_Jamshid.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-jordan",
+   "name": "Mj_Jordan",
+   "fa": "Mj_Jordan",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-jordan/Mj_Jordan.ttf",
+     "url": "/resources/fonts/open/display/mj-jordan/Mj_Jordan.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-lebanon",
+   "name": "Mj_Lebanon",
+   "fa": "Mj_Lebanon",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-lebanon/Mj_Lebanon.ttf",
+     "url": "/resources/fonts/open/display/mj-lebanon/Mj_Lebanon.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-liner-print-out",
+   "name": "Mj_Liner Print-out",
+   "fa": "Mj_Liner Print-out",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-liner-print-out/Mj_Liner Print-out.ttf",
+     "url": "/resources/fonts/open/display/mj-liner-print-out/Mj_Liner Print-out.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-liner-print-out-light",
+   "name": "Mj_Liner Print-out Light",
+   "fa": "Mj_Liner Print-out Light",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-liner-print-out-light/Mj_Liner Print-out Light.ttf",
+     "url": "/resources/fonts/open/display/mj-liner-print-out-light/Mj_Liner Print-out Light.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-liner-screen",
+   "name": "Mj_Liner Screen",
+   "fa": "Mj_Liner Screen",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-liner-screen/Mj_Liner Screen.ttf",
+     "url": "/resources/fonts/open/display/mj-liner-screen/Mj_Liner Screen.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-liner-screen-bd",
+   "name": "Mj_Liner Screen Bd",
+   "fa": "Mj_Liner Screen Bd",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-liner-screen-bd/Mj_Liner Screen Bd.ttf",
+     "url": "/resources/fonts/open/display/mj-liner-screen-bd/Mj_Liner Screen Bd.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-liner-xl",
+   "name": "Mj_Liner XL",
+   "fa": "Mj_Liner XL",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-liner-xl/Mj_Liner XL.ttf",
+     "url": "/resources/fonts/open/display/mj-liner-xl/Mj_Liner XL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-liner-xxl",
+   "name": "Mj_Liner XXL",
+   "fa": "Mj_Liner XXL",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-liner-xxl/Mj_Liner XXL.ttf",
+     "url": "/resources/fonts/open/display/mj-liner-xxl/Mj_Liner XXL.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-mandana",
+   "name": "Mj_Mandana",
+   "fa": "Mj_Mandana",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-mandana/Mj_Mandana.TTF",
+     "url": "/resources/fonts/open/display/mj-mandana/Mj_Mandana.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-matin",
+   "name": "Mj_Matin",
+   "fa": "Mj_Matin",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-matin/Mj_Matin.ttf",
+     "url": "/resources/fonts/open/display/mj-matin/Mj_Matin.ttf",
+     "weight": 500,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-moshfegh",
+   "name": "Mj_Moshfegh",
+   "fa": "Mj_Moshfegh",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-moshfegh/Mj_Moshfegh.ttf",
+     "url": "/resources/fonts/open/display/mj-moshfegh/Mj_Moshfegh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-moshfegh-bold",
+   "name": "Mj_Moshfegh Bold",
+   "fa": "Mj_Moshfegh Bold",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-moshfegh-bold/Mj_Moshfegh Bold.ttf",
+     "url": "/resources/fonts/open/display/mj-moshfegh-bold/Mj_Moshfegh Bold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-newspaper",
+   "name": "Mj_Newspaper",
+   "fa": "Mj_Newspaper",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-newspaper/Mj_Newspaper.ttf",
+     "url": "/resources/fonts/open/display/mj-newspaper/Mj_Newspaper.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-parand",
+   "name": "Mj_Parand",
+   "fa": "Mj_Parand",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-parand/Mj_Parand.TTF",
+     "url": "/resources/fonts/open/display/mj-parand/Mj_Parand.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-promoter",
+   "name": "Mj_Promoter",
+   "fa": "Mj_Promoter",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-promoter/Mj_Promoter.ttf",
+     "url": "/resources/fonts/open/display/mj-promoter/Mj_Promoter.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-promoter-lt",
+   "name": "Mj_Promoter Lt",
+   "fa": "Mj_Promoter Lt",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-promoter-lt/Mj_Promoter Lt.ttf",
+     "url": "/resources/fonts/open/display/mj-promoter-lt/Mj_Promoter Lt.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-promoter-md",
+   "name": "Mj_Promoter Md",
+   "fa": "Mj_Promoter Md",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-promoter-md/Mj_Promoter Md.ttf",
+     "url": "/resources/fonts/open/display/mj-promoter-md/Mj_Promoter Md.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-qatar",
+   "name": "Mj_Qatar",
+   "fa": "Mj_Qatar",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-qatar/Mj_Qatar.ttf",
+     "url": "/resources/fonts/open/display/mj-qatar/Mj_Qatar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-saadi",
+   "name": "Mj_Saadi",
+   "fa": "Mj_Saadi",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-saadi/Mj_Saadi.TTF",
+     "url": "/resources/fonts/open/display/mj-saadi/Mj_Saadi.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-saadi-bold",
+   "name": "Mj_Saadi Bold",
+   "fa": "Mj_Saadi Bold",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-saadi-bold/Mj_Saadi Bold.TTF",
+     "url": "/resources/fonts/open/display/mj-saadi-bold/Mj_Saadi Bold.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-saadi-ultra",
+   "name": "Mj_Saadi Ultra",
+   "fa": "Mj_Saadi Ultra",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-saadi-ultra/Mj_Saadi Ultra.TTF",
+     "url": "/resources/fonts/open/display/mj-saadi-ultra/Mj_Saadi Ultra.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-sahafa",
+   "name": "Mj_Sahafa",
+   "fa": "Mj_Sahafa",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-sahafa/Mj_Sahafa.ttf",
+     "url": "/resources/fonts/open/display/mj-sahafa/Mj_Sahafa.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-samra",
+   "name": "Mj_Samra",
+   "fa": "Mj_Samra",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-samra/Mj_Samra.ttf",
+     "url": "/resources/fonts/open/display/mj-samra/Mj_Samra.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-samra-lt",
+   "name": "Mj_Samra Lt",
+   "fa": "Mj_Samra Lt",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-samra-lt/Mj_Samra Lt.ttf",
+     "url": "/resources/fonts/open/display/mj-samra-lt/Mj_Samra Lt.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-sayeh-1",
+   "name": "Mj_Sayeh-1",
+   "fa": "Mj_Sayeh-1",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-sayeh-1/Mj_Sayeh-1.TTF",
+     "url": "/resources/fonts/open/display/mj-sayeh-1/Mj_Sayeh-1.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-sayeh-2",
+   "name": "Mj_Sayeh-2",
+   "fa": "Mj_Sayeh-2",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-sayeh-2/Mj_Sayeh-2.TTF",
+     "url": "/resources/fonts/open/display/mj-sayeh-2/Mj_Sayeh-2.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-sayeh-3",
+   "name": "Mj_Sayeh-3",
+   "fa": "Mj_Sayeh-3",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-sayeh-3/Mj_Sayeh-3.TTF",
+     "url": "/resources/fonts/open/display/mj-sayeh-3/Mj_Sayeh-3.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-sudan",
+   "name": "Mj_Sudan",
+   "fa": "Mj_Sudan",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-sudan/Mj_Sudan.ttf",
+     "url": "/resources/fonts/open/display/mj-sudan/Mj_Sudan.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-sudan-bold",
+   "name": "Mj_Sudan Bold",
+   "fa": "Mj_Sudan Bold",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-sudan-bold/Mj_Sudan Bd.ttf",
+     "url": "/resources/fonts/open/display/mj-sudan-bold/Mj_Sudan Bd.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-takhteh",
+   "name": "Mj_Takhteh",
+   "fa": "Mj_Takhteh",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-takhteh/Mj_Takhteh.TTF",
+     "url": "/resources/fonts/open/display/mj-takhteh/Mj_Takhteh.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-tehran",
+   "name": "Mj_Tehran",
+   "fa": "Mj_Tehran",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-tehran/Mj_Tehran.ttf",
+     "url": "/resources/fonts/open/display/mj-tehran/Mj_Tehran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-tunisia",
+   "name": "Mj_Tunisia",
+   "fa": "Mj_Tunisia",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-tunisia/Mj_Tunisia.ttf",
+     "url": "/resources/fonts/open/display/mj-tunisia/Mj_Tunisia.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-tunisia-bold",
+   "name": "Mj_Tunisia Bold",
+   "fa": "Mj_Tunisia Bold",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-tunisia-bold/Mj_Tunisia Bd.ttf",
+     "url": "/resources/fonts/open/display/mj-tunisia-bold/Mj_Tunisia Bd.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-tunisia-lt",
+   "name": "Mj_Tunisia Lt",
+   "fa": "Mj_Tunisia Lt",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-tunisia-lt/Mj_Tunisia Lt.ttf",
+     "url": "/resources/fonts/open/display/mj-tunisia-lt/Mj_Tunisia Lt.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-typographer",
+   "name": "Mj_Typographer",
+   "fa": "Mj_Typographer",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-typographer/Mj_Typographer.ttf",
+     "url": "/resources/fonts/open/display/mj-typographer/Mj_Typographer.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-typographer-bold",
+   "name": "Mj_Typographer Bold",
+   "fa": "Mj_Typographer Bold",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-typographer-bold/Mj_Typographer Bd.ttf",
+     "url": "/resources/fonts/open/display/mj-typographer-bold/Mj_Typographer Bd.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-typographer-book",
+   "name": "Mj_Typographer Book",
+   "fa": "Mj_Typographer Book",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-typographer-book/Mj_Typographer Book.ttf",
+     "url": "/resources/fonts/open/display/mj-typographer-book/Mj_Typographer Book.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-typographer-heavy",
+   "name": "Mj_Typographer Heavy",
+   "fa": "Mj_Typographer Heavy",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-typographer-heavy/Mj_Typographer Heavy.ttf",
+     "url": "/resources/fonts/open/display/mj-typographer-heavy/Mj_Typographer Heavy.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-vanilla",
+   "name": "Mj_Vanilla",
+   "fa": "Mj_Vanilla",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-vanilla/Mj_Vanilla.ttf",
+     "url": "/resources/fonts/open/display/mj-vanilla/Mj_Vanilla.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-vanilla-ultra-light",
+   "name": "Mj_Vanilla Ultra Light",
+   "fa": "Mj_Vanilla Ultra Light",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-vanilla-ultra-light/Mj_Vanilla Ultra Light.ttf",
+     "url": "/resources/fonts/open/display/mj-vanilla-ultra-light/Mj_Vanilla Ultra Light.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "mj-zohal",
+   "name": "Mj_Zohal",
+   "fa": "Mj_Zohal",
+   "category": "display",
+   "persian": true,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/mj-zohal/Mj_Zohal.TTF",
+     "url": "/resources/fonts/open/display/mj-zohal/Mj_Zohal.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n01lotus",
+   "name": "N01Lotus",
+   "fa": "N01Lotus",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n01lotus/N01L.TTF",
+     "url": "/resources/fonts/open/display/n01lotus/N01L.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n01lotus/N01LB.TTF",
+     "url": "/resources/fonts/open/display/n01lotus/N01LB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n02jeyran",
+   "name": "N02Jeyran",
+   "fa": "N02Jeyran",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n02jeyran/N02J.TTF",
+     "url": "/resources/fonts/open/display/n02jeyran/N02J.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n02jeyran/N02JB.TTF",
+     "url": "/resources/fonts/open/display/n02jeyran/N02JB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n03compuset",
+   "name": "N03Compuset",
+   "fa": "N03Compuset",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n03compuset/N03C.TTF",
+     "url": "/resources/fonts/open/display/n03compuset/N03C.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n03compuset/N03CB.TTF",
+     "url": "/resources/fonts/open/display/n03compuset/N03CB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n04nazanin",
+   "name": "N04Nazanin",
+   "fa": "N04Nazanin",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n04nazanin/N04N.TTF",
+     "url": "/resources/fonts/open/display/n04nazanin/N04N.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n04nazanin/N04NB.TTF",
+     "url": "/resources/fonts/open/display/n04nazanin/N04NB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n05badr",
+   "name": "N05Badr",
+   "fa": "N05Badr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n05badr/N05B.TTF",
+     "url": "/resources/fonts/open/display/n05badr/N05B.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n05badr/N05bb.ttf",
+     "url": "/resources/fonts/open/display/n05badr/N05bb.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n06yaqout",
+   "name": "N06Yaqout",
+   "fa": "N06Yaqout",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n06yaqout/N06Y.TTF",
+     "url": "/resources/fonts/open/display/n06yaqout/N06Y.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n06yaqout/N06YB.TTF",
+     "url": "/resources/fonts/open/display/n06yaqout/N06YB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n07maryam",
+   "name": "N07Maryam",
+   "fa": "N07Maryam",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n07maryam/N07M.TTF",
+     "url": "/resources/fonts/open/display/n07maryam/N07M.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n07maryam/N07MB.TTF",
+     "url": "/resources/fonts/open/display/n07maryam/N07MB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n08trafic",
+   "name": "N08Trafic",
+   "fa": "N08Trafic",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n08trafic/N08T.TTF",
+     "url": "/resources/fonts/open/display/n08trafic/N08T.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n08trafic/N08TB.TTF",
+     "url": "/resources/fonts/open/display/n08trafic/N08TB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n09yekan",
+   "name": "N09Yekan",
+   "fa": "N09Yekan",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n09yekan/N09Y.TTF",
+     "url": "/resources/fonts/open/display/n09yekan/N09Y.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n09yekan/N09YB.TTF",
+     "url": "/resources/fonts/open/display/n09yekan/N09YB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n10mitra",
+   "name": "N10Mitra",
+   "fa": "N10Mitra",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n10mitra/N10M.TTF",
+     "url": "/resources/fonts/open/display/n10mitra/N10M.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n10mitra/N10mb.ttf",
+     "url": "/resources/fonts/open/display/n10mitra/N10mb.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n11homa",
+   "name": "N11Homa",
+   "fa": "N11Homa",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n11homa/N11H.TTF",
+     "url": "/resources/fonts/open/display/n11homa/N11H.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n11homa/N11HB.TTF",
+     "url": "/resources/fonts/open/display/n11homa/N11HB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n30zarbold",
+   "name": "N30Zarbold",
+   "fa": "N30Zarbold",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n30zarbold/N30Z.TTF",
+     "url": "/resources/fonts/open/display/n30zarbold/N30Z.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n31titr",
+   "name": "N31Titr",
+   "fa": "N31Titr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n31titr/N31T.TTF",
+     "url": "/resources/fonts/open/display/n31titr/N31T.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n32tabliq",
+   "name": "N32Tabliq",
+   "fa": "N32Tabliq",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n32tabliq/N32T.TTF",
+     "url": "/resources/fonts/open/display/n32tabliq/N32T.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n33amir",
+   "name": "N33Amir",
+   "fa": "N33Amir",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n33amir/N33A.TTF",
+     "url": "/resources/fonts/open/display/n33amir/N33A.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n34elina",
+   "name": "N34Elina",
+   "fa": "N34Elina",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n34elina/N34E.TTF",
+     "url": "/resources/fonts/open/display/n34elina/N34E.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n35jadid",
+   "name": "N35Jadid",
+   "fa": "N35Jadid",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n35jadid/N35J.TTF",
+     "url": "/resources/fonts/open/display/n35jadid/N35J.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n35jadidtarh1",
+   "name": "N35JadidTarh1",
+   "fa": "N35JadidTarh1",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n35jadidtarh1/N35JT1.TTF",
+     "url": "/resources/fonts/open/display/n35jadidtarh1/N35JT1.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n36qazi",
+   "name": "N36Qazi",
+   "fa": "N36Qazi",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n36qazi/N36Q.TTF",
+     "url": "/resources/fonts/open/display/n36qazi/N36Q.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n37nasim",
+   "name": "N37Nasim",
+   "fa": "N37Nasim",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n37nasim/N37N.TTF",
+     "url": "/resources/fonts/open/display/n37nasim/N37N.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n38behshahr",
+   "name": "N38Behshahr",
+   "fa": "N38Behshahr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n38behshahr/N38B.TTF",
+     "url": "/resources/fonts/open/display/n38behshahr/N38B.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n39andolos",
+   "name": "N39Andolos",
+   "fa": "N39Andolos",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n39andolos/N39A.TTF",
+     "url": "/resources/fonts/open/display/n39andolos/N39A.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n40sara",
+   "name": "N40Sara",
+   "fa": "N40Sara",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n40sara/N40s.ttf",
+     "url": "/resources/fonts/open/display/n40sara/N40s.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n41arshia",
+   "name": "N41Arshia",
+   "fa": "N41Arshia",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n41arshia/N41A.TTF",
+     "url": "/resources/fonts/open/display/n41arshia/N41A.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n90times",
+   "name": "N90Times",
+   "fa": "N90Times",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n90times/N90T.TTF",
+     "url": "/resources/fonts/open/display/n90times/N90T.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n90times/N90TB.TTF",
+     "url": "/resources/fonts/open/display/n90times/N90TB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n90timesita",
+   "name": "N90TimesIta",
+   "fa": "N90TimesIta",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n90timesita/N90TI.TTF",
+     "url": "/resources/fonts/open/display/n90timesita/N90TI.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n90timesita/N90TIB.TTF",
+     "url": "/resources/fonts/open/display/n90timesita/N90TIB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "n92arial",
+   "name": "N92Arial",
+   "fa": "N92Arial",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/n92arial/N92A.TTF",
+     "url": "/resources/fonts/open/display/n92arial/N92A.TTF",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/n92arial/N92AB.TTF",
+     "url": "/resources/fonts/open/display/n92arial/N92AB.TTF",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiaban",
+   "name": "NPIAban",
+   "fa": "NPIAban",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiaban/NPIAban.ttf",
+     "url": "/resources/fonts/open/display/npiaban/NPIAban.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiaban/NPIAbanIranic.ttf",
+     "url": "/resources/fonts/open/display/npiaban/NPIAbanIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiabgine",
+   "name": "NPIAbgine",
+   "fa": "NPIAbgine",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiabgine/NPIAbgine.ttf",
+     "url": "/resources/fonts/open/display/npiabgine/NPIAbgine.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiabgine/NPIAbgineIranic.ttf",
+     "url": "/resources/fonts/open/display/npiabgine/NPIAbgineIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiabgine-shadow",
+   "name": "NPIAbgine Shadow",
+   "fa": "NPIAbgine Shadow",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiabgine-shadow/NPIAbgine Shadow.ttf",
+     "url": "/resources/fonts/open/display/npiabgine-shadow/NPIAbgine Shadow.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiabgine-shadow/NPIAbgine ShadowIranic.ttf",
+     "url": "/resources/fonts/open/display/npiabgine-shadow/NPIAbgine ShadowIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiafraz",
+   "name": "NPIAfraz",
+   "fa": "NPIAfraz",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiafraz/NPIAfraz.ttf",
+     "url": "/resources/fonts/open/display/npiafraz/NPIAfraz.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiafraz/NPIAfrazIranic.ttf",
+     "url": "/resources/fonts/open/display/npiafraz/NPIAfrazIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiakram",
+   "name": "NPIAkram",
+   "fa": "NPIAkram",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiakram/NPIAkram.ttf",
+     "url": "/resources/fonts/open/display/npiakram/NPIAkram.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiakram/NPIAkramIranic.ttf",
+     "url": "/resources/fonts/open/display/npiakram/NPIAkramIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npialmass",
+   "name": "NPIAlmass",
+   "fa": "NPIAlmass",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npialmass/NPIAlmass.ttf",
+     "url": "/resources/fonts/open/display/npialmass/NPIAlmass.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npialmass/NPIAlmassIranic.ttf",
+     "url": "/resources/fonts/open/display/npialmass/NPIAlmassIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiamir",
+   "name": "NPIAmir",
+   "fa": "NPIAmir",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiamir/NPIAmir.ttf",
+     "url": "/resources/fonts/open/display/npiamir/NPIAmir.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiamir/NPIAmirIranic.ttf",
+     "url": "/resources/fonts/open/display/npiamir/NPIAmirIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiandolos",
+   "name": "NPIAndolos",
+   "fa": "NPIAndolos",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiandolos/NPIAndolos.ttf",
+     "url": "/resources/fonts/open/display/npiandolos/NPIAndolos.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiandolos/NPIAndolosIranic.ttf",
+     "url": "/resources/fonts/open/display/npiandolos/NPIAndolosIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiaram",
+   "name": "NPIAram",
+   "fa": "NPIAram",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiaram/NPIAram.ttf",
+     "url": "/resources/fonts/open/display/npiaram/NPIAram.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiaram/NPIAramBold.ttf",
+     "url": "/resources/fonts/open/display/npiaram/NPIAramBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiaram/NPIAramBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npiaram/NPIAramBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npiaram/NPIAramIranic.ttf",
+     "url": "/resources/fonts/open/display/npiaram/NPIAramIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiarambook",
+   "name": "NPIAramBook",
+   "fa": "NPIAramBook",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiarambook/NPIAram Book.ttf",
+     "url": "/resources/fonts/open/display/npiarambook/NPIAram Book.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiarambook/NPIAram BookIranic.ttf",
+     "url": "/resources/fonts/open/display/npiarambook/NPIAram BookIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiarash",
+   "name": "NPIArash",
+   "fa": "NPIArash",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiarash/NPIArash.ttf",
+     "url": "/resources/fonts/open/display/npiarash/NPIArash.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiarash/NPIArashIranic.ttf",
+     "url": "/resources/fonts/open/display/npiarash/NPIArashIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiarya",
+   "name": "NPIArya",
+   "fa": "NPIArya",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiarya/NPIArya.ttf",
+     "url": "/resources/fonts/open/display/npiarya/NPIArya.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiarya/NPIAryaIranic.ttf",
+     "url": "/resources/fonts/open/display/npiarya/NPIAryaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiazin",
+   "name": "NPIAzin",
+   "fa": "NPIAzin",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiazin/NPIAzin.ttf",
+     "url": "/resources/fonts/open/display/npiazin/NPIAzin.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiazin/NPIAzinIranic.ttf",
+     "url": "/resources/fonts/open/display/npiazin/NPIAzinIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npibadr",
+   "name": "NPIBadr",
+   "fa": "NPIBadr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npibadr/NPIBadr.ttf",
+     "url": "/resources/fonts/open/display/npibadr/NPIBadr.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npibadr/NPIBadrBold.ttf",
+     "url": "/resources/fonts/open/display/npibadr/NPIBadrBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npibadr/NPIBadrBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npibadr/NPIBadrBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npibadr/NPIBadrIranic.ttf",
+     "url": "/resources/fonts/open/display/npibadr/NPIBadrIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npibaran",
+   "name": "NPIBaran",
+   "fa": "NPIBaran",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npibaran/NPIBaran.ttf",
+     "url": "/resources/fonts/open/display/npibaran/NPIBaran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npibaran/NPIBaranIranic.ttf",
+     "url": "/resources/fonts/open/display/npibaran/NPIBaranIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npibardia",
+   "name": "NPIBardia",
+   "fa": "NPIBardia",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npibardia/NPIBardia.ttf",
+     "url": "/resources/fonts/open/display/npibardia/NPIBardia.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npibardia/NPIBardiaBold.ttf",
+     "url": "/resources/fonts/open/display/npibardia/NPIBardiaBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npibardia/NPIBardiaBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npibardia/NPIBardiaBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npibardia/NPIBardiaIranic.ttf",
+     "url": "/resources/fonts/open/display/npibardia/NPIBardiaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npibidad",
+   "name": "NPIBidad",
+   "fa": "NPIBidad",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npibidad/NPIBidad.ttf",
+     "url": "/resources/fonts/open/display/npibidad/NPIBidad.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npibita",
+   "name": "NPIBita",
+   "fa": "NPIBita",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npibita/NPIBita.ttf",
+     "url": "/resources/fonts/open/display/npibita/NPIBita.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npibita/NPIBitaBold.ttf",
+     "url": "/resources/fonts/open/display/npibita/NPIBitaBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npibita/NPIBitaBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npibita/NPIBitaBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npibita/NPIBitaIranic.ttf",
+     "url": "/resources/fonts/open/display/npibita/NPIBitaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npibomba",
+   "name": "NPIBomba",
+   "fa": "NPIBomba",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npibomba/NPIBomba.ttf",
+     "url": "/resources/fonts/open/display/npibomba/NPIBomba.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npibomba/NPIBombaIranic.ttf",
+     "url": "/resources/fonts/open/display/npibomba/NPIBombaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiborna",
+   "name": "NPIBorna",
+   "fa": "NPIBorna",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiborna/NPIBorna.ttf",
+     "url": "/resources/fonts/open/display/npiborna/NPIBorna.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiborna/NPIBornaIranic.ttf",
+     "url": "/resources/fonts/open/display/npiborna/NPIBornaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiclassaval",
+   "name": "NPIClassAval",
+   "fa": "NPIClassAval",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiclassaval/NPIClassAval.ttf",
+     "url": "/resources/fonts/open/display/npiclassaval/NPIClassAval.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiclassaval/NPIClassAvalIranic.ttf",
+     "url": "/resources/fonts/open/display/npiclassaval/NPIClassAvalIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npicompset",
+   "name": "NPICompset",
+   "fa": "NPICompset",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npicompset/NPICompset.ttf",
+     "url": "/resources/fonts/open/display/npicompset/NPICompset.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npicompset/NPICompsetBold.ttf",
+     "url": "/resources/fonts/open/display/npicompset/NPICompsetBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npicompset/NPICompsetBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npicompset/NPICompsetBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npicompset/NPICompsetIranic.ttf",
+     "url": "/resources/fonts/open/display/npicompset/NPICompsetIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npidabir",
+   "name": "NPIDabir",
+   "fa": "NPIDabir",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npidabir/NPIDabir.ttf",
+     "url": "/resources/fonts/open/display/npidabir/NPIDabir.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npidabir/NPIDabirIranic.ttf",
+     "url": "/resources/fonts/open/display/npidabir/NPIDabirIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npidivani",
+   "name": "NPIDivani",
+   "fa": "NPIDivani",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npidivani/NPIDivani.ttf",
+     "url": "/resources/fonts/open/display/npidivani/NPIDivani.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npidivani-outline",
+   "name": "NPIDivani Outline",
+   "fa": "NPIDivani Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npidivani-outline/NPIDivani Outline.ttf",
+     "url": "/resources/fonts/open/display/npidivani-outline/NPIDivani Outline.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npielham",
+   "name": "NPIElham",
+   "fa": "NPIElham",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npielham/NPIElham.ttf",
+     "url": "/resources/fonts/open/display/npielham/NPIElham.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npielham/NPIElhamIranic.ttf",
+     "url": "/resources/fonts/open/display/npielham/NPIElhamIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiesfahan",
+   "name": "NPIEsfahan",
+   "fa": "NPIEsfahan",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiesfahan/NPIEsfahan.ttf",
+     "url": "/resources/fonts/open/display/npiesfahan/NPIEsfahan.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiesfahan/NPIEsfahanIranic.ttf",
+     "url": "/resources/fonts/open/display/npiesfahan/NPIEsfahanIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npifarid",
+   "name": "NPIFarid",
+   "fa": "NPIFarid",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npifarid/NPIFarid.ttf",
+     "url": "/resources/fonts/open/display/npifarid/NPIFarid.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npifarid/NPIFaridIranic.ttf",
+     "url": "/resources/fonts/open/display/npifarid/NPIFaridIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npifarid-drops",
+   "name": "NPIFarid Drops",
+   "fa": "NPIFarid Drops",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npifarid-drops/NPIFarid Drops.ttf",
+     "url": "/resources/fonts/open/display/npifarid-drops/NPIFarid Drops.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npifarid-drops/NPIFarid DropsIranic.ttf",
+     "url": "/resources/fonts/open/display/npifarid-drops/NPIFarid DropsIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npifarnaz",
+   "name": "NPIFarnaz",
+   "fa": "NPIFarnaz",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npifarnaz/NPIFarnaz.ttf",
+     "url": "/resources/fonts/open/display/npifarnaz/NPIFarnaz.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npifarnaz/NPIFarnazIranic.ttf",
+     "url": "/resources/fonts/open/display/npifarnaz/NPIFarnazIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npighalam-1",
+   "name": "NPIGhalam-1",
+   "fa": "NPIGhalam-1",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npighalam-1/NPIGhalam-1.ttf",
+     "url": "/resources/fonts/open/display/npighalam-1/NPIGhalam-1.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npighalam-2",
+   "name": "NPIGhalam-2",
+   "fa": "NPIGhalam-2",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npighalam-2/NPIGhalam-2.ttf",
+     "url": "/resources/fonts/open/display/npighalam-2/NPIGhalam-2.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npigol",
+   "name": "NPIGol",
+   "fa": "NPIGol",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npigol/NPIGol.ttf",
+     "url": "/resources/fonts/open/display/npigol/NPIGol.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npigol/NPIGolIranic.ttf",
+     "url": "/resources/fonts/open/display/npigol/NPIGolIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npigrand-koufi",
+   "name": "NPIGrand Koufi",
+   "fa": "NPIGrand Koufi",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npigrand-koufi/NPIGrand Koufi.ttf",
+     "url": "/resources/fonts/open/display/npigrand-koufi/NPIGrand Koufi.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npihadi",
+   "name": "NPIHadi",
+   "fa": "NPIHadi",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npihadi/NPIHadi.ttf",
+     "url": "/resources/fonts/open/display/npihadi/NPIHadi.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npihadi/NPIHadiIranic.ttf",
+     "url": "/resources/fonts/open/display/npihadi/NPIHadiIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npihesab",
+   "name": "NPIHesab",
+   "fa": "NPIHesab",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npihesab/NPIHesab.ttf",
+     "url": "/resources/fonts/open/display/npihesab/NPIHesab.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npihesab/NPIHesabIranic.ttf",
+     "url": "/resources/fonts/open/display/npihesab/NPIHesabIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npihila",
+   "name": "NPIHila",
+   "fa": "NPIHila",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npihila/NPIHila.ttf",
+     "url": "/resources/fonts/open/display/npihila/NPIHila.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npihila/NPIHilaIranic.ttf",
+     "url": "/resources/fonts/open/display/npihila/NPIHilaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npihoma",
+   "name": "NPIHoma",
+   "fa": "NPIHoma",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npihoma/NPIHoma.ttf",
+     "url": "/resources/fonts/open/display/npihoma/NPIHoma.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npihoma/NPIHomaIranic.ttf",
+     "url": "/resources/fonts/open/display/npihoma/NPIHomaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npihosseini",
+   "name": "NPIHosseini",
+   "fa": "NPIHosseini",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npihosseini/NPIHosseini.ttf",
+     "url": "/resources/fonts/open/display/npihosseini/NPIHosseini.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npihosseini/NPIHosseiniIranic.ttf",
+     "url": "/resources/fonts/open/display/npihosseini/NPIHosseiniIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npiiran",
+   "name": "NPIIran",
+   "fa": "NPIIran",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npiiran/NPIIran.ttf",
+     "url": "/resources/fonts/open/display/npiiran/NPIIran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npiiran/NPIIranIranic.ttf",
+     "url": "/resources/fonts/open/display/npiiran/NPIIranIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npijalal",
+   "name": "NPIJalal",
+   "fa": "NPIJalal",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npijalal/NPIJalal.ttf",
+     "url": "/resources/fonts/open/display/npijalal/NPIJalal.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npijalal/NPIJalalIranic.ttf",
+     "url": "/resources/fonts/open/display/npijalal/NPIJalalIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npijamshid",
+   "name": "NPIJamshid",
+   "fa": "NPIJamshid",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npijamshid/NPIJamshid.ttf",
+     "url": "/resources/fonts/open/display/npijamshid/NPIJamshid.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npijamshid/NPIJamshidIranic.ttf",
+     "url": "/resources/fonts/open/display/npijamshid/NPIJamshidIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npikamran",
+   "name": "NPIKamran",
+   "fa": "NPIKamran",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npikamran/NPIKamran.ttf",
+     "url": "/resources/fonts/open/display/npikamran/NPIKamran.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npikamran/NPIKamranBold.ttf",
+     "url": "/resources/fonts/open/display/npikamran/NPIKamranBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npikamran/NPIKamranBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npikamran/NPIKamranBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npikamran/NPIKamranItranic.ttf",
+     "url": "/resources/fonts/open/display/npikamran/NPIKamranItranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npikhabar",
+   "name": "NPIKhabar",
+   "fa": "NPIKhabar",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npikhabar/NPIKhabar.ttf",
+     "url": "/resources/fonts/open/display/npikhabar/NPIKhabar.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npikhabar/NPIKhabarIranic.ttf",
+     "url": "/resources/fonts/open/display/npikhabar/NPIKhabarIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npikhoramshahr",
+   "name": "NPIKhoramshahr",
+   "fa": "NPIKhoramshahr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npikhoramshahr/NPIKhoramshahr.ttf",
+     "url": "/resources/fonts/open/display/npikhoramshahr/NPIKhoramshahr.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npikhoramshahr/NPIKhoramshahrBold.ttf",
+     "url": "/resources/fonts/open/display/npikhoramshahr/NPIKhoramshahrBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npikhoramshahr/NPIKhoramshahrBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npikhoramshahr/NPIKhoramshahrBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npikhoramshahr/NPIKhoramshahrIranic.ttf",
+     "url": "/resources/fonts/open/display/npikhoramshahr/NPIKhoramshahrIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npikoodakbold",
+   "name": "NPIKoodakBold",
+   "fa": "NPIKoodakBold",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npikoodakbold/NPIKoodakBold.ttf",
+     "url": "/resources/fonts/open/display/npikoodakbold/NPIKoodakBold.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npikoodakbold/NPIKoodakBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npikoodakbold/NPIKoodakBoldIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npikufi-outline",
+   "name": "NPIKufi Outline",
+   "fa": "NPIKufi Outline",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npikufi-outline/NPIKufi Outline.ttf",
+     "url": "/resources/fonts/open/display/npikufi-outline/NPIKufi Outline.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npikufian",
+   "name": "NPIKufian",
+   "fa": "NPIKufian",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npikufian/NPIKufian.ttf",
+     "url": "/resources/fonts/open/display/npikufian/NPIKufian.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npikufian/NPIKufianIranic.ttf",
+     "url": "/resources/fonts/open/display/npikufian/NPIKufianIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npilaleh",
+   "name": "NPILaleh",
+   "fa": "NPILaleh",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npilaleh/NPILaleh.ttf",
+     "url": "/resources/fonts/open/display/npilaleh/NPILaleh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npilaleh/NPILalehIranic.ttf",
+     "url": "/resources/fonts/open/display/npilaleh/NPILalehIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npilotus",
+   "name": "NPILotus",
+   "fa": "NPILotus",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npilotus/NPILotus.ttf",
+     "url": "/resources/fonts/open/display/npilotus/NPILotus.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npilotus/NPILotusBold.ttf",
+     "url": "/resources/fonts/open/display/npilotus/NPILotusBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npilotus/NPILotusBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npilotus/NPILotusBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npilotus/NPILotusIranic.ttf",
+     "url": "/resources/fonts/open/display/npilotus/NPILotusIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npilotusbook",
+   "name": "NPILotusBook",
+   "fa": "NPILotusBook",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npilotusbook/NPILotusBook.ttf",
+     "url": "/resources/fonts/open/display/npilotusbook/NPILotusBook.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npilotusbook/NPILotusBookBold.ttf",
+     "url": "/resources/fonts/open/display/npilotusbook/NPILotusBookBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npilotusbook/NPILotusBookBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npilotusbook/NPILotusBookBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npilotusbook/NPILotusBookIranic.ttf",
+     "url": "/resources/fonts/open/display/npilotusbook/NPILotusBookIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimajaleh",
+   "name": "NPIMajaleh",
+   "fa": "NPIMajaleh",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimajaleh/NPIMajaleh.ttf",
+     "url": "/resources/fonts/open/display/npimajaleh/NPIMajaleh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimajaleh/NPIMajalehIranic.ttf",
+     "url": "/resources/fonts/open/display/npimajaleh/NPIMajalehIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimajidshadow",
+   "name": "NPIMajidShadow",
+   "fa": "NPIMajidShadow",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimajidshadow/NPIMajidShadow.ttf",
+     "url": "/resources/fonts/open/display/npimajidshadow/NPIMajidShadow.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimajidshadow/NPIMajidShadowIranic.ttf",
+     "url": "/resources/fonts/open/display/npimajidshadow/NPIMajidShadowIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimalek",
+   "name": "NPIMalek",
+   "fa": "NPIMalek",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimalek/NPIMalek.ttf",
+     "url": "/resources/fonts/open/display/npimalek/NPIMalek.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimalek/NPIMalekIranic.ttf",
+     "url": "/resources/fonts/open/display/npimalek/NPIMalekIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimandana",
+   "name": "NPIMandana",
+   "fa": "NPIMandana",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimandana/NPIMandana.ttf",
+     "url": "/resources/fonts/open/display/npimandana/NPIMandana.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimandana/NPIMandanaIranic.ttf",
+     "url": "/resources/fonts/open/display/npimandana/NPIMandanaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimaryam",
+   "name": "NPIMaryam",
+   "fa": "NPIMaryam",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimaryam/NPIMaryam.ttf",
+     "url": "/resources/fonts/open/display/npimaryam/NPIMaryam.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimashghjadid",
+   "name": "NPIMashghJadid",
+   "fa": "NPIMashghJadid",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimashghjadid/NPIMashghJadid.ttf",
+     "url": "/resources/fonts/open/display/npimashghjadid/NPIMashghJadid.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimashghjadid/NPIMashghJadidIranic.ttf",
+     "url": "/resources/fonts/open/display/npimashghjadid/NPIMashghJadidIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimashhad",
+   "name": "NPIMashhad",
+   "fa": "NPIMashhad",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimashhad/NPIMashhad.ttf",
+     "url": "/resources/fonts/open/display/npimashhad/NPIMashhad.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimashhad/NPIMashhadBold.ttf",
+     "url": "/resources/fonts/open/display/npimashhad/NPIMashhadBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimashhad/NPIMashhadBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npimashhad/NPIMashhadBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npimashhad/NPIMashhadIranic.ttf",
+     "url": "/resources/fonts/open/display/npimashhad/NPIMashhadIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimatin",
+   "name": "NPIMatin",
+   "fa": "NPIMatin",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimatin/NPIMatin.ttf",
+     "url": "/resources/fonts/open/display/npimatin/NPIMatin.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimatin/NPIMatinIranic.ttf",
+     "url": "/resources/fonts/open/display/npimatin/NPIMatinIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimehr",
+   "name": "NPIMehr",
+   "fa": "NPIMehr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimehr/NPIMehr.ttf",
+     "url": "/resources/fonts/open/display/npimehr/NPIMehr.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimehr/NPIMehrIranic.ttf",
+     "url": "/resources/fonts/open/display/npimehr/NPIMehrIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimina",
+   "name": "NPIMina",
+   "fa": "NPIMina",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimina/NPIMina.ttf",
+     "url": "/resources/fonts/open/display/npimina/NPIMina.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimina/NPIMinaIranic.ttf",
+     "url": "/resources/fonts/open/display/npimina/NPIMinaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimitra",
+   "name": "NPIMitra",
+   "fa": "NPIMitra",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimitra/NPIMitra.ttf",
+     "url": "/resources/fonts/open/display/npimitra/NPIMitra.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimitra/NPIMitraBold.ttf",
+     "url": "/resources/fonts/open/display/npimitra/NPIMitraBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimitra/NPIMitraBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npimitra/NPIMitraBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npimitra/NPIMitraIranic.ttf",
+     "url": "/resources/fonts/open/display/npimitra/NPIMitraIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimitratitr",
+   "name": "NPIMitraTitr",
+   "fa": "NPIMitraTitr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimitratitr/NPIMitraTitr.ttf",
+     "url": "/resources/fonts/open/display/npimitratitr/NPIMitraTitr.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimitratitr/NPIMitraTitrIranic.ttf",
+     "url": "/resources/fonts/open/display/npimitratitr/NPIMitraTitrIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimona",
+   "name": "NPIMona",
+   "fa": "NPIMona",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimona/NPIMona.ttf",
+     "url": "/resources/fonts/open/display/npimona/NPIMona.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimona/NPIMonaIranic.ttf",
+     "url": "/resources/fonts/open/display/npimona/NPIMonaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimonir",
+   "name": "NPIMonir",
+   "fa": "NPIMonir",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimonir/NPIMonir.ttf",
+     "url": "/resources/fonts/open/display/npimonir/NPIMonir.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimonir/NPIMonirIranic.ttf",
+     "url": "/resources/fonts/open/display/npimonir/NPIMonirIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimorvarid",
+   "name": "NPIMorvarid",
+   "fa": "NPIMorvarid",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimorvarid/NPIMorvarid.ttf",
+     "url": "/resources/fonts/open/display/npimorvarid/NPIMorvarid.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimorvarid/NPIMorvaridIranic.ttf",
+     "url": "/resources/fonts/open/display/npimorvarid/NPIMorvaridIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npimovazi",
+   "name": "NPIMovazi",
+   "fa": "NPIMovazi",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npimovazi/NPIMovazi.ttf",
+     "url": "/resources/fonts/open/display/npimovazi/NPIMovazi.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npimovazi/NPIMovaziIranic.ttf",
+     "url": "/resources/fonts/open/display/npimovazi/NPIMovaziIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinakeesa",
+   "name": "NPINakeesa",
+   "fa": "NPINakeesa",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinakeesa/NPINakeesa.ttf",
+     "url": "/resources/fonts/open/display/npinakeesa/NPINakeesa.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinakeesa/NPINakeesaBold.ttf",
+     "url": "/resources/fonts/open/display/npinakeesa/NPINakeesaBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinakeesa/NPINakeesaBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npinakeesa/NPINakeesaBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npinakeesa/NPINakeesaIranic.ttf",
+     "url": "/resources/fonts/open/display/npinakeesa/NPINakeesaIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinami",
+   "name": "NPINami",
+   "fa": "NPINami",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinami/NPINami.ttf",
+     "url": "/resources/fonts/open/display/npinami/NPINami.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinarges",
+   "name": "NPINarges",
+   "fa": "NPINarges",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinarges/NPINarges.ttf",
+     "url": "/resources/fonts/open/display/npinarges/NPINarges.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinarges/NPINargesIranic.ttf",
+     "url": "/resources/fonts/open/display/npinarges/NPINargesIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinasim",
+   "name": "NPINasim",
+   "fa": "NPINasim",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinasim/NPINasim.ttf",
+     "url": "/resources/fonts/open/display/npinasim/NPINasim.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinasim/NPINasimIranic.ttf",
+     "url": "/resources/fonts/open/display/npinasim/NPINasimIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinasim-shadow",
+   "name": "NPINasim Shadow",
+   "fa": "NPINasim Shadow",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinasim-shadow/NPINasim Shadow.ttf",
+     "url": "/resources/fonts/open/display/npinasim-shadow/NPINasim Shadow.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinaskh",
+   "name": "NPINaskh",
+   "fa": "NPINaskh",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinaskh/NPINaskh.ttf",
+     "url": "/resources/fonts/open/display/npinaskh/NPINaskh.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinaskh/NPINaskhIranic.ttf",
+     "url": "/resources/fonts/open/display/npinaskh/NPINaskhIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinazanin",
+   "name": "NPINazanin",
+   "fa": "NPINazanin",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinazanin/NPINazanin.ttf",
+     "url": "/resources/fonts/open/display/npinazanin/NPINazanin.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinazanin/NPINazaninBold.ttf",
+     "url": "/resources/fonts/open/display/npinazanin/NPINazaninBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinazanin/NPINazaninBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npinazanin/NPINazaninBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npinazanin/NPINazaninIranic.ttf",
+     "url": "/resources/fonts/open/display/npinazanin/NPINazaninIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinazaninbook",
+   "name": "NPINazaninBook",
+   "fa": "NPINazaninBook",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinazaninbook/NPINazaninBook.ttf",
+     "url": "/resources/fonts/open/display/npinazaninbook/NPINazaninBook.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinazaninbook/NPINazaninBookBold.ttf",
+     "url": "/resources/fonts/open/display/npinazaninbook/NPINazaninBookBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinazaninbook/NPINazaninBookBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npinazaninbook/NPINazaninBookBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npinazaninbook/NPINazaninBookIranic.ttf",
+     "url": "/resources/fonts/open/display/npinazaninbook/NPINazaninBookIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinazanintitr",
+   "name": "NPINazaninTitr",
+   "fa": "NPINazaninTitr",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinazanintitr/NPINazaninTitr.ttf",
+     "url": "/resources/fonts/open/display/npinazanintitr/NPINazaninTitr.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinazanintitr/NPINazaninTitrIranic.ttf",
+     "url": "/resources/fonts/open/display/npinazanintitr/NPINazaninTitrIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinemone",
+   "name": "NPINemone",
+   "fa": "NPINemone",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinemone/NPINemone.ttf",
+     "url": "/resources/fonts/open/display/npinemone/NPINemone.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinemone/NPINemoneBold.ttf",
+     "url": "/resources/fonts/open/display/npinemone/NPINemoneBold.ttf",
+     "weight": 700,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinemone/NPINemoneBoldIranic.ttf",
+     "url": "/resources/fonts/open/display/npinemone/NPINemoneBoldIranic.ttf",
+     "weight": 700,
+     "italic": true,
+     "axes": []
+    },
+    {
+     "file": "display/npinemone/NPINemoneIranic.ttf",
+     "url": "/resources/fonts/open/display/npinemone/NPINemoneIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
+    }
+   ]
+  },
+  {
+   "id": "npinoskhe",
+   "name": "NPINoskhe",
+   "fa": "NPINoskhe",
+   "category": "display",
+   "persian": false,
+   "latin": false,
+   "variable": false,
+   "license": "user-supplied",
+   "files": [
+    {
+     "file": "display/npinoskhe/NPINoskhe.ttf",
+     "url": "/resources/fonts/open/display/npinoskhe/NPINoskhe.ttf",
+     "weight": 400,
+     "italic": false,
+     "axes": []
+    },
+    {
+     "file": "display/npinoskhe/NPINoskheIranic.ttf",
+     "url": "/resources/fonts/open/display/npinoskhe/NPINoskheIranic.ttf",
+     "weight": 400,
+     "italic": true,
+     "axes": []
     }
    ]
   }

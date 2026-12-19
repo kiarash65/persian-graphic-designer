@@ -86,7 +86,7 @@ untested; fabric 5 + dialog/ESM usage is broadly standard, but no claims are mad
 | AntiAlgorithm | 8/10 | seed --only/--seed fixed + tested; Bezier roughening; parity with upstream NOT claimed (ATTRIBUTION.md) |
 | Persian Writing | 8.5/10 | orthography enforced across 30 posters + samples; ZWNJ/digits/quotes gates |
 | RTL | 8.5/10 | structural validator + 12 rendered bidi cases + SVG RTL anchor lesson |
-| Font library | 8/10 | 83 families, licenses shipped; 5 dead downloads + commercial faces recorded honestly |
+| Font library | 8/10 | 430 families: 71 open-licensed (license files shipped) + 335 user-supplied collection (PROVENANCE.txt only, EULA not bundled — commercial use needs verification); 5 dead downloads recorded honestly |
 | Asset library | 7.5/10 | 281 licensed, bilingual; phosphor/IRA absent; hero license flagged |
 | Studio usability | 7.5/10 | 18/18 GUI; menus/dialogs/shortcuts/context menu; crop numeric; layers indicator pending |
 | Studio functionality | 8/10 | text EN/FA, shapes, images+filters+crop, gradients, patterns 18, assets, miniPaint, SVG-Edit, exports, save/reopen |

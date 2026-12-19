@@ -232,3 +232,393 @@
 @font-face { font-family: "IBM Plex Mono"; src: url('../../../resources/fonts/open/latin/ibm-plex-mono/IBMPlexMono-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Roboto"; src: url('../../../resources/fonts/open/latin/roboto/Roboto[wdth,wght].ttf') format('truetype-variations'); font-weight: 100.0 900.0; font-style: normal; font-display: swap; }
 @font-face { font-family: "Manrope"; src: url('../../../resources/fonts/open/latin/manrope/Manrope[wght].ttf') format('truetype-variations'); font-weight: 200.0 800.0; font-style: normal; font-display: swap; }
+@font-face { font-family: "A06Yaqout"; src: url('../../../resources/fonts/open/display/a06yaqout/A06Y.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "A06Yaqout"; src: url('../../../resources/fonts/open/display/a06yaqout/A06YB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Arabic Style"; src: url('../../../resources/fonts/open/display/b-arabic-style/BArabics.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Arshia"; src: url('../../../resources/fonts/open/display/b-arshia/BArshia.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Aseman"; src: url('../../../resources/fonts/open/display/b-aseman/BAseman.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Badr"; src: url('../../../resources/fonts/open/display/b-badr/BBadr.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Badr"; src: url('../../../resources/fonts/open/display/b-badr/BBadrBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Baran"; src: url('../../../resources/fonts/open/display/b-baran/BBaran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Baran Outline"; src: url('../../../resources/fonts/open/display/b-baran-outline/BBaranO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Bardiya"; src: url('../../../resources/fonts/open/display/b-bardiya/BBardiya.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Bardiya"; src: url('../../../resources/fonts/open/display/b-bardiya/BBardyBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Compset"; src: url('../../../resources/fonts/open/display/b-compset/BCompsBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Compset"; src: url('../../../resources/fonts/open/display/b-compset/BCompset.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Davat"; src: url('../../../resources/fonts/open/display/b-davat/BDavat.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Elham"; src: url('../../../resources/fonts/open/display/b-elham/BElham.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Elm"; src: url('../../../resources/fonts/open/display/b-elm/BElm.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Elm Border"; src: url('../../../resources/fonts/open/display/b-elm-border/BElmB.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Esfehan"; src: url('../../../resources/fonts/open/display/b-esfehan/BEsfhnBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Fantezy"; src: url('../../../resources/fonts/open/display/b-fantezy/BFantezy.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Farnaz"; src: url('../../../resources/fonts/open/display/b-farnaz/BFarnaz.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Ferdosi"; src: url('../../../resources/fonts/open/display/b-ferdosi/BFerdosi.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Hamid"; src: url('../../../resources/fonts/open/display/b-hamid/BHamid.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Helal"; src: url('../../../resources/fonts/open/display/b-helal/BHelal.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Homa"; src: url('../../../resources/fonts/open/display/b-homa/BHoma.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Jadid"; src: url('../../../resources/fonts/open/display/b-jadid/BJadidBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Kaj"; src: url('../../../resources/fonts/open/display/b-kaj/BKaj.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Kamran"; src: url('../../../resources/fonts/open/display/b-kamran/BKamran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Kamran"; src: url('../../../resources/fonts/open/display/b-kamran/BKamrnBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Kamran Outline"; src: url('../../../resources/fonts/open/display/b-kamran-outline/BKamranO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Karim"; src: url('../../../resources/fonts/open/display/b-karim/BKarim.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Karim"; src: url('../../../resources/fonts/open/display/b-karim/BKarimBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Kidnap"; src: url('../../../resources/fonts/open/display/b-kidnap/BKidnap.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Koodak"; src: url('../../../resources/fonts/open/display/b-koodak/BKoodkBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Koodak Outline"; src: url('../../../resources/fonts/open/display/b-koodak-outline/BKoodakO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Lotus"; src: url('../../../resources/fonts/open/display/b-lotus/BLotus.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Lotus"; src: url('../../../resources/fonts/open/display/b-lotus/BLotusBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Mah"; src: url('../../../resources/fonts/open/display/b-mah/BMah.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Majid Shadow"; src: url('../../../resources/fonts/open/display/b-majid-shadow/BMajidS.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Mashhad"; src: url('../../../resources/fonts/open/display/b-mashhad/BMasdBdI.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Mashhad"; src: url('../../../resources/fonts/open/display/b-mashhad/BMashhad.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Mehr"; src: url('../../../resources/fonts/open/display/b-mehr/BMehrBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Mitra"; src: url('../../../resources/fonts/open/display/b-mitra/BMitra.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Mitra"; src: url('../../../resources/fonts/open/display/b-mitra/BMitraBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Narenj"; src: url('../../../resources/fonts/open/display/b-narenj/BNarenj.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Nasim"; src: url('../../../resources/fonts/open/display/b-nasim/BNasimBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Nazanin"; src: url('../../../resources/fonts/open/display/b-nazanin/BNazanin.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Nazanin"; src: url('../../../resources/fonts/open/display/b-nazanin/BNaznnBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Nazanin Outline"; src: url('../../../resources/fonts/open/display/b-nazanin-outline/BNazannO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Niki Border"; src: url('../../../resources/fonts/open/display/b-niki-border/BNikiB.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Niki Outline"; src: url('../../../resources/fonts/open/display/b-niki-outline/BNikiO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Niki Shadow"; src: url('../../../resources/fonts/open/display/b-niki-shadow/BNikiS.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Nikoo"; src: url('../../../resources/fonts/open/display/b-nikoo/BNikoo.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Rose"; src: url('../../../resources/fonts/open/display/b-rose/BRose.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Roya"; src: url('../../../resources/fonts/open/display/b-roya/BRoya.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Roya"; src: url('../../../resources/fonts/open/display/b-roya/BRoyaBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Sahar"; src: url('../../../resources/fonts/open/display/b-sahar/BSahar.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Sara"; src: url('../../../resources/fonts/open/display/b-sara/BSara.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Sepideh"; src: url('../../../resources/fonts/open/display/b-sepideh/BSepideh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Sepideh Outline"; src: url('../../../resources/fonts/open/display/b-sepideh-outline/BSepidhO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Setareh"; src: url('../../../resources/fonts/open/display/b-setareh/BSetareh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Setareh"; src: url('../../../resources/fonts/open/display/b-setareh/BStarBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Shadi"; src: url('../../../resources/fonts/open/display/b-shadi/BShadi.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Shiraz"; src: url('../../../resources/fonts/open/display/b-shiraz/BShiraz.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Sina"; src: url('../../../resources/fonts/open/display/b-sina/BSINABD.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Tabassom"; src: url('../../../resources/fonts/open/display/b-tabassom/BTabssom.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Tawfig Outline"; src: url('../../../resources/fonts/open/display/b-tawfig-outline/BTawfigO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Tehran"; src: url('../../../resources/fonts/open/display/b-tehran/BTehran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Titr"; src: url('../../../resources/fonts/open/display/b-titr/BTitrBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Traffic"; src: url('../../../resources/fonts/open/display/b-traffic/BTrafcBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Traffic"; src: url('../../../resources/fonts/open/display/b-traffic/BTraffic.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Yagut"; src: url('../../../resources/fonts/open/display/b-yagut/BYagut.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Yagut"; src: url('../../../resources/fonts/open/display/b-yagut/BYagutBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Yekan"; src: url('../../../resources/fonts/open/display/b-yekan/BYekan.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Zaman"; src: url('../../../resources/fonts/open/display/b-zaman/BZaman.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Zar"; src: url('../../../resources/fonts/open/display/b-zar/BZar.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "B Zar"; src: url('../../../resources/fonts/open/display/b-zar/BZarBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_amin"; src: url('../../../resources/fonts/open/display/f-amin/F_amin.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_asal"; src: url('../../../resources/fonts/open/display/f-asal/F_asal.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_basmeh"; src: url('../../../resources/fonts/open/display/f-basmeh/F_basmeh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_behesht"; src: url('../../../resources/fonts/open/display/f-behesht/F_behesht.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_dolat"; src: url('../../../resources/fonts/open/display/f-dolat/F_dolat.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_doran"; src: url('../../../resources/fonts/open/display/f-doran/F_doran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_esteghlal"; src: url('../../../resources/fonts/open/display/f-esteghlal/F_esteghlal.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_firooz xBold"; src: url('../../../resources/fonts/open/display/f-firooz-xbold/F_firooz xBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_hamed"; src: url('../../../resources/fonts/open/display/f-hamed/F_hamed.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_hend"; src: url('../../../resources/fonts/open/display/f-hend/F_hend.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_heshmat"; src: url('../../../resources/fonts/open/display/f-heshmat/F_heshmat.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_hoori"; src: url('../../../resources/fonts/open/display/f-hoori/F_hoori.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_hoori Cut"; src: url('../../../resources/fonts/open/display/f-hoori-cut/F_hoori Cut.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_hoori Pich"; src: url('../../../resources/fonts/open/display/f-hoori-pich/F_hoori Pich.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_khaled"; src: url('../../../resources/fonts/open/display/f-khaled/F_khaled.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_khalij"; src: url('../../../resources/fonts/open/display/f-khalij/F_khalij.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_kohneh2 Outline"; src: url('../../../resources/fonts/open/display/f-kohneh2-outline/F_kohneh2 Outline.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_kuba"; src: url('../../../resources/fonts/open/display/f-kuba/F_kuba.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_larzeh"; src: url('../../../resources/fonts/open/display/f-larzeh/F_larzeh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_larzeh xBold"; src: url('../../../resources/fonts/open/display/f-larzeh-xbold/F_larzeh xBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_mahboob"; src: url('../../../resources/fonts/open/display/f-mahboob/F_mahboob.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_majd"; src: url('../../../resources/fonts/open/display/f-majd/F_majd.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_majik"; src: url('../../../resources/fonts/open/display/f-majik/F_majik.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_mehrab"; src: url('../../../resources/fonts/open/display/f-mehrab/F_mehrab.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_mehran"; src: url('../../../resources/fonts/open/display/f-mehran/F_mehran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_metal Shade"; src: url('../../../resources/fonts/open/display/f-metal-shade/F_metal Shade.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_mokhtar"; src: url('../../../resources/fonts/open/display/f-mokhtar/F_mokhtar.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_mordad"; src: url('../../../resources/fonts/open/display/f-mordad/F_mordad.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_motadel"; src: url('../../../resources/fonts/open/display/f-motadel/F_motadel.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_noor"; src: url('../../../resources/fonts/open/display/f-noor/F_noor.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_ohod"; src: url('../../../resources/fonts/open/display/f-ohod/F_ohod.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_olgoo"; src: url('../../../resources/fonts/open/display/f-olgoo/F_olgoo.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_raees"; src: url('../../../resources/fonts/open/display/f-raees/F_raees.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_rahman"; src: url('../../../resources/fonts/open/display/f-rahman/F_rahman.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_sadeh Bold"; src: url('../../../resources/fonts/open/display/f-sadeh-bold/F_sadeh Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_sahar"; src: url('../../../resources/fonts/open/display/f-sahar/F_sahar.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_salem"; src: url('../../../resources/fonts/open/display/f-salem/F_salem.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_salim"; src: url('../../../resources/fonts/open/display/f-salim/F_salim.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_sari"; src: url('../../../resources/fonts/open/display/f-sari/F_sari.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_sedigheh"; src: url('../../../resources/fonts/open/display/f-sedigheh/F_sedigheh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_shadi"; src: url('../../../resources/fonts/open/display/f-shadi/F_shadi.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_shemshak"; src: url('../../../resources/fonts/open/display/f-shemshak/F_shemshak.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_susan"; src: url('../../../resources/fonts/open/display/f-susan/F_susan.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_tablighat"; src: url('../../../resources/fonts/open/display/f-tablighat/F_tablighat.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_tanab"; src: url('../../../resources/fonts/open/display/f-tanab/F_tanab.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_teknik"; src: url('../../../resources/fonts/open/display/f-teknik/F_teknik.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_terablos"; src: url('../../../resources/fonts/open/display/f-terablos/F_terablos.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_thulth3"; src: url('../../../resources/fonts/open/display/f-thulth3/F_thulth3.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_top"; src: url('../../../resources/fonts/open/display/f-top/F_top.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_top xBold"; src: url('../../../resources/fonts/open/display/f-top-xbold/F_top xBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_vafa"; src: url('../../../resources/fonts/open/display/f-vafa/F_vafa.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_zomorod"; src: url('../../../resources/fonts/open/display/f-zomorod/F_zomorod.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_zomorod Bold"; src: url('../../../resources/fonts/open/display/f-zomorod-bold/F_zomorod Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "F_zomorod xBold"; src: url('../../../resources/fonts/open/display/f-zomorod-xbold/F_zomorod xBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Arabic Style"; src: url('../../../resources/fonts/open/display/ipt-arabic-style/IArabics.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Arshia"; src: url('../../../resources/fonts/open/display/ipt-arshia/IArshia.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Badr"; src: url('../../../resources/fonts/open/display/ipt-badr/IBadr.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Badr"; src: url('../../../resources/fonts/open/display/ipt-badr/IBadrBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Baran"; src: url('../../../resources/fonts/open/display/ipt-baran/IBaran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Baran Outline"; src: url('../../../resources/fonts/open/display/ipt-baran-outline/IBaranO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Compset"; src: url('../../../resources/fonts/open/display/ipt-compset/ICompsBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Compset"; src: url('../../../resources/fonts/open/display/ipt-compset/ICompset.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Davat"; src: url('../../../resources/fonts/open/display/ipt-davat/IDavat.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Elham"; src: url('../../../resources/fonts/open/display/ipt-elham/IElham.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Esfehan"; src: url('../../../resources/fonts/open/display/ipt-esfehan/IEsfhnBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Fantezy"; src: url('../../../resources/fonts/open/display/ipt-fantezy/IFantezy.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Farnaz"; src: url('../../../resources/fonts/open/display/ipt-farnaz/IFarnaz.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Ferdosi"; src: url('../../../resources/fonts/open/display/ipt-ferdosi/IFerdosi.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Hamid"; src: url('../../../resources/fonts/open/display/ipt-hamid/IHamid.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Homa"; src: url('../../../resources/fonts/open/display/ipt-homa/IHoma.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Jadid"; src: url('../../../resources/fonts/open/display/ipt-jadid/IJadidBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Kaj"; src: url('../../../resources/fonts/open/display/ipt-kaj/IKaj.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Kamran"; src: url('../../../resources/fonts/open/display/ipt-kamran/IKamran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Kamran"; src: url('../../../resources/fonts/open/display/ipt-kamran/IKamrnBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Kamran Outline"; src: url('../../../resources/fonts/open/display/ipt-kamran-outline/IKamranO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Karim"; src: url('../../../resources/fonts/open/display/ipt-karim/IKarim.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Karim"; src: url('../../../resources/fonts/open/display/ipt-karim/IKarimBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Kidnap"; src: url('../../../resources/fonts/open/display/ipt-kidnap/IKidnap.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Koodak"; src: url('../../../resources/fonts/open/display/ipt-koodak/IKoodkBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Koodak Outline"; src: url('../../../resources/fonts/open/display/ipt-koodak-outline/IKoodakO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Lotus"; src: url('../../../resources/fonts/open/display/ipt-lotus/ILotus.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Lotus"; src: url('../../../resources/fonts/open/display/ipt-lotus/ILotusBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Mah"; src: url('../../../resources/fonts/open/display/ipt-mah/IMah.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Majid Shadow"; src: url('../../../resources/fonts/open/display/ipt-majid-shadow/IMajidS.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Mehr"; src: url('../../../resources/fonts/open/display/ipt-mehr/IMehrBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Mitra"; src: url('../../../resources/fonts/open/display/ipt-mitra/IMitra.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Mitra"; src: url('../../../resources/fonts/open/display/ipt-mitra/IMitraBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Nasim"; src: url('../../../resources/fonts/open/display/ipt-nasim/INasimBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Nazanin"; src: url('../../../resources/fonts/open/display/ipt-nazanin/INazanin.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Nazanin"; src: url('../../../resources/fonts/open/display/ipt-nazanin/INaznnBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Nazanin Outline"; src: url('../../../resources/fonts/open/display/ipt-nazanin-outline/INazannO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Niki Border"; src: url('../../../resources/fonts/open/display/ipt-niki-border/INikiB.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Niki Outline"; src: url('../../../resources/fonts/open/display/ipt-niki-outline/INikiO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Niki Shadow"; src: url('../../../resources/fonts/open/display/ipt-niki-shadow/INikiS.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Rose"; src: url('../../../resources/fonts/open/display/ipt-rose/IRose.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Roya"; src: url('../../../resources/fonts/open/display/ipt-roya/IRoya.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Roya"; src: url('../../../resources/fonts/open/display/ipt-roya/IRoyaBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Sara"; src: url('../../../resources/fonts/open/display/ipt-sara/ISara.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Setareh"; src: url('../../../resources/fonts/open/display/ipt-setareh/IStarBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Shiraz"; src: url('../../../resources/fonts/open/display/ipt-shiraz/IShiraz.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Sina"; src: url('../../../resources/fonts/open/display/ipt-sina/ISinaBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Tabassom"; src: url('../../../resources/fonts/open/display/ipt-tabassom/ITabssom.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Tawfig Outline"; src: url('../../../resources/fonts/open/display/ipt-tawfig-outline/ITawfigO.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Titr"; src: url('../../../resources/fonts/open/display/ipt-titr/ITitrBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Traffic"; src: url('../../../resources/fonts/open/display/ipt-traffic/ITrafcBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Traffic"; src: url('../../../resources/fonts/open/display/ipt-traffic/ITraffic.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Yagut"; src: url('../../../resources/fonts/open/display/ipt-yagut/IYagut.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Yagut"; src: url('../../../resources/fonts/open/display/ipt-yagut/IYagutBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Yekan"; src: url('../../../resources/fonts/open/display/ipt-yekan/IYekan.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Zar"; src: url('../../../resources/fonts/open/display/ipt-zar/IZar.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IPT Zar"; src: url('../../../resources/fonts/open/display/ipt-zar/IZarBd.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Beirut"; src: url('../../../resources/fonts/open/display/mj-beirut/Mj_Beirut.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Beirut Hd"; src: url('../../../resources/fonts/open/display/mj-beirut-hd/Mj_Beirut Hd.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Beirut Heading"; src: url('../../../resources/fonts/open/display/mj-beirut-heading/Mj_Beirut Heading.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Beirut Light"; src: url('../../../resources/fonts/open/display/mj-beirut-light/Mj_Beirut Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Beirut Lt X3"; src: url('../../../resources/fonts/open/display/mj-beirut-lt-x3/Mj_Beirut Lt X3.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Beirut Md"; src: url('../../../resources/fonts/open/display/mj-beirut-md/Mj_Beirut Md.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Bita"; src: url('../../../resources/fonts/open/display/mj-bita/Mj_Bita.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Bita Bold"; src: url('../../../resources/fonts/open/display/mj-bita-bold/Mj_Bita Bold.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Bomba"; src: url('../../../resources/fonts/open/display/mj-bomba/Mj_Bomba.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Casablanca"; src: url('../../../resources/fonts/open/display/mj-casablanca/Mj_Casablanca.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Casablanca Heavy"; src: url('../../../resources/fonts/open/display/mj-casablanca-heavy/Mj_Casablanca Heavy.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Casablanca Light"; src: url('../../../resources/fonts/open/display/mj-casablanca-light/Mj_Casablanca Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Cordoba"; src: url('../../../resources/fonts/open/display/mj-cordoba/Mj_Cordoba.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Cordoba Outline"; src: url('../../../resources/fonts/open/display/mj-cordoba-outline/Mj_Cordoba Outline.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Dalal"; src: url('../../../resources/fonts/open/display/mj-dalal/Mj_Dalal.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Dalal St"; src: url('../../../resources/fonts/open/display/mj-dalal-st/Mj_Dalal St.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Dalal Text"; src: url('../../../resources/fonts/open/display/mj-dalal-text/Mj_Dalal Text.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Digital Arabia"; src: url('../../../resources/fonts/open/display/mj-digital-arabia/Mj_Digital Arabia.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Digital Arabia LT"; src: url('../../../resources/fonts/open/display/mj-digital-arabia-lt/Mj_Digital Arabia LT.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Digital Arabia XL"; src: url('../../../resources/fonts/open/display/mj-digital-arabia-xl/Mj_Digital Arabia XL.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Egypt"; src: url('../../../resources/fonts/open/display/mj-egypt/Mj_Egypt.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Freehand"; src: url('../../../resources/fonts/open/handwritten/mj-freehand/Mj_Freehand.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Ghalam-1"; src: url('../../../resources/fonts/open/display/mj-ghalam-1/Mj_Ghalam-1.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Ghalam-2"; src: url('../../../resources/fonts/open/display/mj-ghalam-2/Mj_Ghalam-2.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Granada"; src: url('../../../resources/fonts/open/display/mj-granada/Mj_Granada.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Granada Outline"; src: url('../../../resources/fonts/open/display/mj-granada-outline/Mj_Granada Outline.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Granada Shade"; src: url('../../../resources/fonts/open/display/mj-granada-shade/Mj_Granada Shade.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Jamshid"; src: url('../../../resources/fonts/open/display/mj-jamshid/Mj_Jamshid.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Jordan"; src: url('../../../resources/fonts/open/display/mj-jordan/Mj_Jordan.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Lebanon"; src: url('../../../resources/fonts/open/display/mj-lebanon/Mj_Lebanon.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Liner Print-out"; src: url('../../../resources/fonts/open/display/mj-liner-print-out/Mj_Liner Print-out.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Liner Print-out Light"; src: url('../../../resources/fonts/open/display/mj-liner-print-out-light/Mj_Liner Print-out Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Liner Screen"; src: url('../../../resources/fonts/open/display/mj-liner-screen/Mj_Liner Screen.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Liner Screen Bd"; src: url('../../../resources/fonts/open/display/mj-liner-screen-bd/Mj_Liner Screen Bd.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Liner XL"; src: url('../../../resources/fonts/open/display/mj-liner-xl/Mj_Liner XL.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Liner XXL"; src: url('../../../resources/fonts/open/display/mj-liner-xxl/Mj_Liner XXL.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Mandana"; src: url('../../../resources/fonts/open/display/mj-mandana/Mj_Mandana.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Matin"; src: url('../../../resources/fonts/open/display/mj-matin/Mj_Matin.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Moshfegh"; src: url('../../../resources/fonts/open/display/mj-moshfegh/Mj_Moshfegh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Moshfegh Bold"; src: url('../../../resources/fonts/open/display/mj-moshfegh-bold/Mj_Moshfegh Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Newspaper"; src: url('../../../resources/fonts/open/display/mj-newspaper/Mj_Newspaper.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Parand"; src: url('../../../resources/fonts/open/display/mj-parand/Mj_Parand.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Promoter"; src: url('../../../resources/fonts/open/display/mj-promoter/Mj_Promoter.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Promoter Lt"; src: url('../../../resources/fonts/open/display/mj-promoter-lt/Mj_Promoter Lt.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Promoter Md"; src: url('../../../resources/fonts/open/display/mj-promoter-md/Mj_Promoter Md.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Qatar"; src: url('../../../resources/fonts/open/display/mj-qatar/Mj_Qatar.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Saadi"; src: url('../../../resources/fonts/open/display/mj-saadi/Mj_Saadi.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Saadi Bold"; src: url('../../../resources/fonts/open/display/mj-saadi-bold/Mj_Saadi Bold.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Saadi Ultra"; src: url('../../../resources/fonts/open/display/mj-saadi-ultra/Mj_Saadi Ultra.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Sahafa"; src: url('../../../resources/fonts/open/display/mj-sahafa/Mj_Sahafa.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Samra"; src: url('../../../resources/fonts/open/display/mj-samra/Mj_Samra.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Samra Lt"; src: url('../../../resources/fonts/open/display/mj-samra-lt/Mj_Samra Lt.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Sayeh-1"; src: url('../../../resources/fonts/open/display/mj-sayeh-1/Mj_Sayeh-1.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Sayeh-2"; src: url('../../../resources/fonts/open/display/mj-sayeh-2/Mj_Sayeh-2.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Sayeh-3"; src: url('../../../resources/fonts/open/display/mj-sayeh-3/Mj_Sayeh-3.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Sudan"; src: url('../../../resources/fonts/open/display/mj-sudan/Mj_Sudan.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Sudan Bold"; src: url('../../../resources/fonts/open/display/mj-sudan-bold/Mj_Sudan Bd.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Takhteh"; src: url('../../../resources/fonts/open/display/mj-takhteh/Mj_Takhteh.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Tehran"; src: url('../../../resources/fonts/open/display/mj-tehran/Mj_Tehran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Tunisia"; src: url('../../../resources/fonts/open/display/mj-tunisia/Mj_Tunisia.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Tunisia Bold"; src: url('../../../resources/fonts/open/display/mj-tunisia-bold/Mj_Tunisia Bd.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Tunisia Lt"; src: url('../../../resources/fonts/open/display/mj-tunisia-lt/Mj_Tunisia Lt.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Typographer"; src: url('../../../resources/fonts/open/display/mj-typographer/Mj_Typographer.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Typographer Bold"; src: url('../../../resources/fonts/open/display/mj-typographer-bold/Mj_Typographer Bd.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Typographer Book"; src: url('../../../resources/fonts/open/display/mj-typographer-book/Mj_Typographer Book.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Typographer Heavy"; src: url('../../../resources/fonts/open/display/mj-typographer-heavy/Mj_Typographer Heavy.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Vanilla"; src: url('../../../resources/fonts/open/display/mj-vanilla/Mj_Vanilla.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Vanilla Ultra Light"; src: url('../../../resources/fonts/open/display/mj-vanilla-ultra-light/Mj_Vanilla Ultra Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mj_Zohal"; src: url('../../../resources/fonts/open/display/mj-zohal/Mj_Zohal.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N01Lotus"; src: url('../../../resources/fonts/open/display/n01lotus/N01L.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N01Lotus"; src: url('../../../resources/fonts/open/display/n01lotus/N01LB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N02Jeyran"; src: url('../../../resources/fonts/open/display/n02jeyran/N02J.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N02Jeyran"; src: url('../../../resources/fonts/open/display/n02jeyran/N02JB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N03Compuset"; src: url('../../../resources/fonts/open/display/n03compuset/N03C.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N03Compuset"; src: url('../../../resources/fonts/open/display/n03compuset/N03CB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N04Nazanin"; src: url('../../../resources/fonts/open/display/n04nazanin/N04N.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N04Nazanin"; src: url('../../../resources/fonts/open/display/n04nazanin/N04NB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N05Badr"; src: url('../../../resources/fonts/open/display/n05badr/N05B.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N05Badr"; src: url('../../../resources/fonts/open/display/n05badr/N05bb.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N06Yaqout"; src: url('../../../resources/fonts/open/display/n06yaqout/N06Y.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N06Yaqout"; src: url('../../../resources/fonts/open/display/n06yaqout/N06YB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N07Maryam"; src: url('../../../resources/fonts/open/display/n07maryam/N07M.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N07Maryam"; src: url('../../../resources/fonts/open/display/n07maryam/N07MB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N08Trafic"; src: url('../../../resources/fonts/open/display/n08trafic/N08T.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N08Trafic"; src: url('../../../resources/fonts/open/display/n08trafic/N08TB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N09Yekan"; src: url('../../../resources/fonts/open/display/n09yekan/N09Y.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N09Yekan"; src: url('../../../resources/fonts/open/display/n09yekan/N09YB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N10Mitra"; src: url('../../../resources/fonts/open/display/n10mitra/N10M.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N10Mitra"; src: url('../../../resources/fonts/open/display/n10mitra/N10mb.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N11Homa"; src: url('../../../resources/fonts/open/display/n11homa/N11H.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N11Homa"; src: url('../../../resources/fonts/open/display/n11homa/N11HB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N30Zarbold"; src: url('../../../resources/fonts/open/display/n30zarbold/N30Z.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N31Titr"; src: url('../../../resources/fonts/open/display/n31titr/N31T.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N32Tabliq"; src: url('../../../resources/fonts/open/display/n32tabliq/N32T.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N33Amir"; src: url('../../../resources/fonts/open/display/n33amir/N33A.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N34Elina"; src: url('../../../resources/fonts/open/display/n34elina/N34E.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N35Jadid"; src: url('../../../resources/fonts/open/display/n35jadid/N35J.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N35JadidTarh1"; src: url('../../../resources/fonts/open/display/n35jadidtarh1/N35JT1.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N36Qazi"; src: url('../../../resources/fonts/open/display/n36qazi/N36Q.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N37Nasim"; src: url('../../../resources/fonts/open/display/n37nasim/N37N.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N38Behshahr"; src: url('../../../resources/fonts/open/display/n38behshahr/N38B.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N39Andolos"; src: url('../../../resources/fonts/open/display/n39andolos/N39A.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N40Sara"; src: url('../../../resources/fonts/open/display/n40sara/N40s.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N41Arshia"; src: url('../../../resources/fonts/open/display/n41arshia/N41A.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N90Times"; src: url('../../../resources/fonts/open/display/n90times/N90T.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N90Times"; src: url('../../../resources/fonts/open/display/n90times/N90TB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N90TimesIta"; src: url('../../../resources/fonts/open/display/n90timesita/N90TI.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N90TimesIta"; src: url('../../../resources/fonts/open/display/n90timesita/N90TIB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "N92Arial"; src: url('../../../resources/fonts/open/display/n92arial/N92A.TTF') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "N92Arial"; src: url('../../../resources/fonts/open/display/n92arial/N92AB.TTF') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAban"; src: url('../../../resources/fonts/open/display/npiaban/NPIAban.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAbgine"; src: url('../../../resources/fonts/open/display/npiabgine/NPIAbgine.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAbgine Shadow"; src: url('../../../resources/fonts/open/display/npiabgine-shadow/NPIAbgine Shadow.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAfraz"; src: url('../../../resources/fonts/open/display/npiafraz/NPIAfraz.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAkram"; src: url('../../../resources/fonts/open/display/npiakram/NPIAkram.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAlmass"; src: url('../../../resources/fonts/open/display/npialmass/NPIAlmass.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAmir"; src: url('../../../resources/fonts/open/display/npiamir/NPIAmir.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAndolos"; src: url('../../../resources/fonts/open/display/npiandolos/NPIAndolos.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAram"; src: url('../../../resources/fonts/open/display/npiaram/NPIAram.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAram"; src: url('../../../resources/fonts/open/display/npiaram/NPIAramBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAramBook"; src: url('../../../resources/fonts/open/display/npiarambook/NPIAram Book.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIArash"; src: url('../../../resources/fonts/open/display/npiarash/NPIArash.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIArya"; src: url('../../../resources/fonts/open/display/npiarya/NPIArya.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIAzin"; src: url('../../../resources/fonts/open/display/npiazin/NPIAzin.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBadr"; src: url('../../../resources/fonts/open/display/npibadr/NPIBadr.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBadr"; src: url('../../../resources/fonts/open/display/npibadr/NPIBadrBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBaran"; src: url('../../../resources/fonts/open/display/npibaran/NPIBaran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBardia"; src: url('../../../resources/fonts/open/display/npibardia/NPIBardia.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBardia"; src: url('../../../resources/fonts/open/display/npibardia/NPIBardiaBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBidad"; src: url('../../../resources/fonts/open/display/npibidad/NPIBidad.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBita"; src: url('../../../resources/fonts/open/display/npibita/NPIBita.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBita"; src: url('../../../resources/fonts/open/display/npibita/NPIBitaBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBomba"; src: url('../../../resources/fonts/open/display/npibomba/NPIBomba.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIBorna"; src: url('../../../resources/fonts/open/display/npiborna/NPIBorna.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIClassAval"; src: url('../../../resources/fonts/open/display/npiclassaval/NPIClassAval.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPICompset"; src: url('../../../resources/fonts/open/display/npicompset/NPICompset.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPICompset"; src: url('../../../resources/fonts/open/display/npicompset/NPICompsetBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIDabir"; src: url('../../../resources/fonts/open/display/npidabir/NPIDabir.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIDivani"; src: url('../../../resources/fonts/open/display/npidivani/NPIDivani.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIDivani Outline"; src: url('../../../resources/fonts/open/display/npidivani-outline/NPIDivani Outline.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIElham"; src: url('../../../resources/fonts/open/display/npielham/NPIElham.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIEsfahan"; src: url('../../../resources/fonts/open/display/npiesfahan/NPIEsfahan.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIFarid"; src: url('../../../resources/fonts/open/display/npifarid/NPIFarid.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIFarid Drops"; src: url('../../../resources/fonts/open/display/npifarid-drops/NPIFarid Drops.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIFarnaz"; src: url('../../../resources/fonts/open/display/npifarnaz/NPIFarnaz.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIGhalam-1"; src: url('../../../resources/fonts/open/display/npighalam-1/NPIGhalam-1.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIGhalam-2"; src: url('../../../resources/fonts/open/display/npighalam-2/NPIGhalam-2.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIGol"; src: url('../../../resources/fonts/open/display/npigol/NPIGol.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIGrand Koufi"; src: url('../../../resources/fonts/open/display/npigrand-koufi/NPIGrand Koufi.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIHadi"; src: url('../../../resources/fonts/open/display/npihadi/NPIHadi.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIHesab"; src: url('../../../resources/fonts/open/display/npihesab/NPIHesab.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIHila"; src: url('../../../resources/fonts/open/display/npihila/NPIHila.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIHoma"; src: url('../../../resources/fonts/open/display/npihoma/NPIHoma.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIHosseini"; src: url('../../../resources/fonts/open/display/npihosseini/NPIHosseini.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIIran"; src: url('../../../resources/fonts/open/display/npiiran/NPIIran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIJalal"; src: url('../../../resources/fonts/open/display/npijalal/NPIJalal.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIJamshid"; src: url('../../../resources/fonts/open/display/npijamshid/NPIJamshid.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIKamran"; src: url('../../../resources/fonts/open/display/npikamran/NPIKamran.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIKamran"; src: url('../../../resources/fonts/open/display/npikamran/NPIKamranBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIKhabar"; src: url('../../../resources/fonts/open/display/npikhabar/NPIKhabar.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIKhoramshahr"; src: url('../../../resources/fonts/open/display/npikhoramshahr/NPIKhoramshahr.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIKhoramshahr"; src: url('../../../resources/fonts/open/display/npikhoramshahr/NPIKhoramshahrBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIKoodakBold"; src: url('../../../resources/fonts/open/display/npikoodakbold/NPIKoodakBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIKufi Outline"; src: url('../../../resources/fonts/open/display/npikufi-outline/NPIKufi Outline.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIKufian"; src: url('../../../resources/fonts/open/display/npikufian/NPIKufian.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPILaleh"; src: url('../../../resources/fonts/open/display/npilaleh/NPILaleh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPILotus"; src: url('../../../resources/fonts/open/display/npilotus/NPILotus.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPILotus"; src: url('../../../resources/fonts/open/display/npilotus/NPILotusBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPILotusBook"; src: url('../../../resources/fonts/open/display/npilotusbook/NPILotusBook.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPILotusBook"; src: url('../../../resources/fonts/open/display/npilotusbook/NPILotusBookBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMajaleh"; src: url('../../../resources/fonts/open/display/npimajaleh/NPIMajaleh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMajidShadow"; src: url('../../../resources/fonts/open/display/npimajidshadow/NPIMajidShadow.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMalek"; src: url('../../../resources/fonts/open/display/npimalek/NPIMalek.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMandana"; src: url('../../../resources/fonts/open/display/npimandana/NPIMandana.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMaryam"; src: url('../../../resources/fonts/open/display/npimaryam/NPIMaryam.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMashghJadid"; src: url('../../../resources/fonts/open/display/npimashghjadid/NPIMashghJadid.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMashhad"; src: url('../../../resources/fonts/open/display/npimashhad/NPIMashhad.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMashhad"; src: url('../../../resources/fonts/open/display/npimashhad/NPIMashhadBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMatin"; src: url('../../../resources/fonts/open/display/npimatin/NPIMatin.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMehr"; src: url('../../../resources/fonts/open/display/npimehr/NPIMehr.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMina"; src: url('../../../resources/fonts/open/display/npimina/NPIMina.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMitra"; src: url('../../../resources/fonts/open/display/npimitra/NPIMitra.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMitra"; src: url('../../../resources/fonts/open/display/npimitra/NPIMitraBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMitraTitr"; src: url('../../../resources/fonts/open/display/npimitratitr/NPIMitraTitr.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMona"; src: url('../../../resources/fonts/open/display/npimona/NPIMona.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMonir"; src: url('../../../resources/fonts/open/display/npimonir/NPIMonir.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMorvarid"; src: url('../../../resources/fonts/open/display/npimorvarid/NPIMorvarid.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPIMovazi"; src: url('../../../resources/fonts/open/display/npimovazi/NPIMovazi.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINakeesa"; src: url('../../../resources/fonts/open/display/npinakeesa/NPINakeesa.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINakeesa"; src: url('../../../resources/fonts/open/display/npinakeesa/NPINakeesaBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINami"; src: url('../../../resources/fonts/open/display/npinami/NPINami.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINarges"; src: url('../../../resources/fonts/open/display/npinarges/NPINarges.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINasim"; src: url('../../../resources/fonts/open/display/npinasim/NPINasim.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINasim Shadow"; src: url('../../../resources/fonts/open/display/npinasim-shadow/NPINasim Shadow.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINaskh"; src: url('../../../resources/fonts/open/display/npinaskh/NPINaskh.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINazanin"; src: url('../../../resources/fonts/open/display/npinazanin/NPINazanin.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINazanin"; src: url('../../../resources/fonts/open/display/npinazanin/NPINazaninBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINazaninBook"; src: url('../../../resources/fonts/open/display/npinazaninbook/NPINazaninBook.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINazaninBook"; src: url('../../../resources/fonts/open/display/npinazaninbook/NPINazaninBookBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINazaninTitr"; src: url('../../../resources/fonts/open/display/npinazanintitr/NPINazaninTitr.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINemone"; src: url('../../../resources/fonts/open/display/npinemone/NPINemone.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINemone"; src: url('../../../resources/fonts/open/display/npinemone/NPINemoneBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NPINoskhe"; src: url('../../../resources/fonts/open/display/npinoskhe/NPINoskhe.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }

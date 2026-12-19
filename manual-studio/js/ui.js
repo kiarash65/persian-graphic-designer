@@ -1,5 +1,5 @@
-// ui.js — menus, dialogs, start screen, context menu, zoom, rulers, guides.
-// Every menu item maps to a real operation (no mock buttons).
+// ui.js — منوها، دیالوگ‌ها، صفحه شروع، منوی زمینه، بزرگ‌نمایی، خط‌کش، راهنما.
+// هر آیتم منو به یک عمل واقعی وصل است (دکمه قلابی وجود ندارد).
 import { Fonts } from './fonts.js';
 import { Assets } from './assets.js';
 import { PATTERN_TYPES } from './generators.js';
@@ -8,85 +8,85 @@ const $ = id => document.getElementById(id);
 const App = () => window.App;
 
 const MENUS = {
-  File: [
-    ['New document…', 'Ctrl+N? use Document panel', () => $('dlg-doc').showModal()],
-    ['Open project…', 'Ctrl+O', () => $('file-project').click()],
-    ['Save project', 'Ctrl+S', () => App().saveProject(false)],
-    ['Save project as…', '', () => App().saveProject(true)],
-    ['Open image…', 'I', () => $('file-image').click()],
+  'پرونده': [
+    ['سند جدید…', 'از پنل سند یا صفحه شروع', () => $('dlg-doc').showModal()],
+    ['باز کردن پروژه…', 'Ctrl+O', () => $('file-project').click()],
+    ['ذخیره پروژه', 'Ctrl+S', () => App().saveProject(false)],
+    ['ذخیره به نام…', '', () => App().saveProject(true)],
+    ['باز کردن تصویر…', 'I', () => $('file-image').click()],
     ['sep'],
-    ['Export…', '', () => $('dlg-export').showModal()],
+    ['خروجی…', '', () => $('dlg-export').showModal()],
     ['sep'],
-    ['About', '', () => $('dlg-about').showModal()],
+    ['درباره', '', () => $('dlg-about').showModal()],
   ],
-  Edit: [
-    ['Undo', 'Ctrl+Z', () => App().restore(App().state.histIdx - 1)],
-    ['Redo', 'Ctrl+Shift+Z', () => App().restore(App().state.histIdx + 1)],
+  'ویرایش': [
+    ['واگرد', 'Ctrl+Z', () => App().restore(App().state.histIdx - 1)],
+    ['ازنو', 'Ctrl+Shift+Z', () => App().restore(App().state.histIdx + 1)],
     ['sep'],
-    ['Duplicate', 'Ctrl+D', () => App().duplicate()],
-    ['Delete', 'Del', () => App().deleteSel()],
+    ['تکثیر', 'Ctrl+D', () => App().duplicate()],
+    ['حذف', 'Del', () => App().deleteSel()],
     ['sep'],
-    ['Lock / unlock', '', () => App().toggleLock()],
-    ['Hide / show', '', () => App().toggleHide()],
+    ['قفل/آزاد', '', () => App().toggleLock()],
+    ['پنهان/نمایان', '', () => App().toggleHide()],
   ],
-  View: [
-    ['Zoom in', '+', () => App().setZoom(App().state.zoom * 1.2)],
-    ['Zoom out', '−', () => App().setZoom(App().state.zoom * 0.83)],
-    ['Fit to screen', '', () => App().zoomFit()],
-    ['Actual size', '1:1', () => App().setZoom(1)],
+  'نما': [
+    ['بزرگ‌نمایی', '+', () => App().setZoom(App().state.zoom * 1.2)],
+    ['کوچک‌نمایی', '−', () => App().setZoom(App().state.zoom * 0.83)],
+    ['جای‌گیری در صفحه', '', () => App().zoomFit()],
+    ['اندازه واقعی', '1:1', () => App().setZoom(1)],
     ['sep'],
-    ['Toggle guides', '', () => { const c = $('chk-guides'); c.checked = !c.checked; c.dispatchEvent(new Event('change')); }],
-    ['Toggle bleed', '', () => { const c = $('chk-bleed'); c.checked = !c.checked; c.dispatchEvent(new Event('change')); }],
-    ['Toggle snap', '', () => { const c = $('chk-snap'); c.checked = !c.checked; }],
+    ['راهنماها', '', () => { const c = $('chk-guides'); c.checked = !c.checked; c.dispatchEvent(new Event('change')); }],
+    ['حاشیه خون', '', () => { const c = $('chk-bleed'); c.checked = !c.checked; c.dispatchEvent(new Event('change')); }],
+    ['نشانه‌گیری', '', () => { const c = $('chk-snap'); c.checked = !c.checked; }],
   ],
-  Object: [
-    ['Group', 'Ctrl+G', () => App().group()],
-    ['Ungroup', 'Ctrl+Shift+G', () => App().ungroup()],
+  'شیء': [
+    ['گروه', 'Ctrl+G', () => App().group()],
+    ['بازکردن گروه', 'Ctrl+Shift+G', () => App().ungroup()],
     ['sep'],
-    ['Flip horizontal', '', () => App().flip('h')],
-    ['Flip vertical', '', () => App().flip('v')],
+    ['قرینه افقی', '', () => App().flip('h')],
+    ['قرینه عمودی', '', () => App().flip('v')],
     ['sep'],
-    ['Align left', '', () => App().alignTo('left')],
-    ['Center horizontally', '', () => App().alignTo('center-h')],
-    ['Align right', '', () => App().alignTo('right')],
-    ['Align top', '', () => App().alignTo('top')],
-    ['Center vertically', '', () => App().alignTo('center-v')],
-    ['Align bottom', '', () => App().alignTo('bottom')],
+    ['تراز از چپ', '', () => App().alignTo('left')],
+    ['وسط‌چین افقی', '', () => App().alignTo('center-h')],
+    ['تراز از راست', '', () => App().alignTo('right')],
+    ['تراز از بالا', '', () => App().alignTo('top')],
+    ['وسط‌چین عمودی', '', () => App().alignTo('center-v')],
+    ['تراز از پایین', '', () => App().alignTo('bottom')],
     ['sep'],
-    ['Distribute horizontally', '', () => App().distribute('h')],
-    ['Distribute vertically', '', () => App().distribute('v')],
+    ['توزیع افقی', '', () => App().distribute('h')],
+    ['توزیع عمودی', '', () => App().distribute('v')],
   ],
-  Layer: [
-    ['Bring forward', '', () => App().order('up')],
-    ['Send backward', '', () => App().order('down')],
-    ['Bring to front', '', () => App().order('top')],
-    ['Send to back', '', () => App().order('bottom')],
+  'لایه': [
+    ['یک رو به جلو', '', () => App().order('up')],
+    ['یک رو به عقب', '', () => App().order('down')],
+    ['رو به اول', '', () => App().order('top')],
+    ['رو به آخر', '', () => App().order('bottom')],
   ],
-  Type: [
-    ['Add text box', 'T', () => App().addText()],
-    ['Add Persian text box', '', () => { const t = App().addText('متن فارسی'); t.set('direction', 'rtl', { skipHistory: true }); App().canvas.requestRenderAll(); }],
+  'متن': [
+    ['جعبه متن', 'T', () => App().addText()],
+    ['جعبه متن لاتین', '', () => { const t = App().addText('Your text', { direction: 'ltr' }); App().canvas.requestRenderAll(); }],
     ['sep'],
-    ['Font manager…', '', () => $('dlg-fonts').showModal()],
-    ['Outline text (Latin only, destructive)', '', () => window.ImageFX.outlineText()],
+    ['مدیر فونت…', '', () => $('dlg-fonts').showModal()],
+    ['خط‌دار کردن متن (فقط لاتین، مخرب)', '', () => window.ImageFX.outlineText()],
   ],
-  Arrange: [
-    ['Bring forward', '', () => App().order('up')],
-    ['Send backward', '', () => App().order('down')],
+  'چینش': [
+    ['یک رو به جلو', '', () => App().order('up')],
+    ['یک رو به عقب', '', () => App().order('down')],
   ],
-  Effects: [
-    ['Gradient fill…', '', () => $('dlg-gradient').showModal()],
+  'جلوه‌ها': [
+    ['رنگ طیفی…', '', () => $('dlg-gradient').showModal()],
     ['sep'],
-    ['Grayscale (image)', '', () => window.ImageFX.toggle('Grayscale')],
-    ['Sepia (image)', '', () => window.ImageFX.toggle('Sepia')],
-    ['Invert (image)', '', () => window.ImageFX.toggle('Invert')],
-    ['Reset image effects', '', () => window.ImageFX.reset()],
+    ['خاکستری (تصویر)', '', () => window.ImageFX.toggle('Grayscale')],
+    ['سپیا (تصویر)', '', () => window.ImageFX.toggle('Sepia')],
+    ['وارون (تصویر)', '', () => window.ImageFX.toggle('Invert')],
+    ['بازنشانی جلوه‌های تصویر', '', () => window.ImageFX.reset()],
     ['sep'],
-    ['Raster editor (miniPaint)…', '', () => $('dlg-raster').showModal()],
-    ['Vector editor (SVG-Edit)…', '', () => $('dlg-vector').showModal()],
+    ['ویرایشگر رستری (miniPaint)…', '', () => $('dlg-raster').showModal()],
+    ['ویرایشگر برداری (SVG-Edit)…', '', () => $('dlg-vector').showModal()],
   ],
-  Help: [
-    ['Learn basic tools', '', () => $('dlg-help').showModal()],
-    ['Environment (see docs/LOCAL_TESTING.md)', '', () => { }],
+  'راهنما': [
+    ['آموزش ابزارها', '', () => $('dlg-help').showModal()],
+    ['محیط (docs/LOCAL_TESTING.md)', '', () => { }],
   ],
 };
 
@@ -111,7 +111,7 @@ function buildMenus() {
       if (it[0] === 'sep') { const s = document.createElement('div'); s.className = 'sep'; dd.appendChild(s); continue; }
       const b = document.createElement('button');
       b.innerHTML = `<span>${it[0]}</span><span class="ks">${it[1] || ''}</span>`;
-      b.onclick = () => { wrap.classList.remove('open'); try { it[2](); } catch (e) { App().toast('Not available: ' + e.message); } };
+      b.onclick = () => { wrap.classList.remove('open'); try { it[2](); } catch (e) { App().toast('در دسترس نیست: ' + e.message); } };
       dd.appendChild(b);
     }
     btn.onclick = e => { e.stopPropagation();
@@ -144,6 +144,10 @@ function wireDialogs() {
     $('start-screen').classList.add('closed');
   };
 
+  // project-name dialog (replaces blocking prompt())
+  $('name-cancel').onclick = () => { $('dlg-name').close(); saveNameResolve(null); };
+  $('name-ok').onclick = () => { const v = $('name-input').value.trim(); $('dlg-name').close(); saveNameResolve(v || null); };
+
   // export dialog
   $('btn-export').onclick = () => $('dlg-export').showModal();
   $('ex-cancel').onclick = () => $('dlg-export').close();
@@ -158,11 +162,12 @@ function wireDialogs() {
     } else if (r.data) {
       const a = document.createElement('a'); a.href = r.data; a.download = r.filename; a.click();
     }
-    App().toast(`Exported ${r.filename}`);
+    App().toast(`خروجی گرفته شد: ${r.filename}`);
     $('dlg-export').close();
   };
 
-  // pattern dialog
+  // pattern dialog — همه اعداد با coerce امن (کلاس NaN حذف می‌شود)
+  const num = (id, d) => { const v = parseFloat($(id).value); return Number.isFinite(v) ? v : d; };
   const typeSel = $('gen-type');
   if (!typeSel.options.length) {
     for (const t of PATTERN_TYPES) {
@@ -174,15 +179,15 @@ function wireDialogs() {
   ['gen-type', 'gen-seed', 'gen-density', 'gen-spacing', 'gen-complexity', 'gen-color', 'gen-accent']
     .forEach(id => $(id).addEventListener('change', rollPreview));
   $('gen-insert').onclick = () => {
-    App().insertSVG($('gen-preview').dataset.svg, 'pattern').then(() => {
+    App().insertSVG($('gen-preview').dataset.svg, 'الگو').then(() => {
       $('dlg-patterns').close();
-    }).catch(e => App().toast('Insert failed: ' + e.message));
+    }).catch(e => App().toast('درج ناموفق: ' + e.message));
   };
   function rollPreview() {
     const p = {
-      type: $('gen-type').value, seed: +$('gen-seed').value, size: 1000,
-      density: +$('gen-density').value, scale: 1, rotation: 0,
-      spacing: +$('gen-spacing').value, complexity: +$('gen-complexity').value,
+      type: typeSel.value, seed: num('gen-seed', 7) | 0, size: 1000,
+      density: num('gen-density', 0.5), scale: 1, rotation: 0,
+      spacing: num('gen-spacing', 40), complexity: num('gen-complexity', 6),
       color: $('gen-color').value, accent: $('gen-accent').value,
       stroke_width: 2, opacity: 1, fill: 'none',
     };
@@ -195,7 +200,7 @@ function wireDialogs() {
   openDialogRef = function (what) {
     if (what === 'patterns') { $('dlg-patterns').showModal(); rollPreview(); }
     if (what === 'assets') openAssets();
-    if (what === 'fonts') { $('dlg-fonts').showModal(); Fonts.renderList($('font-list'), $('font-search').value); }
+    if (what === 'fonts') openFonts();
     if (what === 'raster') openRaster();
     if (what === 'vector') openVector();
   };
@@ -224,14 +229,59 @@ function wireDialogs() {
   $('chk-bleed').addEventListener('change', drawGuides);
   wrapScroll();
 
+  // font manager v2
+  function openFonts() {
+    const list = $('font-list'), search = $('font-search'), cats = $('font-cats');
+    $('font-count').textContent = `${Fonts.families.length} خانواده — همه محلی، هیچ‌چیز ارسال نمی‌شود`;
+    const rerender = () => Fonts.renderList(list, search.value, Fonts.activeCat(cats));
+    if (!cats.children.length) Fonts.buildCats(cats, rerender);
+    if (!search._wired) {
+      search.addEventListener('input', rerender);
+      document.addEventListener('font-apply', e => {
+        const o = App().sel();
+        if (o && /text/.test(o.type)) {
+          o.set('fontFamily', e.detail);
+          App().canvas.requestRenderAll(); App().scheduleSnapshot();
+          App().toast(`فونت «${e.detail}» روی انتخاب اعمال شد`);
+        } else {
+          $('t-family').value = e.detail;
+          App().toast('اول یک متن را انتخاب کنید — فونت در پنل تایپوگرافی ثبت شد');
+        }
+      });
+      document.addEventListener('font-default', e => {
+        $('t-family').value = e.detail;
+        App().toast(`فونت متن‌های بعدی: ${e.detail}`);
+      });
+      search._wired = true;
+    }
+    $('dlg-fonts').showModal();
+    rerender();
+  }
+
   // start screen
-  $('start-new').onclick = () => { $('start-screen').classList.add('closed'); $('dlg-doc').showModal(); };
+  $('start-new').onclick = () => {
+    $('start-screen').classList.add('closed');
+    App().newDoc(1080, 1350, '#ffffff');
+  };
+  $('start-template').onclick = () => {
+    $('start-screen').classList.add('closed');
+    App().newDoc(1080, 1350, '#ffffff');
+    App().insertStarterTemplate();
+  };
   $('start-open').onclick = () => $('file-project').click();
   $('start-image').onclick = () => { $('start-screen').classList.add('closed'); $('file-image').click(); };
   $('start-formats').onclick = () => { $('start-screen').classList.add('closed'); $('dlg-doc').showModal(); };
-  $('start-sample').onclick = () => { $('start-screen').classList.add('closed'); loadSample(); };
   $('start-learn').onclick = () => $('dlg-help').showModal();
 }
+
+/* resolve برای دیالوگ نام پروژه */
+let saveNameResolve = null;
+window.askProjectName = current => new Promise(resolve => {
+  saveNameResolve = resolve;
+  $('name-input').value = current || 'poster';
+  $('dlg-name').showModal();
+  setTimeout(() => { $('name-input').select(); }, 50);
+});
 
 async function loadSample() {
   try {
@@ -240,82 +290,84 @@ async function loadSample() {
     const blob = await res.blob();
     App().openProjectFile(new File([blob], 'sample-studio-poster.pgd.json'));
   } catch (e) {
-    App().toast('Sample not available — create a new canvas instead');
+    App().toast('نمونه در دسترس نیست — بوم جدید بسازید');
   }
 }
 
 function wireBridges() {
   $('mp-send').onclick = async () => {
     const o = window.App.sel();
-    if (!o || o.type !== 'image') { window.App.toast('Select an image first'); return; }
+    if (!o || o.type !== 'image') { window.App.toast('اول یک تصویر انتخاب کنید'); return; }
     try {
       const url = o.getSrc ? o.getSrc() : o.toDataURL();
       await window.MiniPaintBridge.send($('mp-frame'), url);
-      setStat('mp-status', 'Image is in miniPaint — edit, then "Bring result back".');
-    } catch (ex) { setStat('mp-status', 'Error: ' + ex.message); }
+      setStat('mp-status', 'تصویر در miniPaint است — ویرایش کنید سپس «بازگرداندن نتیجه».');
+    } catch (ex) { setStat('mp-status', 'خطا: ' + ex.message); }
   };
   $('mp-return').onclick = async () => {
     try {
       const dataURL = await window.MiniPaintBridge.pull($('mp-frame'));
       await window.App.addImageFromURL(dataURL);
-      setStat('mp-status', 'Result returned to canvas.');
-    } catch (ex) { setStat('mp-status', 'Error: ' + ex.message); }
+      setStat('mp-status', 'نتیجه به بوم بازگشت.');
+    } catch (ex) { setStat('mp-status', 'خطا: ' + ex.message); }
   };
   $('sv-send').onclick = () => {
     const o = window.App.sel();
     try {
       const svg = o && o.toSVG ? o.toSVG() : window.App.canvas.toSVG();
       window.SvgEditBridge.setSvg($('sv-frame'), svg);
-      setStat('sv-status', 'SVG sent to SVG-Edit.');
+      setStat('sv-status', 'SVG به SVG-Edit ارسال شد.');
     } catch (ex) { setStat('sv-status', ex.message); }
   };
   $('sv-return').onclick = async () => {
     try {
       const svg = await window.SvgEditBridge.getSvg($('sv-frame'));
-      await window.App.insertSVG(svg, 'edited vector', 0.7);
+      await window.App.insertSVG(svg, 'بردار ویرایش‌شده', 0.7);
       $('dlg-vector').close();
     } catch (ex) { setStat('sv-status', ex.message); }
   };
 }
 
-/* asset library dialog */
+/* کتابخانه دارایی */
 async function openAssets() {
   $('dlg-assets').showModal();
   await Assets.load();
-  $('asset-count').textContent = `${Assets.db.length} items — licensed, bilingual tags`;
+  $('asset-count').textContent = `${Assets.db.length} مورد — دارای مجوز، برچسب دوزبانه`;
   const cats = $('asset-cats');
   cats.innerHTML = '';
-  for (const c of ['all', 'favorites', ...Assets.categories()]) {
+  const catList = [['همه', 'all'], ['علاقه‌مندی‌ها', 'favorites'],
+    ...Assets.categories().map(c => [c, c])];
+  for (const [label, val] of catList) {
     const b = document.createElement('button');
-    b.textContent = c;
+    b.textContent = label;
     b.onclick = () => {
       cats.querySelectorAll('button').forEach(x => x.classList.remove('on'));
       b.classList.add('on');
       Assets.renderGrid($('asset-grid'),
-        c === 'favorites' ? Assets.favorites() : Assets.search($('asset-search').value, c));
+        val === 'favorites' ? Assets.favorites() : Assets.search($('asset-search').value, val));
     };
     cats.appendChild(b);
   }
   Assets.renderGrid($('asset-grid'), Assets.search('', 'all'));
 }
 
-/* bridges dialogs (stable adapters, focus indicators) */
+/* پل‌ها (آداپتورهای پایدار + نشانگر فوکوس) */
 function openRaster() {
   $('dlg-raster').showModal();
-  setStat('mp-status', 'Preparing miniPaint…');
+  setStat('mp-status', 'آماده‌سازی miniPaint…');
   const t = setInterval(() => {
     if (window.MiniPaintBridge.ready($('mp-frame'))) {
-      setStat('mp-status', 'miniPaint ready (local, offline)');
+      setStat('mp-status', 'miniPaint آماده است (محلی، آفلاین)');
       clearInterval(t);
     }
   }, 500);
 }
 function openVector() {
   $('dlg-vector').showModal();
-  setStat('sv-status', 'Preparing SVG-Edit…');
+  setStat('sv-status', 'آماده‌سازی SVG-Edit…');
   const t = setInterval(() => {
     if (window.SvgEditBridge.probe($('sv-frame'))) {
-      setStat('sv-status', 'SVG-Edit ready — send / bring back works');
+      setStat('sv-status', 'SVG-Edit آماده است — ارسال/بازگشت کار می‌کند');
       clearInterval(t);
     }
   }, 600);
@@ -385,7 +437,7 @@ function wireContextbar() {
   App().canvas.on('selection:created', () => App().pushContext());
 }
 
-/* right-click context menu */
+/* منوی زمینه با کلیک راست */
 function wireContextmenu() {
   let menu = null;
   $('canvas-wrap').addEventListener('contextmenu', e => {
@@ -395,14 +447,14 @@ function wireContextmenu() {
     menu.className = 'dropdown';
     menu.style.cssText = `position:fixed;left:${e.clientX}px;top:${e.clientY}px;display:block;z-index:300`;
     const items = [
-      ['Duplicate', () => App().duplicate()],
-      ['Delete', () => App().deleteSel()],
+      ['تکثیر', () => App().duplicate()],
+      ['حذف', () => App().deleteSel()],
       ['sep'],
-      ['Bring forward', () => App().order('up')],
-      ['Send backward', () => App().order('down')],
+      ['یک رو به جلو', () => App().order('up')],
+      ['یک رو به عقب', () => App().order('down')],
       ['sep'],
-      ['Group', () => App().group()],
-      ['Ungroup', () => App().ungroup()],
+      ['گروه', () => App().group()],
+      ['بازکردن گروه', () => App().ungroup()],
     ];
     for (const [label, fn] of items) {
       if (label === 'sep') { const s = document.createElement('div'); s.className = 'sep'; menu.appendChild(s); continue; }
@@ -416,7 +468,7 @@ function wireContextmenu() {
   });
 }
 
-/* guides + rulers (scroll-aware) */
+/* راهنماها + خط‌کش (scroll-aware) */
 export function drawGuides() {
   const ov = $('guides-overlay');
   ov.hidden = !$('chk-guides').checked;

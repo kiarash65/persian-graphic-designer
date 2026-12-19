@@ -40,9 +40,9 @@ function applyColor(c) {
       if (/text/.test(x.type)) x.set('fill', c);
       else x.set('fill', c);
     });
-    App.toast(`Fill ${c}`);
+    App.toast(`رنگ رویه: ${c}`);
   } else {
-    App.toast(`Fill color for next objects: ${c}`);
+    App.toast(`رنگ اشیای بعدی: ${c}`);
   }
 }
 
@@ -76,7 +76,7 @@ function init() {
   // gradient editor
   $('grad-ok').onclick = () => {
     const o = window.App.sel();
-    if (!o) { window.App.toast('Select an object'); return; }
+    if (!o) { window.App.toast('اول یک شیء انتخاب کنید'); return; }
     const from = $('grad-from').value, to = $('grad-to').value;
     const angle = +$('grad-angle').value;
     const rad = angle * Math.PI / 180;
@@ -97,7 +97,7 @@ function init() {
     const target = $('grad-target').value;
     window.App.applyToSel(x => x.set(target === 'stroke' ? 'stroke' : 'fill', grad));
     $('dlg-gradient').close();
-    window.App.toast(`Gradient ${from} → ${to} @ ${angle}°`);
+    window.App.toast(`طیف ${from} → ${to} با زاویه ${angle}°`);
   };
   $('grad-cancel').onclick = () => $('dlg-gradient').close();
 
@@ -106,7 +106,7 @@ function init() {
   $('btn-eyedrop').onclick = () => {
     armed = !armed;
     $('btn-eyedrop').style.borderColor = armed ? 'var(--accent)' : '';
-    window.App.toast(armed ? 'Eyedropper ON — click the canvas' : 'Eyedropper off');
+    window.App.toast(armed ? 'قطره‌چکان فعال است — روی بوم کلیک کنید' : 'قطره‌چکان خاموش شد');
     if (armed) {
       const canvas = window.App.canvas;
       const pick = ev => {
@@ -120,7 +120,7 @@ function init() {
         catch { return; }
         const hex = '#' + [d[0], d[1], d[2]].map(v => v.toString(16).padStart(2, '0')).join('');
         applyColor(hex);
-        window.App.toast(`Picked ${hex}`);
+        window.App.toast(`رنگ برداشت‌شده: ${hex}`);
         armed = false;
         $('btn-eyedrop').style.borderColor = '';
         canvas.off('mouse:down', pick);
