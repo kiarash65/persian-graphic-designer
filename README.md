@@ -60,7 +60,7 @@ When the user asks for questions first, exactly five — first one fixed:
 python3 tools/serve.py    # → http://127.0.0.1:8077/manual-studio/
 ```
 
-**Persian RTL interface** (menus, panels, dialogs, toasts), canvas editing (fabric.js), **ready-made Persian templates** (8 styles loaded into editable layers), Persian text with direction control over a **418-family font catalog** with a searchable font manager (apply-to-selection, category chips, live previews), shapes, image import/drag-drop, layers, properties, align, undo/redo, project save/open (`.pgd.json`), exports (PNG 1x/2x/3x, JPG, WebP, editable SVG, PDF), searchable fa/en asset library (281 licensed assets), 13 seeded pattern generators, and vendored **miniPaint** (raster round-trip) + **SVG-Edit** (vector). Works fully offline. Guide: `docs/MANUAL_STUDIO_GUIDE.md`.
+**Persian RTL interface** (menus, panels, dialogs, toasts), canvas editing (fabric.js), **ready-made Persian templates** (23 plates in 5 categories — posters, social posts, stories/reels, business cards, web banners — each loaded into fully editable layers, browsed with live-rendered thumbnails, category chips and search), Persian text with direction control over a **418-family font catalog** with a searchable font manager (apply-to-selection, category chips, live previews), shapes, image import/drag-drop, layers, properties, align, undo/redo, project save/open (`.pgd.json`), exports (PNG 1x/2x/3x, JPG, WebP, editable SVG, PDF), searchable fa/en asset library (281 licensed assets), 13 seeded pattern generators, and vendored **miniPaint** (raster round-trip) + **SVG-Edit** (vector). Works fully offline. Guide: `docs/MANUAL_STUDIO_GUIDE.md`.
 
 ## Tests (all green, enforced by CI)
 

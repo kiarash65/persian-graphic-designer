@@ -41,7 +41,7 @@
     {
       "step": "ready-made templates (8 styles)",
       "status": "PASS",
-      "note": "cards=8 objects=9 svgGroup=True rtlText=True"
+      "note": "cards=23 objects=9 svgGroup=True rtlText=True"
     },
     {
       "step": "move/resize/rotate/skew/flip",
@@ -127,6 +127,9 @@
     "08-final-canvas.png",
     "08-svgedit.png",
     "09-template-loaded.png",
+    "10-templates-v2-dialog.png",
+    "11-card-modern-loaded.png",
+    "12-story-podcast-loaded.png",
     "img-sample.png"
   ]
 }

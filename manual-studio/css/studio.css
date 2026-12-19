@@ -177,11 +177,24 @@ hr { border: 0; border-top: 1px solid var(--line); width: 100%; }
 @media (max-width: 760px) { .panels { display: none; } }
 
 
-/* ---- ready-made templates dialog ---- */
-.tpl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 12px; margin: 14px 0; max-height: 52vh; overflow-y: auto; }
+/* ---- ready-made templates dialog v2 ---- */
+.tpl-search { margin: 4px 0 10px; }
+.tpl-cats { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 10px; }
+.tpl-cats button { font-size: 11px; padding: 3px 12px; border-radius: 12px; }
+.tpl-cats button.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.tpl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px; margin: 4px 0 10px; max-height: 52vh; overflow-y: auto; }
 .tpl-card { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px;
-  padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+  padding: 12px; display: flex; flex-direction: column; gap: 8px; cursor: pointer; }
+.tpl-card:hover { border-color: var(--accent); }
+.tpl-card .tpl-thumb { width: 100%; border-radius: 8px; display: block;
+  border: 1px solid var(--line); background: #fff; object-fit: cover; }
 .tpl-card b { font-size: 14px; }
 .tpl-card p { font-size: 11.5px; color: var(--muted); line-height: 1.8; margin: 0; }
 .tpl-card .tag { align-self: flex-start; }
+
+/* live snap lines */
+.snap-line { pointer-events: none; z-index: 5; }
+
+/* quick align buttons in the contextbar */
+.ctx-group button.ico { width: 26px; padding: 2px 0; font-size: 13px; line-height: 1.2; }

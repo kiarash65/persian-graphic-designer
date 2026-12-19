@@ -3,7 +3,8 @@
 import { Fonts } from './fonts.js';
 import { Assets } from './assets.js';
 import { PATTERN_TYPES } from './generators.js';
-import { StudioTemplates, applyTemplate } from './templates.js';
+import { StudioTemplates, TemplateCats, templatesByCat, applyTemplate,
+         renderTemplateThumb } from './templates.js';
 
 const $ = id => document.getElementById(id);
 const App = () => window.App;
@@ -11,6 +12,7 @@ const App = () => window.App;
 const MENUS = {
   'پرونده': [
     ['سند جدید…', 'از پنل سند یا صفحه شروع', () => $('dlg-doc').showModal()],
+    ['قالب‌های آماده…', '۲۳ پلت در ۵ دسته', () => openTemplatesDialog()],
     ['باز کردن پروژه…', 'Ctrl+O', () => $('file-project').click()],
     ['ذخیره پروژه', 'Ctrl+S', () => App().saveProject(false)],
     ['ذخیره به نام…', '', () => App().saveProject(true)],
@@ -126,29 +128,10 @@ function buildMenus() {
 }
 
 function wireDialogs() {
-  // templates dialog
-  function buildTemplateGrid() {
-    const grid = $('tpl-grid');
-    grid.innerHTML = '';
-    for (const tpl of StudioTemplates.list) {
-      const card = document.createElement('div');
-      card.className = 'tpl-card';
-      card.innerHTML = `<b>${tpl.name}</b><span class="tag">${tpl.tag}</span>` +
-        `<p>${tpl.desc}</p>`;
-      const btn = document.createElement('button');
-      btn.className = 'primary';
-      btn.textContent = 'بارگذاری روی بوم';
-      btn.onclick = async () => {
-        $('dlg-templates').close();
-        $('start-screen').classList.add('closed');
-        await applyTemplate(tpl);
-      };
-      card.appendChild(btn);
-      grid.appendChild(card);
-    }
-  }
-  $('btn-templates').onclick = () => { buildTemplateGrid(); $('dlg-templates').showModal(); };
-  $('start-templates').onclick = () => { buildTemplateGrid(); $('dlg-templates').showModal(); };
+  // templates dialog v2 — دسته‌بندی + جست‌وجو + پیش‌نمایش واقعی
+  $('btn-templates').onclick = () => openTemplatesDialog();
+  $('start-templates').onclick = () => openTemplatesDialog();
+  $('tpl-search').addEventListener('input', buildTemplateGrid);
 
   $('btn-prefs').onclick = () => $('dlg-prefs').showModal();
   $('btn-about').onclick = () => $('dlg-about').showModal();
@@ -223,6 +206,7 @@ function wireDialogs() {
 
   // asset/vector/raster/font dialogs
   openDialogRef = function (what) {
+    if (what === 'templates') openTemplatesDialog();
     if (what === 'patterns') { $('dlg-patterns').showModal(); rollPreview(); }
     if (what === 'assets') openAssets();
     if (what === 'fonts') openFonts();
@@ -297,6 +281,61 @@ function wireDialogs() {
   $('start-image').onclick = () => { $('start-screen').classList.add('closed'); $('file-image').click(); };
   $('start-formats').onclick = () => { $('start-screen').classList.add('closed'); $('dlg-doc').showModal(); };
   $('start-learn').onclick = () => $('dlg-help').showModal();
+}
+
+/* کاتالوگ قالب v2 — دسته‌ها، جست‌وجو، پیش‌نمایش رندرشده (module-level تا از منو/دیالوگ/ابزار در دسترس باشد) */
+let tplCat = 'all';
+function buildTemplateCats() {
+  const box = $('tpl-cats');
+  if (!box || box.children.length) return;
+  for (const [label, val] of TemplateCats) {
+    const b = document.createElement('button');
+    b.textContent = label;
+    b.classList.toggle('on', val === tplCat);
+    b.onclick = () => {
+      tplCat = val;
+      box.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+      buildTemplateGrid();
+    };
+    box.appendChild(b);
+  }
+}
+function buildTemplateGrid() {
+  const grid = $('tpl-grid');
+  const q = ($('tpl-search') && $('tpl-search').value || '').trim();
+  grid.innerHTML = '';
+  const list = templatesByCat(tplCat).filter(t => !q || (t.name + ' ' + t.tag + ' ' + t.desc).includes(q));
+  if (!list.length) {
+    grid.innerHTML = '<p class="hint">قالبی با این عبارت پیدا نشد — جست‌وجو را ساده‌تر کنید.</p>';
+    return;
+  }
+  for (const tpl of list) {
+    const card = document.createElement('div');
+    card.className = 'tpl-card';
+    card.innerHTML = `<img class="tpl-thumb" alt="پیش‌نمایش ${tpl.name}">` +
+      `<b>${tpl.name}</b><span class="tag">${tpl.tag} · ${tpl.w}×${tpl.h}</span>` +
+      `<p>${tpl.desc}</p>`;
+    const btn = document.createElement('button');
+    btn.className = 'primary';
+    btn.textContent = 'بارگذاری روی بوم';
+    btn.onclick = async () => {
+      $('dlg-templates').close();
+      $('start-screen').classList.add('closed');
+      await applyTemplate(tpl);
+    };
+    card.appendChild(btn);
+    card.onclick = e => { if (e.target !== btn) btn.click(); };  // کلیک روی پیش‌نمایش هم بارگذاری می‌کند
+    grid.appendChild(card);
+    renderTemplateThumb(tpl).then(url => {
+      const im = card.querySelector('.tpl-thumb');
+      if (im) im.src = url;
+    });
+  }
+}
+function openTemplatesDialog() {
+  buildTemplateCats();
+  buildTemplateGrid();
+  $('dlg-templates').showModal();
 }
 
 /* resolve برای دیالوگ نام پروژه */
@@ -414,6 +453,14 @@ function wireContextbar() {
   $('btn-dup').onclick = () => App().duplicate();
   $('btn-del').onclick = () => App().deleteSel();
 
+  // دکمه‌های تراز سریع در نوار زمینه
+  $('qa-l').onclick = () => App().alignTo('left');
+  $('qa-ch').onclick = () => App().alignTo('center-h');
+  $('qa-r').onclick = () => App().alignTo('right');
+  $('qa-t').onclick = () => App().alignTo('top');
+  $('qa-cv').onclick = () => App().alignTo('center-v');
+  $('qa-b').onclick = () => App().alignTo('bottom');
+
   $('btn-layer-up').onclick = () => App().order('up');
   $('btn-layer-down').onclick = () => App().order('down');
   $('btn-group').onclick = () => App().group();
@@ -512,6 +559,25 @@ export function drawGuides() {
   if (ov.parentElement !== wrap) wrap.appendChild(ov);
 }
 window.UI_drawGuides = drawGuides;
+
+/* خطوط نشانه‌گیری زنده هنگام جابه‌جایی (لبه/مرکز سند) */
+function showSnapLines(lines) {
+  const ov = $('guides-overlay');
+  if (!ov) return;
+  ov.querySelectorAll('.snap-line').forEach(n => n.remove());
+  const AppI = window.App;
+  if (!AppI || !lines || !lines.length) return;
+  const px = v => v * AppI.state.zoom;
+  for (const l of lines) {
+    const d = document.createElement('div');
+    d.className = 'snap-line';
+    d.style.cssText = l.axis === 'v'
+      ? `position:absolute;left:${px(l.pos) - 1}px;top:0;bottom:0;width:0;border-left:1px dashed #ff5a3c;`
+      : `position:absolute;top:${px(l.pos) - 1}px;left:0;right:0;height:0;border-top:1px dashed #ff5a3c;`;
+    ov.appendChild(d);
+  }
+}
+window.UI_showSnapLines = showSnapLines;
 
 export function drawRulers() {
   const AppI = window.App;
