@@ -3,7 +3,7 @@
 | Milestone | Scope | State |
 | --- | --- | --- |
 | M1 Research & architecture | antialgorithm deep-dive, miniPaint/SVG-Edit/fabric feasibility, asset licensing; two-product boundary | ✅ done (docs/REFERENCE_ANALYSIS.md, REFERENCE_LICENSES.md, ARCHITECTURE.md) |
-| M2 Shared resources | font discovery (83 families incl. 12 Latin companions), 281 licensed assets with fa/en metadata | ✅ done |
+| M2 Shared resources | font discovery (430 families incl. Latin companions), 281 licensed assets with fa/en metadata | ✅ done |
 | M3 Agent core | router + 19 skills, Persian writing, RTL suite, AntiAlgorithm engine, SVG/pattern/raster/vector tools, screenshot QA | ✅ done — agent produces and checks real posters |
 | M4 Manual Studio MVP | canvas, Persian text, shapes, images, layers, move/resize, undo, save/open, SVG/PNG export | ✅ done (15/15 Playwright steps) |
 | M5 Advanced Studio | asset library (fa/en), 13 pattern generators, miniPaint + SVG-Edit vendored integration, rulers/guides/bleed/snap, PDF export | ✅ done at first-iteration depth (see LIMITATIONS for gaps) |

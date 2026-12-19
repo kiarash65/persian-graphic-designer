@@ -43,7 +43,7 @@ jobs:
       - name: AntiAlgorithm tests (--only, --seed, roughening)
         run: python -m pytest tests/agent/antialgorithm -q
 
-      - name: Font catalog validation (585 files / 95 families)
+      - name: Font catalog validation (1076 files / 430 families)
         run: python agent/scripts/fonts/validate_fonts.py
 
       - name: Rendered RTL bidi cases (12, real Chromium render)

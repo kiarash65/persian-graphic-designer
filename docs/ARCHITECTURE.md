@@ -21,7 +21,7 @@ persian-graphic-designer/
 │   ├── vendor/       fabric, jsPDF, miniPaint (MIT), SVG-Edit 7 (MIT)
 │   └── package.json  scripts only; zero npm dependencies, zero build step
 ├── resources/        SHARED non-AI packages
-│   ├── fonts/        open/ (83 families) catalog/ licenses/ specimens/
+│   ├── fonts/        open/ (430 families) catalog/ licenses/ specimens/
 │   ├── assets/       icons/ illustrations/ patterns/ (281 files, licensed)
 │   └── metadata/     fonts.json, assets.json (bilingual tags, licenses)
 ├── tools/            serve.py (static server), build_fonts_json.py

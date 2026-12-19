@@ -8,7 +8,7 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path("/home/z/my-project/persian-graphic-designer")
+ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "resources/fonts/catalog/fonts.yaml"
 OUT = ROOT / "resources/metadata/fonts.json"
 

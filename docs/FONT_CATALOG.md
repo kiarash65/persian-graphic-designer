@@ -1,8 +1,15 @@
 # Font Catalog
 
-Generated from `resources/fonts/catalog/fonts.yaml` — **71 bundled families**, 563 font files, all open-licensed (OFL-1.1 / GPL / Apache-2.0) with license files shipped under `resources/fonts/licenses/`.
+Generated from `resources/fonts/catalog/fonts.yaml` — **430 families / 1076 font files**:
+**71** open-licensed families (OFL-1.1 / GPL-2.0 / Apache-2.0) with license files
+shipped under `resources/fonts/licenses/`, plus **335 families** from the
+user-supplied 500.Font.Collection (mostly B-series Persian display faces) that
+ship an honest `PROVENANCE.txt` instead of an EULA — marked `user-supplied`;
+for commercial use verify the original license. **418 bundled+downloaded**
+families feed the Manual Studio via `resources/metadata/fonts.json`, and the
+agent rendering engine CSS covers all bundled weights.
 
-Every family passed the Persian coverage check (پ چ ژ گ ک ی آ ء ،).
+Every bundled family passed the Persian coverage check (پ چ ژ گ ک ی آ ء ،).
 Fonts missing U+200C in cmap (e.g. Lalezar, Blaka) still shape ZWNJ correctly
 in browsers; that is tracked as a separate `zwnj_in_cmap` flag.
 
