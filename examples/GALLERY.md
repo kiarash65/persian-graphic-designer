@@ -3,9 +3,9 @@
 هر تصویر یک **رندر واقعی از موتور خود مخزن** است (نه موکاپ): طرح HTML، 
 اسکرین‌شات ۲× با `render_design.py`، و گزارش خام QA کنارش. 
 همه‌ی نمونه‌ها از اعتبارسنج‌های طراحی/املا/RTL می‌گذرند — آخرین اجرا: 
-poster_qa **۴۸/۴۸**، دروازه‌ی بصری **۲۳/۲۳**.
+poster_qa **۵۸/۵۸**، دروازه‌ی بصری **۳۳/۳۳**.
 
-**19 نمونه‌ی تصویری + کاروسل ۵ اسلایدی** — نمونه: [`poster-030/qa-report.json`](gallery/poster-030/qa-report.json)
+**۲۹ نمونه‌ی تصویری + کاروسل ۵ اسلایدی** — نمونه: [`poster-030/qa-report.json`](gallery/poster-030/qa-report.json)
 
 فونت‌ها از کاتالوگ ۴۳۰ خانواده، الگوها از مولدهای رویه‌ای مخزن.
 
@@ -17,6 +17,21 @@ poster_qa **۴۸/۴۸**، دروازه‌ی بصری **۲۳/۲۳**.
 | **هفت‌اورنگ (نمونه ۱۵)** — *نستعلیق لوکس، طلا بر زمرد — Gulzar، Markazi، B Nazanin*<br>![15-nastaliq-luxury](agent-generated/15-nastaliq-luxury/screenshot.png) | **جشنواره‌ی فیلم کوتاه (نمونه ۱۶)** — *ممفیس پاپ + نوار فیلم — B Lotus، Jomhuria*<br>![16-memphis-pop](agent-generated/16-memphis-pop/screenshot.png) |
 | **فصلنامه‌ی طراحی (نمونه ۱۷)** — *جلد مجله‌ی ادیتوریال — Markazi Text*<br>![17-editorial-cover](agent-generated/17-editorial-cover/screenshot.png) | **هفته‌ی دست‌ساز (نمونه ۱۸)** — *اینفوگرافیک ایزومتریک — B Yekan، Zira Code*<br>![18-isometric-week](agent-generated/18-isometric-week/screenshot.png) |
 | **سیمفونی رنگ (نمونه ۱۹)** — *انتزاع گرادیانی + کارت شیشه‌ای — Estedad Black*<br>![19-gradient-symphony](agent-generated/19-gradient-symphony/screenshot.png) | **صدای خیابان (نمونه ۲۰)** — *ریزوگراف دو-مرکب خیابانی — B Titr، B Nazanin*<br>![20-riso-voice](agent-generated/20-riso-voice/screenshot.png) |
+
+## موجِ تازه (۲۱–۳۰) — ده رویداد واقعی‌نما، ده ترکیبِ تازه
+
+موجِ جدید روی «پوسترِ رویداد» تمرکز دارد — ژانری که بیشترین کاربردِ واقعی را دارد —
+و هر نمونه یک سیستمِ بصریِ کامل را تمرین می‌کند: شکلِ هندسیِ قهرمان + فونتِ نمایشیِ
+هم‌خانواده با موضوع + پالتِ سه‌رنگِ کنترل‌شده + چیپ‌های اطلاعاتیِ قابل‌خواندن.
+همه از چکِ کنتراستِ پیکسل‌واقعی، چکِ املا و چکِ RTL ساختاری می‌گذرند.
+
+| | |
+| --- | --- |
+| **آوازِ کوچه (۲۱)** — *شبِ جازِ تهران؛ صفحه‌ی گرامافون + موجِ صدا + بلیتِ چرخیده — Lalezar + Estedad توخالی؛ ذغالی/کهربایی*<br>![21-jazz-night](agent-generated/21-jazz-night/screenshot.png) | **باغِ چهارباغ (۲۲)** — *هفته‌ی باغِ ایرانی؛ نقشه‌ی SVGِ چهارباغ به‌جای تصویر + تیترِ نستعلیق Gulzar؛ سبزِ تیره/طلایی*<br>![22-persian-garden](agent-generated/22-persian-garden/screenshot.png) |
+| **سینما پارس (۲۳)** — *جشنواره‌ی فیلمِ کلاسیک؛ تابشِ خورشید + نوارِ فیلمِ عمودی + هافتون + سه کارتِ فیلم — B Titr؛ کرم/آجری/خردلی*<br>![23-retro-cinema](agent-generated/23-retro-cinema/screenshot.png) | **شبِ دربیِ پایتخت (۲۴)** — *پوستر مسابقه؛ چمنِ نوارنوار + تیترِ ۱۶۸px + توپِ SVG + کارتِ نتیجه — Estedad 900؛ سبزِ چمن/زرد/سرخ*<br>![24-derby-night](agent-generated/24-derby-night/screenshot.png) |
+| **هفته‌ی کتاب و نشر (۲۵)** — *نوارِ عنابیِ نستعلیق + کادرهای آمار + قفسه‌ی واقعیِ هشت عطفِ عمودی — Gulzar + Markazi؛ عنابی/کاغذ*<br>![25-book-week](agent-generated/25-book-week/screenshot.png) | **شبِ تار و سه‌تار (۲۶)** — *کنسرتِ سنتی؛ سازِ انتزاعی SVG در هاله‌ی رادیال + تیترِ Aref Ruqaa + توصیفِ Gulzar؛ نیلیِ شب/طلایی*<br>![26-tar-night](agent-generated/26-tar-night/screenshot.png) |
+| **کافه‌ی شعر (۲۷)** — *فنجانِ خط‌خطی + غزلِ اوّلِ حافظ در نستعلیقِ بزرگ با ارجاع — Lalezar + Blaka + Gulzar؛ سبزِ تخته/گچ*<br>![27-poetry-cafe](agent-generated/27-poetry-cafe/screenshot.png) | **بازارِ بزرگِ تهران (۲۸)** — *مسیرِ نقطه‌چینِ پیاده بین سه سرا + کمربندِ گِرِه‌چینیِ هشت‌پر — B Titr + B Lotus؛ شنی/سرمه‌ای/آجری*<br>![28-grand-bazaar](agent-generated/28-grand-bazaar/screenshot.png) |
+| **کویرِ لوت (۲۹)** — *پوستر سفرِ میانه‌ی قرن؛ خورشیدِ سه‌حلقه‌ای + پنج موجِ ماسه‌ی لایه‌لایه — Lalezar + Bebas Neue؛ شنیِ پنج‌سایه/خورشیدِ سرخ*<br>![29-desert-lut](agent-generated/29-desert-lut/screenshot.png) | **هک‌آتهونِ تهران (۳۰)** — *تِکِ شبِ نئون؛ هاله‌ی فیروزه‌ای/سرخابی + شبکه + کارتِ برنامه + تیترِ گرادیانی — Estedad 900 + Zira Code*<br>![30-hackathon](agent-generated/30-hackathon/screenshot.png) |
 
 ## نمونه‌های پایه (۰۱–۱۲)
 

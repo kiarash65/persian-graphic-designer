@@ -324,6 +324,186 @@
     "pass": true
   },
   {
+    "file": "examples/agent-generated/21-jazz-night/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/21-jazz-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/21-jazz-night/design.html\n  ⚠ CSS letter-spacing 0.22em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.18em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/21-jazz-night/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/22-persian-garden/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/22-persian-garden/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/22-persian-garden/design.html\n  ⚠ CSS letter-spacing 0.24em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.2em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/22-persian-garden/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/23-retro-cinema/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/23-retro-cinema/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/23-retro-cinema/design.html\n  ⚠ Latin digits after Persian text ('ل 35') → consider ل ۳۵\n  ⚠ CSS letter-spacing 0.2em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.18em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/23-retro-cinema/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/24-derby-night/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/24-derby-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/24-derby-night/design.html\n  ⚠ Latin digits after Persian text ('ر 3') → consider ر ۳\n  ⚠ CSS letter-spacing 0.22em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.2em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/24-derby-night/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/25-book-week/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/25-book-week/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/25-book-week/design.html\n  ⚠ CSS letter-spacing 0.22em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.2em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/25-book-week/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/26-tar-night/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/26-tar-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/26-tar-night/design.html\n  ⚠ CSS letter-spacing 0.24em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.2em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/26-tar-night/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/27-poetry-cafe/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/27-poetry-cafe/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/27-poetry-cafe/design.html\n  ⚠ CSS letter-spacing 0.22em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.2em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/27-poetry-cafe/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/28-grand-bazaar/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/28-grand-bazaar/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/28-grand-bazaar/design.html\n  ⚠ CSS letter-spacing 0.22em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.2em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/28-grand-bazaar/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/29-desert-lut/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/29-desert-lut/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "orthography: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/29-desert-lut/design.html\n  ⚠ CSS letter-spacing 0.3em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.26em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/29-desert-lut/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
+    "file": "examples/agent-generated/30-hackathon/design.html",
+    "checks": {
+      "design": {
+        "pass": true,
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/30-hackathon/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+      },
+      "orthography": {
+        "pass": true,
+        "output": "atin digits after Persian text ('ز 09') → consider ز ۰۹\n  ⚠ Latin digits after Persian text ('ه 10') → consider ه ۱۰\n  ⚠ Latin digits after Persian text ('ن 14') → consider ن ۱۴\n  ⚠ Latin digits after Persian text ('د 18') → consider د ۱۸\n  ⚠ Latin digits after Persian text ('ه 48') → consider ه ۴۸\n  ⚠ CSS letter-spacing 0.22em — confirm it is applied to LATIN text only (it breaks Persian joining)\n  ⚠ CSS letter-spacing 0.2em — confirm it is applied to LATIN text only (it breaks Persian joining)"
+      },
+      "rtl": {
+        "pass": true,
+        "output": "rtl check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/30-hackathon/design.html"
+      }
+    },
+    "pass": true
+  },
+  {
     "file": "examples/agent-generated/10-carousel/slide-01.html",
     "checks": {
       "design": {
