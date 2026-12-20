@@ -38,7 +38,9 @@
     font-size: 34px; line-height: 2.0; color: #1E2A26; }
   .contact .en { direction: ltr; font-family: "Zira Code"; font-weight: 700;
     font-size: 28px; color: #175E54; }
-  .site { position: absolute; top: 546px; inset-inline-start: 92px;
+  /* LTR island: logical inset would resolve against its own ltr direction
+     (inline-start = left) and land under the band — use the physical side. */
+  .site { position: absolute; top: 546px; right: 92px;
     direction: ltr; font-family: "Zira Code"; font-weight: 700; font-size: 30px;
     color: #D96C2C; letter-spacing: 0.06em; }
 
@@ -56,7 +58,7 @@
       <circle cx="86" cy="76" r="8" fill="#D96C2C"/>
     </svg>
     <div class="bname">استودیو طراوت</div>
-    <div class="btag">طراحیِ معنایی، نه تزئین</div>
+    <div class="btag">طراحیِ معنایی،<br>نه تزئین</div>
   </div>
   <div class="name">آیدا صمدی</div>
   <div class="role">مدیرِ هنری و طراحِ گرافیک</div>

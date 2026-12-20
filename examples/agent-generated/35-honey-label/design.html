@@ -24,20 +24,20 @@
   .b3 { position: absolute; top: 664px; inset-inline: 0; text-align: center;
     font-family: "Markazi Text"; font-weight: 700; font-size: 36px; line-height: 1.5; color: #8A5A18; }
 
-  .weight { position: absolute; top: 748px; inset-inline-start: 297px; width: 350px;
-    background: #B45309; color: #F7EEDA; text-align: center;
-    font-family: "Lalezar"; font-size: 52px; padding: 10px 0 14px; }
+  .weight { position: absolute; top: 760px; inset-inline-start: 262px; width: 420px;
+    background: #B45309; color: #F7EEDA; text-align: center; white-space: nowrap;
+    font-family: "Lalezar"; font-size: 46px; line-height: 1.3; padding: 8px 0 12px; }
 
-  .legal { position: absolute; top: 872px; inset-inline: 82px;
+  .legal { position: absolute; top: 900px; inset-inline: 82px;
     border: 3px solid #4A2E12; }
   .row { display: flex; justify-content: space-between; align-items: baseline;
-    padding: 11px 24px 9px; border-bottom: 2px solid rgba(74,46,18,0.35);
+    padding: 9px 24px 7px; border-bottom: 2px solid rgba(74,46,18,0.35);
     font-size: 30px; line-height: 1.5; color: #4A2E12; }
   .row:last-child { border-bottom: none; }
   .row .k { color: #8A5A18; font-size: 27px; }
   .row .v { text-align: end; }
 
-  .bc { position: absolute; top: 1180px; inset-inline: 82px; height: 130px;
+  .bc { position: absolute; top: 1252px; inset-inline: 82px; height: 116px;
     background: #FFFFFF; border: 3px solid #4A2E12; display: flex;
     align-items: center; justify-content: space-between; padding: 0 24px; }
   .bc .note { font-size: 26px; color: #8A5A18; width: 300px; line-height: 1.7; }
@@ -46,7 +46,7 @@
 </head>
 <body>
 
-<div class="canvas">
+<div class="canvas" data-label-check>
   <svg class="comb" width="945" height="420" viewBox="0 0 945 420" aria-hidden="true">
     <g fill="none" stroke="#D9A441" stroke-width="6">
       <polygon points="80,40 130,40 155,84 130,128 80,128 55,84"/>
@@ -77,15 +77,15 @@
   <div class="b1">عسلِ طبیعیِ کوهستان</div>
   <div class="b2">برداشتِ بهارِ ۱۴۰۵ — از ارتفاعاتِ السَّتان</div>
   <div class="b3">بدونِ شربت و حرارت — همان‌طور که زنبور ساخته</div>
-  <div class="weight">وزنِ خالص: ۵۰۰ گرم</div>
+  <div class="weight" data-single-line data-field="weight">وزنِ خالص: ۵۰۰ گرم</div>
   <div class="legal">
-    <div class="row"><span class="k">مواد تشکیل‌دهنده</span><span class="v">۱۰۰٪ عسلِ طبیعی</span></div>
-    <div class="row"><span class="k">پروانهِ ساخت (وزارت بهداشت)</span><span class="v">【شماره پروانه】</span></div>
-    <div class="row"><span class="k">تولیدکننده</span><span class="v">【نام و نشانیِ کارگاه】</span></div>
-    <div class="row"><span class="k">تاریخ تولید و انقضا</span><span class="v">【رویِ درِ ظرف درج می‌شود】</span></div>
-    <div class="row"><span class="k">محلِ تولید</span><span class="v">ساختِ ایران</span></div>
+    <div class="row" data-field="ingredients"><span class="k">مواد تشکیل‌دهنده</span><span class="v">۱۰۰٪ عسلِ طبیعی</span></div>
+    <div class="row" data-field="license"><span class="k">پروانهِ ساخت (وزارت بهداشت)</span><span class="v">【شماره پروانه】</span></div>
+    <div class="row" data-field="producer"><span class="k">تولیدکننده</span><span class="v">【نام و نشانیِ کارگاه】</span></div>
+    <div class="row" data-field="dates"><span class="k">تاریخ تولید و انقضا</span><span class="v">【رویِ درِ ظرف درج می‌شود】</span></div>
+    <div class="row" data-field="origin"><span class="k">محلِ تولید</span><span class="v">ساختِ ایران</span></div>
   </div>
-  <div class="bc">
+  <div class="bc" data-field="barcode">
     <svg width="360" height="86" viewBox="0 0 360 86" aria-hidden="true">
       <rect x="0" y="0" width="360" height="86" fill="#FFFFFF"/>
       <g stroke="#4A2E12" stroke-width="4">

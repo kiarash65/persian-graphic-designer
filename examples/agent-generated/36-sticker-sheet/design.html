@@ -20,10 +20,12 @@
   .sheet-title { position: absolute; top: 46px; inset-inline: 0; text-align: center;
     font-size: 34px; color: #5A6474; }
 
-  .st { position: absolute; top: 130px; }
-  .s1 { inset-inline-start: 130px; }
-  .s2 { inset-inline-start: 632px; }
-  .s3 { inset-inline-start: 1134px; }
+  /* Ø45mm stickers (530px @300dpi): 3×530 + 2×45 gaps + 2×46 margins = 1772px.
+     Centers 575px apart > 530px diameter — no overlap (was Ø50mm: 3×591 > 1772, impossible). */
+  .st { position: absolute; top: 316px; }
+  .s1 { inset-inline-start: 46px; }
+  .s2 { inset-inline-start: 621px; }
+  .s3 { inset-inline-start: 1196px; }
 
   .sheet-foot { position: absolute; top: 1102px; inset-inline: 0; text-align: center;
     font-size: 30px; color: #5A6474; }
@@ -33,15 +35,11 @@
 <body>
 
 <div class="canvas">
-  <div class="sheet-title">برگِ برشِ برچسب — سه برچسبِ دایره‌ایِ Ø۵۰ میلی‌متر</div>
+  <div class="sheet-title" data-single-line>برگِ برشِ برچسب — سه برچسبِ دایره‌ایِ Ø۴۵ میلی‌متر</div>
 
-  <svg class="st s1" width="591" height="920" viewBox="0 0 591 920" aria-hidden="true"></svg>
-  <svg class="st s2" width="591" height="920" viewBox="0 0 591 920" aria-hidden="true"></svg>
-  <svg class="st s3" width="591" height="920" viewBox="0 0 591 920" aria-hidden="true"></svg>
-
-  <!-- برچسب ۱: راندِ برند -->
-  <svg style="position:absolute; top:130px; inset-inline-start:130px"
-       width="591" height="591" viewBox="0 0 591 591" aria-hidden="true">
+  <!-- برچسب ۱: راندِ برند (نمای ۵۹۱×۵۹۱، در اندازه‌ی ۵۴۸px رندر می‌شود → Ø≈۴۵mm) -->
+  <svg style="position:absolute; top:316px; inset-inline-start:46px"
+       width="548" height="548" viewBox="0 0 591 591" aria-hidden="true">
     <circle cx="295" cy="295" r="286" fill="#175E54"/>
     <circle cx="295" cy="295" r="286" fill="none" stroke="#E8EAEE" stroke-width="3" stroke-dasharray="14 12"/>
     <circle cx="295" cy="295" r="238" fill="none" stroke="#C9A227" stroke-width="5"/>
@@ -51,8 +49,8 @@
   </svg>
 
   <!-- برچسب ۲: مُهرِ طبیعی -->
-  <svg style="position:absolute; top:130px; inset-inline-start:632px"
-       width="591" height="591" viewBox="0 0 591 591" aria-hidden="true">
+  <svg style="position:absolute; top:316px; inset-inline-start:621px"
+       width="548" height="548" viewBox="0 0 591 591" aria-hidden="true">
     <circle cx="295" cy="295" r="286" fill="#D9A441"/>
     <circle cx="295" cy="295" r="286" fill="none" stroke="#E8EAEE" stroke-width="3" stroke-dasharray="14 12"/>
     <circle cx="295" cy="295" r="252" fill="none" stroke="#4A2E12" stroke-width="6"/>
@@ -63,8 +61,8 @@
   </svg>
 
   <!-- برچسب ۳: قصه‌ی برند -->
-  <svg style="position:absolute; top:130px; inset-inline-start:1134px"
-       width="591" height="591" viewBox="0 0 591 591" aria-hidden="true">
+  <svg style="position:absolute; top:316px; inset-inline-start:1196px"
+       width="548" height="548" viewBox="0 0 591 591" aria-hidden="true">
     <circle cx="295" cy="295" r="286" fill="#F7EEDA"/>
     <circle cx="295" cy="295" r="286" fill="none" stroke="#E8EAEE" stroke-width="3" stroke-dasharray="14 12"/>
     <circle cx="295" cy="295" r="238" fill="none" stroke="#B45309" stroke-width="5"/>
@@ -74,7 +72,7 @@
     <circle cx="295" cy="470" r="10" fill="#B45309"/>
   </svg>
 
-  <div class="sheet-foot">خطِ نقطه‌چین = خطِ برشِ دُورِ برچسب — حاشیه‌ی ۳ میلی‌متر از هر دایره</div>
+  <div class="sheet-foot" data-single-line>خطِ نقطه‌چین = خطِ برشِ دُورِ برچسب — حاشیه‌ی ۳ میلی‌متر از هر دایره</div>
 </div>
 
 </body>
