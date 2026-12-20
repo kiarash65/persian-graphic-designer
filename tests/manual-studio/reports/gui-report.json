@@ -41,7 +41,7 @@
     {
       "step": "ready-made templates (8 styles)",
       "status": "PASS",
-      "note": "cards=23 objects=9 svgGroup=True rtlText=True"
+      "note": "cards=28 objects=9 svgGroup=True rtlText=True"
     },
     {
       "step": "move/resize/rotate/skew/flip",
