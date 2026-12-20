@@ -24,8 +24,9 @@ real content, format & scale, **creative-freedom level**, production constraints
 
 - If **all six are clear** → start immediately; do not ask questions.
 - If **any one is ambiguous** (any one-liner request like «یک بنر بساز» is
-  ambiguous) → ask **at most five questions in one message**, always including
-  the freedom question:
+  ambiguous) → ask **at most five, at least three questions in one message**
+  — the fixed two (anti-algorithm + freedom level) plus dynamically chosen
+  ones:
   > «می‌خواهی دقیقاً همان چیزی که گفتی اجرا شود، یا به تو آزادیِ عمل می‌دهم تا
   > اطلاعات و سبک را بهتر کنی؟» ۱. عیناً همان · ۲. هدایت‌شده · ۳. کاملاً آزاد
   In level ۳ you may rewrite copy and improve the design beyond the literal
@@ -140,22 +141,24 @@ deliver `--print` PDFs with bleed + crop marks and warn that color is RGB
 `/carousel`, `/infographic`, `/anti-algorithm`, `/font-manager`, `/design-review` —
 each maps to a sub-skill above. Otherwise, natural language works: "یک پوستر A3 برای کنفرانس …".
 
-## Five-question consultation (default flow, per CLARIFY_PROTOCOL)
+## Question consultation (default flow, per CLARIFY_PROTOCOL)
 
 When the Step-0 checklist finds the request ambiguous (the common case), ask
-**exactly FIVE** in one message. The first is fixed:
+**at most FIVE, at least THREE** in one message. Two are always fixed — the
+anti-algorithm question and the freedom-level question (§3 of
+CLARIFY_PROTOCOL.md); the remaining one-to-three are chosen dynamically:
 
 > **«می‌خواهی پوستر برخلاف الگوریتم‌ها و انتخاب‌های معمول طراحی شود؟»**
 > ۱. بله، کاملاً متفاوت و جسورانه.  ۲. نه، طراحی استاندارد و متناسب با موضوع.  ۳. ترکیبی، متفاوت ولی همچنان حرفه‌ای و کاربردی.
 
 This answer sets the AntiAlgorithm mode (FULL / OFF / BALANCED — see
-`agent/skills/antialgorithm/SKILL.md`). Then ask **FOUR dynamically chosen
-questions** that would most improve THIS design — always including the
-**freedom question** (exact / guided / full creative freedom, §2 of
-CLARIFY_PROTOCOL.md). Rules: never ask what the request already answers; never
-reuse a generic set; never ask a second questionnaire; if the user does not
-want questions (or the request is fully explicit), do not force this flow —
-proceed with declared assumptions. After the answers: build the brief →
+`agent/skills/antialgorithm/SKILL.md`). The **freedom question** is the second
+fixed one (exact / guided / full creative freedom, §2 of CLARIFY_PROTOCOL.md).
+Then add **one to three dynamically chosen questions** that would most improve
+THIS design. Rules: never ask what the request already answers; never reuse a
+generic set; never ask a second questionnaire; **fast mode** — if the user says
+«سریع» / «سؤال نپرس» or the brief is already complete, skip questions entirely
+and proceed with declared assumptions. After the answers: build the brief →
 direction → copy → assets → fonts → artwork → compose → render → screenshot →
 improve → honest review.
 
