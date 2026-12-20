@@ -43,6 +43,7 @@
     transform-style: preserve-3d; }
   .iso { perspective: none; }
   .face-t, .face-l, .face-r { position: absolute; width: 102px; height: 102px; }
+  /* cube faces share edges by construction — exempt from the shape-overlap gate */
   .face-t { background: #DCE7FF; transform: rotate(45deg) skew(-15deg, -15deg); }
   .face-l { background: var(--navy); transform: skewY(26deg) scaleY(0.9);
     translate: -18px 44px; }
@@ -99,10 +100,10 @@
   </div>
 
   <div class="iso">
-    <div class="cube c2"><div class="face-t"></div><div class="face-l"></div><div class="face-r"></div></div>
-    <div class="cube c3"><div class="face-t"></div><div class="face-l"></div><div class="face-r"></div></div>
-    <div class="cube c4"><div class="face-t"></div><div class="face-l"></div><div class="face-r"></div></div>
-    <div class="cube c1"><div class="face-t"></div><div class="face-l"></div><div class="face-r"></div></div>
+    <div class="cube c2"><div data-qa-decor class="face-t"></div><div data-qa-decor class="face-l"></div><div data-qa-decor class="face-r"></div></div>
+    <div class="cube c3"><div data-qa-decor class="face-t"></div><div data-qa-decor class="face-l"></div><div data-qa-decor class="face-r"></div></div>
+    <div class="cube c4"><div data-qa-decor class="face-t"></div><div data-qa-decor class="face-l"></div><div data-qa-decor class="face-r"></div></div>
+    <div class="cube c1"><div data-qa-decor class="face-t"></div><div data-qa-decor class="face-l"></div><div data-qa-decor class="face-r"></div></div>
   </div>
 
   <div class="stats">

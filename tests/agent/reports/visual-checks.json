@@ -4,7 +4,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/01-typography-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/01-typography-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «فارسی.» alone on last line of «کارگاه، نمایشگاه پوستر و نشست‌»"
       },
       "orthography": {
         "pass": true,
@@ -22,7 +22,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/02-cultural-poster/design.html [3699x5201]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/02-cultural-poster/design.html [3699x5201]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -40,7 +40,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/03-reel-cover/design.html [1080x1920]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/03-reel-cover/design.html [1080x1920]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -58,7 +58,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/04-product-ad/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/04-product-ad/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -76,7 +76,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/05-infographic/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "ect/persian-graphic-designer/examples/agent-generated/05-infographic/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «نشده؛» alone on last line of «گوشی هوشمند از خانه‌ی ایرانی ح»\n  ⚠ orphan word «از» alone on last line of «از پاسخ‌دهندگان هر روز بیش از»\n  ⚠ orphan word «اجتماعی» alone on last line of «پیام‌رسان و شبکه‌ی اجتماعی»\n  ⚠ orphan word «درصد» alone on last line of «فاصله‌ی اطمینان ۹۵٪±۳ واحد درص»"
       },
       "orthography": {
         "pass": true,
@@ -94,7 +94,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/06-event-poster-a3/design.html [3699x5201]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/06-event-poster-a3/design.html [3699x5201]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «—» alone on last line of «بلیت‌ها از ۲۰ اردیبهشت —»"
       },
       "orthography": {
         "pass": true,
@@ -112,7 +112,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/07-bilingual-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/07-bilingual-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «سنجش‌گرایی» alone on last line of «پنل — سنجش تجربه بدون سنجش‌گرا»"
       },
       "orthography": {
         "pass": true,
@@ -130,7 +130,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/08-risograph-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/08-risograph-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «قدیمی» alone on last line of «بازار کتاب و پوسترِ قدیمی»\n  ⚠ orphan word «قدیمی» alone on last line of «بازار کتاب و پوسترِ قدیمی»"
       },
       "orthography": {
         "pass": true,
@@ -148,7 +148,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/09-luxury-calligraphy/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/09-luxury-calligraphy/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -166,7 +166,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/11-pattern-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/11-pattern-poster/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -184,7 +184,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/13-brutalist-typography/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/13-brutalist-typography/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -202,7 +202,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/14-neon-nights/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/14-neon-nights/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -220,7 +220,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/15-nastaliq-luxury/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/15-nastaliq-luxury/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -238,7 +238,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/16-memphis-pop/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/16-memphis-pop/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -256,7 +256,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/17-editorial-cover/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/17-editorial-cover/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -274,7 +274,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/18-isometric-week/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/18-isometric-week/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «گفت‌وگو» alone on last line of «شش روز در کنار سازندگان: از کا»"
       },
       "orthography": {
         "pass": true,
@@ -292,7 +292,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/19-gradient-symphony/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/19-gradient-symphony/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -310,7 +310,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/20-riso-voice/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/20-riso-voice/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -328,7 +328,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/21-jazz-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/21-jazz-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «نیمه‌شب» alone on last line of «سه‌گانه‌ی ساُندروم · بیاتِ اصف»"
       },
       "orthography": {
         "pass": true,
@@ -346,7 +346,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/22-persian-garden/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/22-persian-garden/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -364,7 +364,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/23-retro-cinema/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/23-retro-cinema/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -382,7 +382,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/24-derby-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/24-derby-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -400,7 +400,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/25-book-week/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/25-book-week/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -418,7 +418,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/26-tar-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/26-tar-night/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -436,7 +436,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/27-poetry-cafe/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/27-poetry-cafe/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -454,7 +454,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/28-grand-bazaar/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/28-grand-bazaar/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -472,7 +472,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/29-desert-lut/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/29-desert-lut/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -490,7 +490,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/30-hackathon/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/30-hackathon/design.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «نفره» alone on last line of «به‌همراهِ جامعه‌ی توسعه‌دهندگا»\n  ⚠ orphan word «WEEKEND» alone on last line of «48H BUILD · 6 TRACKS · 1 WEEKE»"
       },
       "orthography": {
         "pass": true,
@@ -508,7 +508,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/31-business-card-studio/design.html [1085x649]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/31-business-card-studio/design.html [1085x649]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -526,7 +526,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/32-business-card-cafe/design.html [1085x649]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/32-business-card-cafe/design.html [1085x649]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -544,7 +544,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/33-rollup-festival/design.html [1024x2400]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/33-rollup-festival/design.html [1024x2400]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -562,7 +562,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/34-street-banner/design.html [3000x600]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/34-street-banner/design.html [3000x600]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -580,7 +580,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/35-honey-label/design.html [945x1417]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/35-honey-label/design.html [945x1417]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -598,7 +598,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/36-sticker-sheet/design.html [1772x1181]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/36-sticker-sheet/design.html [1772x1181]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -616,7 +616,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/37-badge-speaker/design.html [1063x1417]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/37-badge-speaker/design.html [1063x1417]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -634,7 +634,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/38-badge-volunteer/design.html [1063x1417]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/38-badge-volunteer/design.html [1063x1417]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «داوطلب» alone on last line of «QRِ شیفت — ثبتِ ورود و خروجِ د»"
       },
       "orthography": {
         "pass": true,
@@ -652,7 +652,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-01.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-01.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «بعدی‌ات.» alone on last line of «سریِ کاروسل — پنج تله‌ای که طر»"
       },
       "orthography": {
         "pass": true,
@@ -670,7 +670,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-02.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-02.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -688,7 +688,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-03.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-03.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean\n  ⚠ orphan word «است.» alone on last line of ««می شود»، «خانه ها» و «کتابِ م»"
       },
       "orthography": {
         "pass": true,
@@ -706,7 +706,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-04.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-04.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
@@ -724,7 +724,7 @@
     "checks": {
       "design": {
         "pass": true,
-        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-05.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean"
+        "output": "design check: PASS — /home/z/my-project/persian-graphic-designer/examples/agent-generated/10-carousel/slide-05.html [1080x1350]\n  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, shape/escape/single-line/label clean"
       },
       "orthography": {
         "pass": true,
