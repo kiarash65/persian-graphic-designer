@@ -58,6 +58,9 @@ the review log in `tests/reports/<design>-review.md`.
 
 ## 4. Delivery gate (all must pass)
 
+- [ ] Consultant block written per `references/engagement/CONSULTANT_REVIEW.md`
+      (element-level items with 🔴🟡🟢 + «بعدی چه؟»); for repo samples it must
+      pass `check_consultant_review.py`
 - [ ] Both scorecards ≥ 35/50 (visual is authoritative)
 - [ ] 0 blockers, 0 majors open
 - [ ] Orthography + dimension + RTL checks pass

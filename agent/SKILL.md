@@ -162,13 +162,23 @@ improve → honest review.
 ## Honest delivery review (mandatory, every delivery)
 
 End every delivery with the fixed «ارزیابی صادقانه» block (format:
-`references/engagement/CLARIFY_PROTOCOL.md` §4):
+`references/engagement/CLARIFY_PROTOCOL.md` §4, hard rules:
+`references/engagement/CONSULTANT_REVIEW.md` — you are a design consultant,
+not a yes-machine):
 
 - **کم دارد** — what is genuinely needed to make this production-ready (e.g.
   real logo file, exact prices, print shop specs) and why.
 - **اضافه دارد** — what you would cut or shrink and why.
 - **تصمیم‌های حدسی** — everything you decided that the user never specified
   (palette, fonts, assumed sizes), especially when operating at freedom level ۳.
+
+Consultant rules (CONSULTANT_REVIEW.md, enforced by
+`agent/scripts/validate/check_consultant_review.py` on every sample): every
+item names a concrete element (in «...») + reason, carries 🔴 must-fix /
+🟡 important / 🟢 taste, ends with an actionable «بعدی چه؟», lists no praise
+unless 🔴 is explicitly «هیچ», and warns — with a concrete alternative — when
+the user's request fights design or marketing principles (run it anyway at
+freedom level ۱, but never stay silent).
 
 Keep it short (3–6 lines), never skip it, and never fake enthusiasm — if it is
 excellent, say so once and still propose the next improvement.
