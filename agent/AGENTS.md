@@ -10,7 +10,7 @@ engine never calls an LLM API directly — it only needs: Python 3.10+, Playwrig
 
 ```
 SKILL.md                  ← main skill (router): read this first
-agent/skills/                   ← 14 specialist skills, each with its own SKILL.md
+agent/skills/                   ← 20 specialist skills, each with its own SKILL.md
 engine/                   ← brief, composition, typography, rendering, export,
                             quality, brand modules (documentation + templates)
 references/               ← style library (42 styles), typography, RTL,
