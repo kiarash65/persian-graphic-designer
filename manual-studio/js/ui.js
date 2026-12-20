@@ -12,7 +12,7 @@ const App = () => window.App;
 const MENUS = {
   'پرونده': [
     ['سند جدید…', 'از پنل سند یا صفحه شروع', () => $('dlg-doc').showModal()],
-    ['قالب‌های آماده…', '۲۳ پلت در ۵ دسته', () => openTemplatesDialog()],
+    ['قالب‌های آماده…', '۲۸ پلت در ۷ دسته', () => openTemplatesDialog()],
     ['باز کردن پروژه…', 'Ctrl+O', () => $('file-project').click()],
     ['ذخیره پروژه', 'Ctrl+S', () => App().saveProject(false)],
     ['ذخیره به نام…', '', () => App().saveProject(true)],

@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- SAMPLE 32 — Loyalty Business Card: «کافه‌ی کویر». نمونه — espresso/gold, loyalty stamps row. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>کارت ویزیت کافه‌ی کویر</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1085px; height: 649px; overflow: hidden; }
+  .canvas { position: relative; width: 1085px; height: 649px; overflow: hidden; }
+
+
+  body { width: 1085px; height: 649px; background: #2A1B12;
+    color: #F2E8D8; font-family: "Vazirmatn"; font-weight: 700; }
+  .cut { position: absolute; inset: 35px; border: 2px dashed rgba(201,146,46,0.5); }
+  .cutlabel { position: absolute; top: 44px; inset-inline-start: 60px;
+    font-size: 20px; color: #C9922E; background: #2A1B12; padding: 0 10px; }
+
+  .brand { position: absolute; top: 108px; inset-inline-start: 92px;
+    font-family: "Lalezar"; font-size: 88px; line-height: 1.2; color: #F2E8D8; }
+  .tag { position: absolute; top: 236px; inset-inline-start: 94px;
+    font-family: "Markazi Text"; font-weight: 700; font-size: 42px; color: #C9922E; }
+  .stamp-note { position: absolute; top: 330px; inset-inline-start: 94px;
+    font-size: 34px; color: #F2E8D8; }
+
+  .stamps { position: absolute; top: 400px; inset-inline-start: 92px; }
+  .addr { position: absolute; top: 512px; inset-inline-start: 94px;
+    font-size: 34px; color: #CBB79B; }
+
+  .side { position: absolute; top: 0; inset-inline-end: 0; width: 250px; height: 649px;
+    background: #1F130C; border-inline-start: 3px solid #C9922E; }
+  .cup { position: absolute; top: 210px; inset-inline-end: 75px; }
+  .wifi { position: absolute; top: 452px; inset-inline-end: 60px; width: 130px;
+    text-align: center; font-size: 30px; color: #C9922E; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="side"></div>
+  <div class="cut"></div>
+  <div class="cutlabel">خط برش — حاشیه ۳ میلی‌متر</div>
+  <div class="brand">کافه‌ی کویر</div>
+  <div class="tag">قهوه‌ی دمیِ تازه — هر روز از ساعت ۷</div>
+  <div class="stamp-note">فنجانِ ششم، مهمانِ ماست ☕</div>
+  <svg class="stamps" width="420" height="76" viewBox="0 0 420 76" aria-hidden="true">
+    <circle cx="38"  cy="38" r="30" fill="none" stroke="#C9922E" stroke-width="5"/>
+    <circle cx="118" cy="38" r="30" fill="none" stroke="#C9922E" stroke-width="5"/>
+    <circle cx="198" cy="38" r="30" fill="none" stroke="#C9922E" stroke-width="5"/>
+    <circle cx="278" cy="38" r="30" fill="none" stroke="#C9922E" stroke-width="5"/>
+    <circle cx="358" cy="38" r="30" fill="none" stroke="#C9922E" stroke-width="5"/>
+    <path d="M348 38 l7 8 14 -16" fill="none" stroke="#C9922E" stroke-width="6"/>
+  </svg>
+  <div class="addr">اصفهان، چهارباغِ بالا، سرِ کوچه‌ی گلستان — پلاک ۹</div>
+  <svg class="cup" width="100" height="100" viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="#C9922E" stroke-width="5"/>
+    <circle cx="50" cy="50" r="24" fill="#C9922E"/>
+    <path d="M84 40 q22 6 0 22" fill="none" stroke="#C9922E" stroke-width="5"/>
+  </svg>
+  <div class="wifi">وای‌فایِ آزاد</div>
+</div>
+
+</body>
+</html>

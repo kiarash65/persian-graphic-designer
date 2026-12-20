@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- SAMPLE 33 — Roll-up Banner (85x200cm): «جشنواره‌ی فیلم کوتاهِ دانش». نمونه — open-call hero, 3-day program, red CTA. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>رول‌آپ جشنواره‌ی فیلم کوتاه</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 2400px; overflow: hidden; }
+  .canvas { position: relative; width: 1024px; height: 2400px; overflow: hidden; }
+
+
+  body { width: 1024px; height: 2400px; background: #F7F4EC;
+    color: #1B2340; font-family: "Vazirmatn"; font-weight: 700; }
+  .top { position: absolute; top: 0; inset-inline: 0; height: 300px;
+    background: #1B2340; display: flex; align-items: center;
+    justify-content: space-between; padding: 0 64px; }
+  .top .t { font-family: "Lalezar"; font-size: 84px; color: #F7F4EC; }
+  .top .e { direction: ltr; font-family: "Zira Code"; font-weight: 700;
+    font-size: 26px; color: #9BA7D9; letter-spacing: 0.2em; }
+
+  .hero { position: absolute; top: 380px; inset-inline: 64px; }
+  .h1 { font-family: "Estedad"; font-weight: 900; font-size: 128px;
+    line-height: 1.25; color: #1B2340; }
+  .h1 b { color: #C42B1C; }
+  .h2 { margin-top: 24px; font-family: "Markazi Text"; font-weight: 700;
+    font-size: 56px; color: #4A5578; }
+
+  .reels { position: absolute; top: 1010px; inset-inline-start: 64px; }
+
+  .days { position: absolute; top: 1330px; inset-inline: 64px; }
+  .day { display: flex; align-items: baseline; gap: 22px; padding: 26px 0;
+    border-bottom: 3px solid #1B2340; }
+  .day .d { font-family: "Zira Code"; direction: ltr; font-weight: 700;
+    font-size: 44px; color: #C42B1C; min-width: 120px; }
+  .day .n { font-size: 46px; color: #1B2340; }
+  .day .n small { display: block; font-size: 34px; color: #4A5578; margin-top: 6px; }
+
+  .cta { position: absolute; top: 1900px; inset-inline: 64px; background: #C42B1C;
+    padding: 34px 40px 30px; }
+  .cta .c1 { font-family: "Lalezar"; font-size: 66px; color: #F7F4EC; }
+  .cta .c2 { font-size: 40px; color: #F3C9BC; margin-top: 6px; }
+
+  .foot { position: absolute; top: 2170px; inset-inline: 64px; }
+  .foot .fa { font-size: 40px; color: #1B2340; line-height: 1.9; }
+  .foot .en { direction: ltr; font-family: "Zira Code"; font-weight: 700;
+    font-size: 28px; color: #4A5578; letter-spacing: 0.18em; margin-top: 14px; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="top">
+    <span class="t">جشنواره‌ی فیلمِ کوتاهِ دانش</span>
+    <span class="e">EST. 1401</span>
+  </div>
+  <div class="hero">
+    <div class="h1">فراخوانِ آثارِ <b>۱۴۰۵</b></div>
+    <div class="h2">سه شبِ سینما — بخشِ داستانی، مستندِ کوتاه و انیمیشن</div>
+  </div>
+  <svg class="reels" width="896" height="240" viewBox="0 0 896 240" aria-hidden="true">
+    <circle cx="160" cy="120" r="104" fill="none" stroke="#1B2340" stroke-width="10"/>
+    <circle cx="160" cy="120" r="30" fill="#1B2340"/>
+    <circle cx="112" cy="72" r="16" fill="#1B2340"/><circle cx="208" cy="72" r="16" fill="#1B2340"/>
+    <circle cx="112" cy="168" r="16" fill="#1B2340"/><circle cx="208" cy="168" r="16" fill="#1B2340"/>
+    <rect x="330" y="70" width="500" height="100" fill="none" stroke="#C42B1C" stroke-width="8"/>
+    <path d="M330 70 h500 M366 70 v100 M402 70 v100 M438 70 v100 M474 70 v100 M510 70 v100 M546 70 v100 M582 70 v100 M618 70 v100 M654 70 v100 M690 70 v100 M726 70 v100 M762 70 v100 M798 70 v100" stroke="#C42B1C" stroke-width="6"/>
+  </svg>
+  <div class="days">
+    <div class="day"><span class="d">DAY 1</span><span class="n">گشایش و بخشِ داستانی<small>شش فیلمِ برگزیده + گفت‌وگو با کارگردان‌ها</small></span></div>
+    <div class="day"><span class="d">DAY 2</span><span class="n">مستندِ کوتاه و کارگاهِ تدوین<small>دو نوبتِ نمایش + کارگاهِ رایگان</small></span></div>
+    <div class="day"><span class="d">DAY 3</span><span class="n">انیمیشن و مراسمِ اختتامیه<small>اعلامِ برندگانِ سه بخش</small></span></div>
+  </div>
+  <div class="cta">
+    <div class="c1">مهلتِ ارسالِ آثار: ۳۱ تیر</div>
+    <div class="c2">فرمِ ثبت‌نام و آیین‌نامه در سایتِ جشنواره — ورود برای عموم آزاد است</div>
+  </div>
+  <div class="foot">
+    <div class="fa">دبیرخانه: تالارِ فرهنگ — دانشگاهِ فنی و حرفه‌ایِ شهر<br>
+      تلفن: ۰۲۱–۸۸۴۴۵۵۶۶ · ساعتِ اداری ۹ تا ۱۷</div>
+    <div class="en">SHORT FILM FEST · OPEN CALL 1405</div>
+  </div>
+</div>
+
+</body>
+</html>

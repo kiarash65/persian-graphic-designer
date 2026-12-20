@@ -10,15 +10,15 @@ engine never calls an LLM API directly — it only needs: Python 3.10+, Playwrig
 
 ```
 SKILL.md                  ← main skill (router): read this first
-agent/skills/                   ← 13 specialist skills, each with its own SKILL.md
+agent/skills/                   ← 14 specialist skills, each with its own SKILL.md
 engine/                   ← brief, composition, typography, rendering, export,
                             quality, brand modules (documentation + templates)
 references/               ← style library (42 styles), typography, RTL,
-                            composition, color, print references
+                            composition, color, print, engagement & marketing references
 fonts/                    ← bundled (license-verified) + local/incoming fonts,
                             catalog, licenses, specimens gallery
 scripts/                  ← runnable tooling (render, export, validate, fonts, qa)
-examples/                 ← 10 finished sample designs with QA reports
+examples/                 ← 38 finished sample designs with QA reports
 brands/                   ← brand profile system + sample profile
 tests/                    ← unit, rtl, fonts, visual tests + screenshots/reports
 docs/                     ← full documentation (EN + FA)
@@ -70,8 +70,12 @@ resolve paths relative to the repo root).
 
 When working inside this repo, agents must:
 
-- Follow `SKILL.md` workflow order: brief → direction → copy → typography →
-  build → render → inspect → refine → export.
+- Follow `SKILL.md` workflow order: clarify → brief → direction → copy →
+  typography → build → render → inspect → refine → export → honest review.
+- Clarify the mandate first when the request is ambiguous
+  (`references/engagement/CLARIFY_PROTOCOL.md`) — including the
+  creative-freedom question — and close every delivery with the honest
+  «کم دارد / اضافه دارد / تصمیم‌های حدسی» review.
 - Never put Persian text into AI image generation; typography is always real
   text in HTML/SVG.
 - Preserve user-provided facts verbatim; mark unknowns `【…】`.

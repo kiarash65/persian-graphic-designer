@@ -501,7 +501,7 @@ App.exportAs = function (fmt, scale = 2, area = 'canvas', transparent = false) {
 const TOOLS = [
   { id: 'select', icon: 'pointer', label: 'انتخاب (V)' },
   { sep: true },
-  { id: 'templates', icon: 'layout-grid', label: 'قالب‌های آماده — ۲۳ پلت' },
+  { id: 'templates', icon: 'layout-grid', label: 'قالب‌های آماده — ۲۸ پلت' },
   { id: 'rect', icon: 'square', label: 'مستطیل (R)' },
   { id: 'roundrect', icon: 'rounded', label: 'مستطیل گردگوشه' },
   { id: 'circle', icon: 'circle', label: 'دایره (O)' },

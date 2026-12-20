@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- SAMPLE 38 — Event Badge (90x120mm): volunteer badge with duties list, shift, amber role bar. نمونه — fictional summit. نمونه — رویداد خیالی. -->
+<html dir="rtl" lang="fa-IR">
+<head>
+<meta charset="utf-8">
+<title>بَج داوطلب سمینار</title>
+<link rel="stylesheet" href="../../../agent/engine/rendering/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1063px; height: 1417px; overflow: hidden; }
+  .canvas { position: relative; width: 1063px; height: 1417px; overflow: hidden; }
+
+
+  body { width: 1063px; height: 1417px; background: #FFFFFF;
+    color: #175E54; font-family: "Vazirmatn"; font-weight: 700; }
+
+  .slot { position: absolute; top: 74px; inset-inline-start: 451px; width: 160px;
+    height: 58px; border: 4px solid #9BB8B0; border-radius: 30px; }
+  .slotlabel { position: absolute; top: 148px; inset-inline: 0; text-align: center;
+    font-size: 22px; color: #4A6E66; }
+
+  .band { position: absolute; top: 224px; inset-inline: 0; height: 300px;
+    background: #175E54; display: flex; flex-direction: column;
+    justify-content: center; padding: 0 60px; }
+  .band .e { direction: ltr; font-family: "Zira Code"; font-weight: 700;
+    font-size: 24px; color: #A8CFC0; letter-spacing: 0.24em; }
+  .band .t { font-family: "Lalezar"; font-size: 74px; color: #FFFFFF;
+    margin-top: 12px; }
+  .band .d { font-size: 36px; color: #F2C94C; margin-top: 10px; }
+
+  .duties { position: absolute; top: 566px; inset-inline: 130px; }
+  .duties .h { font-family: "Lalezar"; font-size: 48px; color: #175E54;
+    border-bottom: 3px solid #175E54; padding-bottom: 8px; line-height: 1.4; }
+  .duties ul { margin-top: 16px; font-size: 34px; line-height: 1.9;
+    color: #2A4440; padding-inline-start: 40px; }
+
+  .name { position: absolute; top: 906px; inset-inline: 60px; text-align: center;
+    font-family: "Estedad"; font-weight: 900; font-size: 84px; line-height: 1.2;
+    color: #1B2340; }
+  .shift { position: absolute; top: 1022px; inset-inline: 60px; text-align: center;
+    font-size: 36px; color: #4A5578; }
+
+  .role { position: absolute; top: 1108px; inset-inline: 130px; height: 104px;
+    background: #B45309; display: flex; align-items: center; justify-content: center;
+    font-family: "Lalezar"; font-size: 62px; color: #FFFFFF; }
+
+  .qr { position: absolute; top: 1228px; inset-inline-start: 130px; }
+  .qrlabel { position: absolute; top: 1238px; inset-inline-end: 130px;
+    font-size: 28px; color: #4A5578; width: 430px; text-align: end; line-height: 1.5; }
+
+</style>
+</head>
+<body>
+
+<div class="canvas">
+  <div class="slot"></div>
+  <div class="slotlabel">ناحیه‌ی لق و پانچ — ۲۵ میلی‌متر از لبه</div>
+  <div class="band">
+    <span class="e">TEHRAN AI SUMMIT</span>
+    <span class="t">سمینارِ هوش مصنوعیِ تهران</span>
+    <span class="d">۰۷ آبان ۱۴۰۵ · تالارِ نیلوفر</span>
+  </div>
+  <div class="duties">
+    <div class="h">مسئولیت‌ها</div>
+    <ul>
+      <li>راهنماییِ مهمانان در سالن‌های ۱ و ۲</li>
+      <li>هماهنگیِ نوبت‌های پرسش و پاسخ</li>
+      <li>تماس با ستاد: داخلیِ ۲۱۴</li>
+    </ul>
+  </div>
+  <div class="name">سارا نیک‌بین</div>
+  <div class="shift">نوبتِ صبح — ۸ تا ۱۳</div>
+  <div class="role">داوطلب</div>
+  <svg class="qr" width="120" height="120" viewBox="0 0 120 120" aria-hidden="true">
+    <rect x="0" y="0" width="120" height="120" fill="#FFFFFF" stroke="#175E54" stroke-width="4"/>
+    <g fill="#175E54">
+      <rect x="14" y="14" width="26" height="26"/><rect x="80" y="14" width="26" height="26"/>
+      <rect x="14" y="80" width="26" height="26"/><rect x="48" y="48" width="12" height="12"/>
+      <rect x="66" y="62" width="12" height="12"/><rect x="48" y="84" width="12" height="12"/>
+      <rect x="84" y="84" width="12" height="12"/><rect x="62" y="14" width="8" height="8"/>
+      <rect x="14" y="62" width="8" height="8"/>
+    </g>
+  </svg>
+  <div class="qrlabel">QRِ شیفت — ثبتِ ورود و خروجِ داوطلب</div>
+</div>
+
+</body>
+</html>
