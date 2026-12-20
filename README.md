@@ -115,13 +115,16 @@ what's-missing / what's-extra review (`references/engagement/CLARIFY_PROTOCOL.md
 
 Understand the communication problem → design the visual solution → generate editable HTML/SVG → inspect the actual screenshot → refine. Hard rules: never put Persian text inside AI images; never invent facts (`【…】` placeholders); structural RTL; orthography enforced by code; QA reports embed raw tool output.
 
-- **19 specialist skills** — poster, social, infographic, persian-writing, rtl-design, typography, brand, art-direction, antialgorithm, svg-design, illustration, pattern-design, raster-editing, vector-editing, print, fonts, critique, image-generation, core.
+- **20 specialist skills** — poster, product (card/banner/label/badge), social, infographic, persian-writing, rtl-design, typography, brand, art-direction, antialgorithm, svg-design, illustration, pattern-design, raster-editing, vector-editing, print, fonts, critique, image-generation, core.
 - **430-family font catalog** (1,076 files): 71 OFL/GPL/Apache families with license files + 335 user-supplied collection families with honest `PROVENANCE.txt` — per-file Persian coverage validation, gallery, pairing engine, user-font importer.
 - **AntiAlgorithm** (adapted from mankidev/antialgorithm, MIT — see [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md)): seeds, move history, handmade roughening, SVG text/contrast checking. Modes OFF / BALANCED / FULL.
 - **38 finished samples** in `examples/agent-generated/` — each with its brief + raw QA output.
 
 **Slash commands:** `/poster` · `/persian-poster` · `/anti-algorithm` · `/font-manager` · `/design-review`
-When the user asks for questions first, exactly five — first one fixed:
+When the request is ambiguous the agent asks 3–5 questions in one message —
+two fixed (anti-algorithm + creative-freedom level) plus dynamic ones; with a
+complete brief or «سؤال نپرس» it skips questions and proceeds with declared
+assumptions. First fixed question:
 «می‌خواهی پوستر برخلاف الگوریتم‌ها و انتخاب‌های معمول طراحی شود؟»
 
 ---

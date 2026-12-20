@@ -5,7 +5,7 @@ Claude Code integration entry point for **persian-graphic-designer**.
 ## What this repo is
 
 A Persian-first professional graphic design system packaged as Agent Skills:
-14 specialist skills, a 42-style reference library, a license-verified Persian
+20 specialist skills, a 42-style reference library, a license-verified Persian
 font catalog (70+ families), an HTML/SVG rendering engine with export pipeline,
 RTL/bidi test tooling, a clarify-then-design engagement protocol with honest
 delivery reviews, and a screenshot-based design QA loop.
@@ -51,8 +51,10 @@ request text routes to the same skills via `SKILL.md`.
    `python3 agent/scripts/validate/check_orthography.py <html>` must pass.
 4. No invented facts. Placeholders are `【…】` and must be reported to the user.
 5. Engagement: clarify ambiguous requests before designing (freedom level
-   included) and end every delivery with the honest
-   «کم دارد / اضافه دارد / تصمیم‌های حدسی» review.
-5. Screenshot inspection is mandatory before delivery; keep before/after PNGs
+   included) and end every delivery with the consultant block
+   «کم دارد / اضافه دارد / تصمیم‌های حدسی / بعدی چه؟»
+   (references/engagement/CONSULTANT_REVIEW.md, gated by
+   `check_consultant_review.py`).
+6. Screenshot inspection is mandatory before delivery; keep before/after PNGs
    in `tests/agent/screenshots/` for revisions.
-6. Font licenses: bundle only `resources/fonts/open/**`; never commit `resources/fonts/local/`.
+7. Font licenses: bundle only `resources/fonts/open/**`; never commit `resources/fonts/local/`.
