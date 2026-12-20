@@ -39,6 +39,11 @@ Inspect the PNG at 100% and 33%. Score each 0–5 with a one-line reason:
 | Persian orthography | ZWNJ, ی/ک, digits, punctuation correct? |
 | RTL correctness | Parentheses/mixed-Latin correct? Nothing manually reversed? |
 
+For posters add these checks (rules: `references/composition/POSTER_PRINCIPLES.md`):
+blur test (what survives the blur = the hierarchy), negative-space budget
+(≥30%, minimalist ~60%), hero on a named thirds power-point with supporting
+elements at ~1/3 scale, exactly one CTA, headline ≥ 2× body size.
+
 Total /50. Below 35 = revise. Never award visual points because the HTML is valid.
 
 ## 3. Defect log & loop
@@ -53,6 +58,9 @@ the review log in `tests/reports/<design>-review.md`.
 
 ## 4. Delivery gate (all must pass)
 
+- [ ] Consultant block written per `references/engagement/CONSULTANT_REVIEW.md`
+      (element-level items with 🔴🟡🟢 + «بعدی چه؟»); for repo samples it must
+      pass `check_consultant_review.py`
 - [ ] Both scorecards ≥ 35/50 (visual is authoritative)
 - [ ] 0 blockers, 0 majors open
 - [ ] Orthography + dimension + RTL checks pass

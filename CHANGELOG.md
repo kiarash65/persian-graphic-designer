@@ -1,5 +1,30 @@
 # Changelog
 
+## v0.4.0 — product types, mechanical consultant gate, deeper QA
+
+- **Product types (samples 31–38)**: business cards ×2, roll-up, street banner,
+  honey label, die-cut sticker sheet, event badges ×2 — each with brief, QA
+  report, screenshot and a consultant review; mirrored as 7 Studio templates.
+- **Visual fixes (before/after evidence in tests/agent/screenshots/)**: 35
+  honey label (single-line weight chip, 5 complete legal rows, detached
+  barcode zone), 36 sticker sheet (Ø45 circles with documented fit math,
+  vertically centered), 31 studio card (LTR island under the band + slogan
+  orphan), 33 roll-up (header orphan + footer clipping the CTA), 24 (لیست→لیگ
+  typo), Studio label-honey/sticker-trio templates rebuilt to match.
+- **check_design v2 — six new mechanical checks** (text-over-shape, escape-
+  container, sibling-shape overlap, data-single-line wrap, orphan-word warning,
+  legal-label completeness) with 7 negative fixtures + tests proving each gate
+  fails on broken input; 41/41 samples pass.
+- **Consultant role made real**: CONSULTANT_REVIEW.md rules, per-sample
+  consultant-review.md ×38, check_consultant_review.py gate in CI and
+  test-all; 5 negative tests. No-praise rule: «عالی شد» only with 🔴=هیچ.
+- **Clarify protocol unified**: 3–5 questions (two fixed: anti-algorithm +
+  freedom), fast mode («سؤال نپرس»/complete brief), testable decision mirror
+  + behavioral tests.
+- **Docs reconciled with reality**: 20 skills (was 14/19 in different files),
+  large-format dpi truth (roll-up ≈31dpi, banner ≈13dpi — vector text, deliver
+  vector PDF), sticker Ø45, duplicate numbering fixed.
+
 ## v0.3.0 — Manual Studio v2: 23-plate template library and a faster workflow
 
 - **Template library rebuilt**: 23 ready-made Persian plates in 5 categories —

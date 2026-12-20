@@ -53,7 +53,7 @@ python3 agent/scripts/render/render_design.py examples/agent-generated/13-brutal
 
 ---
 
-## 🎨 نمایشگاه — ۳۰ نمونه‌ی کامل، یک موتور
+## 🎨 نمایشگاه — ۳۸ نمونه‌ی کامل، یک موتور
 
 📖 **گالری کامل — همه‌ی نمونه‌های ایجنت + گالری ۳۰ پوستری:** [examples/GALLERY.md](examples/GALLERY.md)
 
@@ -85,6 +85,24 @@ python3 agent/scripts/render/render_design.py examples/agent-generated/13-brutal
 
 → هر ده نمونه — از جمله هفته‌ی کتاب (۲۵)، شبِ تار (۲۶)، کافه‌ی شعر (۲۷) و بازارِ بزرگ (۲۸): [examples/GALLERY.md](examples/GALLERY.md)
 
+### محصولات چاپی (۳۱–۳۸) — کارت ویزیت، بنر، لیبل، بَج رویداد
+
+چهار نوعِ محصولِ واقعی با انضباطِ تولید: مقیاسِ تایپ بر اساس **فاصله‌ی دید**،
+bleed و خطِ برش در کارت‌ها، فیلدهایِ اجباریِ قانونیِ لیبلِ غذاییِ ایران با
+جای‌نگهدارِ صادقانه‌ی «【…】»، و نوارِ رنگِ نقش در بَج‌ها. رفتارِ ایجنت هم ارتقا
+یافت: **اوّل سؤال می‌پرسد** (هدف، مخاطب و سطحِ آزادیِ عمل) مگر درخواستِ کاملاً
+روشن باشد، فکرِ مارکتینگ می‌کند، و هر تحویل را با «ارزیابیِ صادقانه» (چه چیزی
+کم دارد / اضافه دارد) می‌بندد (`references/engagement/CLARIFY_PROTOCOL.md`).
+
+| | |
+| --- | --- |
+| **کارت ویزیت استودیو طراوت (۳۱)** — ۸۵×۴۸mm @300dpi با bleed و خطِ برش | **رول‌آپ جشنواره (۳۳)** — ۸۵×۲۰۰cm، فاصله‌ی دید ۱٫۵–۳ متر |
+| ![card](examples/agent-generated/31-business-card-studio/screenshot.png) | ![rollup](examples/agent-generated/33-rollup-festival/screenshot.png) |
+| **لیبل عسل ماهور (۳۵)** — لیبلِ غذاییِ ۸۰×۱۲۰mm با فیلدهای قانونی | **بَج سخنران (۳۷)** — بَجِ ۹۰×۱۲۰mm با نوارِ نقش و QR |
+| ![label](examples/agent-generated/35-honey-label/screenshot.png) | ![badge](examples/agent-generated/37-badge-speaker/screenshot.png) |
+
+→ هر هشت نمونه — از جمله کارتِ وفاداریِ کافه (۳۲)، بنرِ خیابانی (۳۴)، برگِ برچسب (۳۶) و بَجِ داوطلب (۳۸): [examples/GALLERY.md](examples/GALLERY.md)
+
 | ایجنت (محصول A) | استودیو (محصول B) |
 | --- | --- |
 | ![agent](examples/agent-generated/01-typography-poster/screenshot.png) | ![studio](tests/manual-studio/screenshots/06-project-reopened.png) |
@@ -96,13 +114,15 @@ python3 agent/scripts/render/render_design.py examples/agent-generated/13-brutal
 
 فهم مسئله‌ی ارتباطی → حل بصری → تولید HTML/SVG قابل‌ویرایش → دیدن اسکرین‌شات واقعی → اصلاح. قواعد سخت: هیچ متن فارسی داخل تصویر AI؛ هیچ واقعیتِ ساخته‌ای (`【…】`)؛ RTL ساختاری؛ املای فارسی با کد؛ گزارش QA با خروجی خام ابزارها.
 
-- **۱۹ اسکیل تخصصی** — پوستر، سوشال، اینفوگرافیک، نگارش فارسی، RTL، تایپوگرافی، برند، کارگردانی هنری، antialgorithm، svg-design، illustration، pattern-design، raster-editing، vector-editing، چاپ، فونت، نقد، تولید تصویر، هسته.
+- **۲۰ اسکیل تخصصی** — پوستر، محصول (کارت/بنر/لیبل/بَج)، سوشال، اینفوگرافیک، نگارش فارسی، RTL، تایپوگرافی، برند، کارگردانی هنری، antialgorithm، svg-design، illustration، pattern-design، raster-editing، vector-editing، چاپ، فونت، نقد، تولید تصویر، هسته.
 - **کاتالوگ ۴۳۰ خانواده فونت** (۱٬۰۷۶ فایل): ۷۱ خانواده OFL/GPL/Apache با فایل مجوز + ۳۳۵ خانواده کلکسیون کاربر با `PROVENANCE.txt` صادقانه — راستی‌آزمایی پوشش فارسیِ تک‌فایل، گالری، موتور جفت‌فونت، ایمپورت‌کننده فونت کاربر.
 - **AntiAlgorithm** (اقتباس از mankidev/antialgorithm، MIT — [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md)): seed، تاریخچه‌ی حرکت‌ها، roughening دست‌ساز، چک متن/کنتراست SVG. حالت‌های OFF / BALANCED / FULL.
-- **۳۰ نمونه‌ی کامل** در `examples/agent-generated/` — هرکدام با brief و گزارش خام QA.
+- **۳۸ نمونه‌ی کامل** در `examples/agent-generated/` — هرکدام با brief و گزارش خام QA.
 
 **دستورها:** `/poster` · `/persian-poster` · `/anti-algorithm` · `/font-manager` · `/design-review`
-وقتی کاربر پرسش بخواهد: دقیقاً پنج سؤال — اولی ثابت:
+درخواستِ مبهم → ۳ تا ۵ سؤال در یک پیام — دو سؤالِ ثابت (ضدالگوریتم + سطحِ
+آزادی عمل) و بقیه‌ی پویا؛ برiefِ کامل یا «سؤال نپرس» → بدونِ پرسش با فرض‌های
+اعلام‌شده. سؤالِ ثابتِ اول:
 «می‌خواهی پوستر برخلاف الگوریتم‌ها و انتخاب‌های معمول طراحی شود؟»
 
 ---
@@ -140,8 +160,8 @@ python3 agent/scripts/render/render_design.py examples/agent-generated/13-brutal
 | --- | --- |
 | pytest (یونیت + فونت) | ۲۱/۲۱ |
 | کیس‌های استرس RTL رندرشده | ۱۲/۱۲ + بازبینی بصری |
-| دروازه‌ی بصری (طراحی + املا + RTL روی همه‌ی نمونه‌ها، با کاروسل) | ۳۳/۳۳ چک |
-| QA پوسترها (گالری + همه‌ی نمونه‌های ایجنت با چک زنده) | ۵۸/۵۸ |
+| دروازه‌ی بصری (طراحی + املا + RTL روی همه‌ی نمونه‌ها، با کاروسل) | ۴۱/۴۱ چک |
+| QA پوسترها (گالری + همه‌ی نمونه‌های ایجنت با چک زنده) | ۶۶/۶۶ |
 | **GUI استودیو** (Playwright با مرورگر واقعی، روی runner ویندوز هم) | **۲۱/۲۱ گام، صفر خطای کنسول** |
 | اعتبارسنجی کاتالوگ فونت | PASS — ۱٬۰۷۶ فایل / ۴۳۰ خانواده |
 

@@ -28,7 +28,9 @@ ROOT = _repo_root()
 PROBE_JS = r"""
 () => {
   const res = { canvas: null, bodyScroll: null, overflow: [], clipped: [],
-                overlaps: [], brokenImages: [], tinyFonts: [] };
+                overlaps: [], brokenImages: [], tinyFonts: [],
+                shapeText: [], escape: [], shapeShape: [], singleLine: [],
+                orphans: [], label: [] };
   const W = document.documentElement.clientWidth, H = document.documentElement.clientHeight;
   res.canvas = [W, H];
   res.bodyScroll = [document.documentElement.scrollWidth, document.documentElement.scrollHeight];
@@ -87,6 +89,150 @@ PROBE_JS = r"""
       }
     }
   }
+  // ---------- extended layout checks (v2) ----------
+  // legend: data-qa-decor / data-qa-allow-overlap exempt an element from
+  // overlap checks; data-single-line asserts one text line; data-label-check
+  // + data-field=<key> enable the legal-label completeness check.
+  const tag = e => (e.className && e.className.toString().trim().slice(0, 30)) || e.tagName.toLowerCase();
+  const interArea = (a, b) => {
+    const x = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left));
+    const y = Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+    return x * y;
+  };
+  const rectIn = (inner, outer, tol) => inner.left >= outer.left - tol &&
+      inner.right <= outer.right + tol && inner.top >= outer.top - tol &&
+      inner.bottom <= outer.bottom + tol;
+  // a "solid shape" = HTML element with an >=85% opaque flat background
+  const isSolidShape = e => {
+    if (e.hasAttribute('data-qa-decor') || e.hasAttribute('data-qa-allow-overlap')) return false;
+    if (e.closest('[data-qa-decor]')) return false;
+    const cs = getComputedStyle(e);
+    if ((cs.backgroundImage || 'none') !== 'none') return false;
+    const c = parse(cs.backgroundColor);
+    if (!c || (c[3] !== undefined && c[3] < 0.85)) return false;
+    const r = e.getBoundingClientRect();
+    return r.width > 8 && r.height > 8;
+  };
+  const shapes = els.filter(isSolidShape);
+  const freeText = textEls.filter(t => !t.closest('[data-qa-allow-overlap]'));
+
+  // union box of the actual glyph rects (element rects include line leading,
+  // which falsely overlaps shapes under tall line boxes)
+  const glyphBox = t => {
+    const rg = document.createRange(); rg.selectNodeContents(t);
+    const rs = [...rg.getClientRects()].filter(r => r.width > 2 && r.height > 2);
+    if (!rs.length) return t.getBoundingClientRect();
+    let L = Infinity, T = Infinity, R = -Infinity, B = -Infinity;
+    for (const r of rs) {
+      L = Math.min(L, r.left); T = Math.min(T, r.top);
+      R = Math.max(R, r.right); B = Math.max(B, r.bottom);
+    }
+    return { left: L, top: T, right: R, bottom: B, width: R - L, height: B - T };
+  };
+
+  // 1+2 — text partially over a solid shape it doesn't belong to
+  for (const t of freeText) {
+    const tr = glyphBox(t);
+    const ta = tr.width * tr.height;
+    if (ta <= 0) continue;
+    for (const s of shapes) {
+      if (s.contains(t) || t.contains(s)) continue;
+      const sr = s.getBoundingClientRect();
+      const ia = interArea(tr, sr);
+      if (ia / ta < 0.06) continue;                    // grazing
+      if (rectIn(tr, sr, 3)) continue;                 // fully inside = container
+      res.shapeText.push({ text: t.textContent.trim().slice(0, 30),
+        shape: tag(s), ratio: +(ia / ta).toFixed(2) });
+      break;                                           // one report per text block
+    }
+  }
+  // 2b — text sticking out of its nearest solid ancestor (its container).
+  // Uses the actual glyph rects (Range), since a block's own rect stays
+  // parent-sized even when its glyphs overflow (e.g. nowrap).
+  for (const t of freeText) {
+    let a = t.parentElement, box = null, who = null;
+    while (a && a !== document.body) {
+      if (isSolidShape(a)) { box = a.getBoundingClientRect(); who = tag(a); break; }
+      a = a.parentElement;
+    }
+    if (!box) continue;
+    const rg = document.createRange(); rg.selectNodeContents(t);
+    const glyphs = [...rg.getClientRects()].filter(r => r.width > 2 && r.height > 2);
+    if (glyphs.length && glyphs.some(g => !rectIn(g, box, 3)))
+      res.escape.push({ text: t.textContent.trim().slice(0, 30), container: who });
+  }
+  // 3 — sibling solid shapes overlapping each other
+  const byParent = new Map();
+  for (const s of shapes) {
+    const key = s.parentElement;
+    if (!byParent.has(key)) byParent.set(key, []);
+    byParent.get(key).push(s);
+  }
+  for (const list of byParent.values()) {
+    for (let i = 0; i < list.length; i++)
+      for (let j = i + 1; j < list.length; j++) {
+        const a = list[i].getBoundingClientRect(), b = list[j].getBoundingClientRect();
+        const ia = interArea(a, b);
+        if (ia <= 0) continue;
+        const minA = Math.min(a.width * a.height, b.width * b.height);
+        if (ia > 0.25 * minA)
+          res.shapeShape.push({ a: tag(list[i]), b: tag(list[j]), ratio: +(ia / minA).toFixed(2) });
+      }
+  }
+  // 4 — data-single-line elements that wrapped
+  for (const e of document.querySelectorAll('[data-single-line]')) {
+    const rg = document.createRange(); rg.selectNodeContents(e);
+    const tops = new Set([...rg.getClientRects()].map(r => Math.round(r.top / 6)));
+    if (tops.size > 1)
+      res.singleLine.push({ text: e.textContent.trim().slice(0, 30), lines: tops.size });
+  }
+  // 5 — orphan word alone on the last line of a wrapped paragraph (warning)
+  for (const t of freeText) {
+    if (t.matches('[data-single-line],[data-qa-allow-orphan]')) continue;
+    try {
+      const node = t.firstChild;
+      if (!node || node.nodeType !== 3) continue;      // plain text nodes only
+      const data = node.data;
+      const tokens = data.trim().split(/\s+/).filter(Boolean);
+      if (tokens.length < 3) continue;
+      const all = document.createRange(); all.selectNodeContents(t);
+      const lineTops = new Set([...all.getClientRects()].filter(r => r.height > 2).map(r => Math.round(r.top / 6)));
+      if (lineTops.size < 2) continue;                 // single line: no orphan
+      const last = tokens[tokens.length - 1], prev = tokens[tokens.length - 2];
+      const p1 = data.lastIndexOf(last);
+      const p0 = data.lastIndexOf(prev, Math.max(0, p1 - 1));
+      if (p0 < 0 || p1 < 0) continue;
+      const r1 = document.createRange(), r0 = document.createRange();
+      r1.setStart(node, p1); r1.setEnd(node, p1 + last.length);
+      r0.setStart(node, p0); r0.setEnd(node, p0 + prev.length);
+      const a1 = r1.getClientRects()[0], a0 = r0.getClientRects()[0];
+      if (a1 && a0 && Math.abs(a1.top - a0.top) > 6)
+        res.orphans.push({ text: data.trim().slice(0, 30), word: last });
+    } catch (e) { /* never let one element kill the probe */ }
+  }
+  // 6 — legal label fields present AND fully visible
+  const LABEL_FIELDS = ['weight', 'ingredients', 'license', 'producer', 'origin', 'dates', 'barcode'];
+  for (const root of document.querySelectorAll('[data-label-check]')) {
+    for (const f of LABEL_FIELDS) {
+      const el = root.querySelector(`[data-field="${f}"]`);
+      if (!el) { res.label.push({ field: f, issue: 'missing' }); continue; }
+      const r = el.getBoundingClientRect();
+      if (r.width < 4 || r.height < 4) { res.label.push({ field: f, issue: 'empty' }); continue; }
+      if (r.left < -1 || r.top < -1 || r.right > W + 1 || r.bottom > H + 1)
+        res.label.push({ field: f, issue: 'outside-canvas' });
+      const pts = [[r.left + r.width / 2, r.top + r.height / 2],
+                   [Math.min(r.left + 8, r.right - 8), Math.min(r.top + 8, r.bottom - 8)],
+                   [Math.max(r.right - 8, r.left + 8), Math.max(r.bottom - 8, r.top + 8)]];
+      for (const [px, py] of pts) {
+        const hit = document.elementFromPoint(px, py);
+        if (hit && !el.contains(hit) && !hit.contains(el)) {
+          res.label.push({ field: f, issue: 'covered', by: tag(hit) });
+          break;
+        }
+      }
+    }
+  }
+
   // font status — only (family, weight) pairs actually used by computed styles
   const used = new Set();
   for (const e of els) {
@@ -235,6 +381,19 @@ def main() -> int:
         defects.append(f"clipped text: «{c['text']}» scrollH {c['scrollH']} > visible {c['clientH']}")
     for o in res["overlaps"]:
         defects.append(f"text overlap ({o['ratio']}): «{o['a']}» vs «{o['b']}»")
+    for o in res.get("shapeText", []):
+        defects.append(f"text partially over solid shape ({o['ratio']}): "
+                       f"«{o['text']}» on {o['shape']} — contain it or move it")
+    for o in res.get("escape", []):
+        defects.append(f"text escapes its container: «{o['text']}» out of {o['container']}")
+    for o in res.get("shapeShape", []):
+        defects.append(f"solid shapes overlap ({o['ratio']}): {o['a']} vs {o['b']} "
+                       f"(decorative? mark data-qa-decor)")
+    for o in res.get("singleLine", []):
+        defects.append(f"[data-single-line] wrapped to {o['lines']} lines: «{o['text']}»")
+    for o in res.get("label", []):
+        extra = f" (covered by {o['by']})" if o.get("by") else ""
+        defects.append(f"label field «{o['field']}»: {o['issue']}{extra}")
     for b in res["brokenImages"]:
         defects.append(f"broken image: {b}")
     unloaded = [f for f in res["fonts"] if f["status"] != "loaded"]
@@ -256,10 +415,16 @@ def main() -> int:
                 print(f"print dpi: {dpi:.0f} ✓")
 
     out = {"file": str(html_path), "canvas": [W, H], "pass": not defects,
-           "defects": defects, "details": {
+           "defects": defects,
+           "warnings": [f"orphan word «{o['word']}» alone on last line of «{o['text']}»"
+                        for o in res.get("orphans", [])],
+           "details": {
                "overflow": res["overflow"], "clipped": res["clipped"],
                "overlaps": res["overlaps"], "contrast": res["contrast"],
-               "fonts": res["fonts"], "persianProbe": res["persianProbe"]}}
+               "fonts": res["fonts"], "persianProbe": res["persianProbe"],
+               "shapeText": res.get("shapeText", []), "escape": res.get("escape", []),
+               "shapeShape": res.get("shapeShape", []), "singleLine": res.get("singleLine", []),
+               "orphans": res.get("orphans", []), "label": res.get("label", [])}}
     if args.json:
         print(json.dumps(out, ensure_ascii=False, indent=2))
     else:
@@ -267,7 +432,10 @@ def main() -> int:
         for d in defects:
             print(f"  ✗ {d}")
         if not defects:
-            print("  ✓ dimensions, fonts, overflow, clipping, overlap, contrast clean")
+            print("  ✓ dimensions, fonts, overflow, clipping, overlap, contrast, "
+                  "shape/escape/single-line/label clean")
+        for w in out.get("warnings", []):
+            print(f"  ⚠ {w}")
     return 0 if out["pass"] else 1
 
 

@@ -3,9 +3,11 @@
 هر تصویر یک **رندر واقعی از موتور خود مخزن** است (نه موکاپ): طرح HTML، 
 اسکرین‌شات ۲× با `render_design.py`، و گزارش خام QA کنارش. 
 همه‌ی نمونه‌ها از اعتبارسنج‌های طراحی/املا/RTL می‌گذرند — آخرین اجرا: 
-poster_qa **۵۸/۵۸**، دروازه‌ی بصری **۳۳/۳۳**.
+poster_qa **۶۶/۶۶**، دروازه‌ی بصری **۴۱/۴۱**، گیتِ ارزیابیِ مشاور **۳۸/۳۸**،
+تست‌های واحد **۳۰/۳۰** (شامل ۷ negative testِ گیت‌های جدید و ۵ negative testِ
+مشاور).
 
-**۲۹ نمونه‌ی تصویری + کاروسل ۵ اسلایدی** — نمونه: [`poster-030/qa-report.json`](gallery/poster-030/qa-report.json)
+**۳۷ نمونه‌ی تصویری + کاروسل ۵ اسلایدی** — نمونه: [`poster-030/qa-report.json`](gallery/poster-030/qa-report.json)
 
 فونت‌ها از کاتالوگ ۴۳۰ خانواده، الگوها از مولدهای رویه‌ای مخزن.
 
@@ -32,6 +34,20 @@ poster_qa **۵۸/۵۸**، دروازه‌ی بصری **۳۳/۳۳**.
 | **هفته‌ی کتاب و نشر (۲۵)** — *نوارِ عنابیِ نستعلیق + کادرهای آمار + قفسه‌ی واقعیِ هشت عطفِ عمودی — Gulzar + Markazi؛ عنابی/کاغذ*<br>![25-book-week](agent-generated/25-book-week/screenshot.png) | **شبِ تار و سه‌تار (۲۶)** — *کنسرتِ سنتی؛ سازِ انتزاعی SVG در هاله‌ی رادیال + تیترِ Aref Ruqaa + توصیفِ Gulzar؛ نیلیِ شب/طلایی*<br>![26-tar-night](agent-generated/26-tar-night/screenshot.png) |
 | **کافه‌ی شعر (۲۷)** — *فنجانِ خط‌خطی + غزلِ اوّلِ حافظ در نستعلیقِ بزرگ با ارجاع — Lalezar + Blaka + Gulzar؛ سبزِ تخته/گچ*<br>![27-poetry-cafe](agent-generated/27-poetry-cafe/screenshot.png) | **بازارِ بزرگِ تهران (۲۸)** — *مسیرِ نقطه‌چینِ پیاده بین سه سرا + کمربندِ گِرِه‌چینیِ هشت‌پر — B Titr + B Lotus؛ شنی/سرمه‌ای/آجری*<br>![28-grand-bazaar](agent-generated/28-grand-bazaar/screenshot.png) |
 | **کویرِ لوت (۲۹)** — *پوستر سفرِ میانه‌ی قرن؛ خورشیدِ سه‌حلقه‌ای + پنج موجِ ماسه‌ی لایه‌لایه — Lalezar + Bebas Neue؛ شنیِ پنج‌سایه/خورشیدِ سرخ*<br>![29-desert-lut](agent-generated/29-desert-lut/screenshot.png) | **هک‌آتهونِ تهران (۳۰)** — *تِکِ شبِ نئون؛ هاله‌ی فیروزه‌ای/سرخابی + شبکه + کارتِ برنامه + تیترِ گرادیانی — Estedad 900 + Zira Code*<br>![30-hackathon](agent-generated/30-hackathon/screenshot.png) |
+
+## محصولات چاپی (۳۱–۳۸) — کارت ویزیت · بنر · لیبل · بَج
+
+چهار نوعِ محصولِ واقعی با قواعدِ تولید: مقیاسِ تایپ بر اساس **فاصله‌ی دید**
+(کارتِ دست‌به‌دست، لیبلِ قفسه، بَجِ ورودی، بنرِ خیابانی)، bleed و خطِ برش در
+کارت‌ها، فیلدهایِ اجباریِ قانونیِ لیبلِ غذاییِ ایران با جای‌نگهدارِ صادقانه‌ی
+«【…】»، و نوارِ رنگِ نقش در بَج‌ها. مرجع: `agent/skills/product-design/SKILL.md`.
+
+| | |
+| --- | --- |
+| **کارت ویزیت استودیو طراوت (۳۱)** — *۸۵×۴۸mm @300dpi + bleed؛ نوارِ سبز، خطِ برش، تماسِ کامل — Estedad/Lalezar*<br>![31-business-card-studio](agent-generated/31-business-card-studio/screenshot.png) | **کارت ویزیت کافه‌ی کویر (۳۲)** — *کارتِ وفاداری: مُهرِ فنجانِ ششم + پشتِ ساده — اسپرسو/طلایی*<br>![32-business-card-cafe](agent-generated/32-business-card-cafe/screenshot.png) |
+| **رول‌آپ جشنواره (۳۳)** — *۸۵×۲۰۰cm؛ فاصله‌ی دید ۱٫۵–۳م؛ hero فراخوان + برنامه‌ی سه‌روزه + CTA سرخ*<br>![33-rollup-festival](agent-generated/33-rollup-festival/screenshot.png) | **بنر خیابانی افتتاحیه (۳۴)** — *۶۰۰×۱۲۰cm؛ فاصله‌ی دید ۵–۳۰م؛ یک پیام + یک CTA + یک شماره*<br>![34-street-banner](agent-generated/34-street-banner/screenshot.png) |
+| **لیبل عسل ماهور (۳۵)** — *۸۰×۱۲۰mm؛ فیلدهای قانونیِ ایران با «【…】» + ناحیه‌ی بارکد*<br>![35-honey-label](agent-generated/35-honey-label/screenshot.png) | **برگِ برچسبِ دایره‌ای (۳۶)** — *۱۵۰×۱۰۰mm؛ سه دایره‌ی Ø۵۰ با خطِ برش — راند/مهر/قصه*<br>![36-sticker-sheet](agent-generated/36-sticker-sheet/screenshot.png) |
+| **بَج سخنران (۳۷)** — *۹۰×۱۲۰mm؛ لق + قابِ عکس + نوارِ نقشِ فیروزه‌ای + QR*<br>![37-badge-speaker](agent-generated/37-badge-speaker/screenshot.png) | **بَج داوطلب (۳۸)** — *مسئولیت‌ها و نوبت روی خودِ بَج؛ نوارِ نقشِ عسلی*<br>![38-badge-volunteer](agent-generated/38-badge-volunteer/screenshot.png) |
 
 ## نمونه‌های پایه (۰۱–۱۲)
 

@@ -7,7 +7,10 @@ license: MIT
 # Poster Design
 
 A poster must communicate in 3 seconds at 3 meters. Everything serves one
-visual idea.
+visual idea. The full rule set — hierarchy, thirds/power-point placement,
+negative-space budget, type scale, figure-ground, common mistakes — lives in
+`references/composition/POSTER_PRINCIPLES.md` (research-backed). Read it for
+the *why* before composing; this file is the workflow.
 
 ## Decision sequence
 
@@ -15,6 +18,9 @@ visual idea.
    Each has a different information load (see `references/composition/POSTER_INFO_MAP.md`).
 2. **Dominant idea** — pick ONE: a word set huge, a shape, an image, a metaphor.
    Posters fail when the headline and the image compete for the same slot.
+   Name the placement precisely: the hero sits on a thirds power-point, the
+   supporting elements run ~1/3 of its scale, 30–40% of the canvas stays
+   negative space (POSTER_PRINCIPLES §2–3, §6).
 3. **Format** — print A-series (`skills/print-design/SKILL.md` for bleed/marks)
    or digital (default 1080×1350; wall displays often 1080×1920).
 
@@ -48,7 +54,9 @@ unknown fields `【تاریخ؟】` and tell the user.
 
 - Pair one display + one text font (`scripts/fonts/pairing.py --use posters`).
 - 1 background + 1 dominant + 1 accent color max.
-- Test readability: render, then view the PNG at 25% zoom — title must still read.
+- Test readability: render, then view the PNG at 25% zoom — title must still
+  read. Run the blur test too (POSTER_PRINCIPLES §4): blur the render; whatever
+  survives is your hierarchy — if it is not what you meant, redo the composition.
 
 ## Print notes
 

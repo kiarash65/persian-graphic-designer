@@ -51,6 +51,8 @@ jobs:
 
       - name: Visual gate over agent samples + gallery
         run: python tests/agent/visual/run_visual_checks.py
+      - name: Consultant review gate (38 samples)
+        run: python agent/scripts/validate/check_consultant_review.py --all
 
       - name: Poster QA over all 30 gallery posters
         run: python tests/agent/posters/poster_qa.py

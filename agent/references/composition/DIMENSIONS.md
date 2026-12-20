@@ -26,6 +26,25 @@ All sizes in CSS pixels at 1x (design at this size; export at 2x for quality).
 | A0 | 841×1189 | 10190×14244 | 821×1169 |
 | Business card | 85×48 | 1085×649 | 75×38 |
 
+## Products & Large-format
+
+| Product | Trim mm | Canvas px | Logic |
+| --- | --- | --- | --- |
+| Business card (Iran) | 85×48 | 1085×649 @300dpi incl. 3mm bleed | body ≥8pt (~34px); text ≥3–5mm from cut |
+| Roll-up stand | 850×2000 | 1024×2400 (~31dpi real size — standard large-format practice) | headline letters ≥5–8cm on paper |
+| Street banner | 6000×1200 | 3000×600 (~25dpi real size) | one message + one CTA; headline ≥10cm letters |
+| Product label (food) | 80×120 | 945×1417 @300dpi | legal fields: net weight, ingredients, license, producer |
+| Round-sticker sheet | 150×100 | 1772×1181 @300dpi | 3 die-cut circles Ø45mm (3×Ø50=1773px > 1772px — does not fit; see sample 36 brief) |
+| Event badge | 90×120 | 1063×1417 @300dpi | lanyard zone top 25mm; name ≥60px; role color bar |
+
+Large-format canvases are **display canvases**: the on-screen px map to a low
+effective dpi at real size (roll-up 1024×2400px on 850×2000mm ≈ 31dpi; street
+banner 3000×600px on 6000×1200mm ≈ 13dpi) — distance viewing compensates and
+this is standard large-format practice. **Text and shapes stay vector; for the
+final print deliver the vector PDF** (`export_design.py --print`), not the
+screen PNG. Details: `references/marketing/MARKETING_PRINCIPLES.md` +
+`agent/skills/product-design/SKILL.md`.
+
 Custom sizes: width×height in mm → px = mm × 300/25.4 (+ 35 px bleed each side).
 
 ## Reflow rule

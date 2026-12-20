@@ -53,7 +53,7 @@ Install into Claude Code / GLM: [docs/AGENT_GUIDE.md](docs/AGENT_GUIDE.md).
 
 ---
 
-## 🎨 Showcase — 30 finished samples, one engine
+## 🎨 Showcase — 38 finished samples, one engine
 
 📖 **Full gallery — every agent sample + the 30-poster versioned gallery:** [examples/GALLERY.md](examples/GALLERY.md)
 
@@ -85,6 +85,25 @@ Ten full event-poster compositions: one hero geometric shape per poster, display
 
 → all ten — including book week (25), tar night (26), poetry café (27) and grand bazaar (28): [examples/GALLERY.md](examples/GALLERY.md)
 
+### Print products (31–38) — business cards, banners, labels, event badges
+
+Four real product types with production discipline: type scale set by **viewing
+distance**, bleed + cut guides on cards, Iran's mandatory food-label fields with
+honest `【…】` placeholders, role color bars on badges. The agent also learned
+new manners: it **asks clarifying questions first** (goal, audience, and a
+creative-freedom question) unless the request is fully explicit, applies
+marketing thinking, and closes every delivery with an honest
+what's-missing / what's-extra review (`references/engagement/CLARIFY_PROTOCOL.md`).
+
+| | |
+| --- | --- |
+| **کارت ویزیت استودیو طراوت (31)** — 85×48mm @300dpi with bleed + cut guides | **رول‌آپ جشنواره (33)** — 85×200cm roll-up, viewing distance 1.5–3m |
+| ![card](examples/agent-generated/31-business-card-studio/screenshot.png) | ![rollup](examples/agent-generated/33-rollup-festival/screenshot.png) |
+| **لیبل عسل ماهور (35)** — 80×120mm food label with mandatory legal fields | **بَج سخنران (37)** — 90×120mm event badge, role bar + QR |
+| ![label](examples/agent-generated/35-honey-label/screenshot.png) | ![badge](examples/agent-generated/37-badge-speaker/screenshot.png) |
+
+→ all eight — including the loyalty café card (32), street banner (34), sticker sheet (36) and volunteer badge (38): [examples/GALLERY.md](examples/GALLERY.md)
+
 | Agent (Product A) | Studio (Product B) |
 | --- | --- |
 | ![agent](examples/agent-generated/01-typography-poster/screenshot.png) | ![studio](tests/manual-studio/screenshots/06-project-reopened.png) |
@@ -96,13 +115,16 @@ Ten full event-poster compositions: one hero geometric shape per poster, display
 
 Understand the communication problem → design the visual solution → generate editable HTML/SVG → inspect the actual screenshot → refine. Hard rules: never put Persian text inside AI images; never invent facts (`【…】` placeholders); structural RTL; orthography enforced by code; QA reports embed raw tool output.
 
-- **19 specialist skills** — poster, social, infographic, persian-writing, rtl-design, typography, brand, art-direction, antialgorithm, svg-design, illustration, pattern-design, raster-editing, vector-editing, print, fonts, critique, image-generation, core.
+- **20 specialist skills** — poster, product (card/banner/label/badge), social, infographic, persian-writing, rtl-design, typography, brand, art-direction, antialgorithm, svg-design, illustration, pattern-design, raster-editing, vector-editing, print, fonts, critique, image-generation, core.
 - **430-family font catalog** (1,076 files): 71 OFL/GPL/Apache families with license files + 335 user-supplied collection families with honest `PROVENANCE.txt` — per-file Persian coverage validation, gallery, pairing engine, user-font importer.
 - **AntiAlgorithm** (adapted from mankidev/antialgorithm, MIT — see [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md)): seeds, move history, handmade roughening, SVG text/contrast checking. Modes OFF / BALANCED / FULL.
-- **30 finished samples** in `examples/agent-generated/` — each with its brief + raw QA output.
+- **38 finished samples** in `examples/agent-generated/` — each with its brief + raw QA output.
 
 **Slash commands:** `/poster` · `/persian-poster` · `/anti-algorithm` · `/font-manager` · `/design-review`
-When the user asks for questions first, exactly five — first one fixed:
+When the request is ambiguous the agent asks 3–5 questions in one message —
+two fixed (anti-algorithm + creative-freedom level) plus dynamic ones; with a
+complete brief or «سؤال نپرس» it skips questions and proceeds with declared
+assumptions. First fixed question:
 «می‌خواهی پوستر برخلاف الگوریتم‌ها و انتخاب‌های معمول طراحی شود؟»
 
 ---
@@ -140,8 +162,8 @@ Full guide: [docs/MANUAL_STUDIO_GUIDE.md](docs/MANUAL_STUDIO_GUIDE.md).
 | --- | --- |
 | pytest (unit + fonts) | 21/21 |
 | rendered RTL bidi stress cases | 12/12 + visual inspection |
-| visual gate (design + orthography + RTL over every example, incl. carousel) | 33/33 checks |
-| poster QA (gallery + all agent examples, live design check) | 58/58 |
+| visual gate (design + orthography + RTL over every example, incl. carousel) | 41/41 checks |
+| poster QA (gallery + all agent examples, live design check) | 66/66 |
 | **Studio GUI** (real-browser Playwright, also on the Windows runner) | **21/21 steps, 0 console errors** |
 | font catalog validation | PASS — 1,076 files / 430 families |
 

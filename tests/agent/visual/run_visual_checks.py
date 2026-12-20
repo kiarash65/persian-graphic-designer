@@ -28,6 +28,14 @@ ROOT = _repo_root()
 EXPECT = {
     "02-cultural-poster": "3699x5201",
     "03-reel-cover": "1080x1920",
+    "31-business-card-studio": "1085x649",
+    "32-business-card-cafe": "1085x649",
+    "33-rollup-festival": "1024x2400",
+    "34-street-banner": "3000x600",
+    "35-honey-label": "945x1417",
+    "36-sticker-sheet": "1772x1181",
+    "37-badge-speaker": "1063x1417",
+    "38-badge-volunteer": "1063x1417",
     "06-event-poster-a3": "3699x5201",
 }
 
