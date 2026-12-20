@@ -39,6 +39,11 @@ Inspect the PNG at 100% and 33%. Score each 0–5 with a one-line reason:
 | Persian orthography | ZWNJ, ی/ک, digits, punctuation correct? |
 | RTL correctness | Parentheses/mixed-Latin correct? Nothing manually reversed? |
 
+For posters add these checks (rules: `references/composition/POSTER_PRINCIPLES.md`):
+blur test (what survives the blur = the hierarchy), negative-space budget
+(≥30%, minimalist ~60%), hero on a named thirds power-point with supporting
+elements at ~1/3 scale, exactly one CTA, headline ≥ 2× body size.
+
 Total /50. Below 35 = revise. Never award visual points because the HTML is valid.
 
 ## 3. Defect log & loop
